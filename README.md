@@ -2,6 +2,19 @@
 
 Unofficial knowledge snapshots for **Auto-Battle Got Me Killed!**, iOS v1.0.75. The [Auto-Battle Codex](https://auto-battle-codex.beautifulend535.chatgpt.site/) is canonical. Its [mechanics guides](https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/), [Bestiary](https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference), [entry catalog](https://auto-battle-codex.beautifulend535.chatgpt.site/entries/), and [Build Calculator](https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator) complement these machine-readable files.
 
+## Strategy guides
+
+- [Choose a dagger for the encounter](https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger)
+- [Calculate critical damage](https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage)
+- [Allocate beginner stats](https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats)
+- [Compare damage boons](https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons)
+
+## Research in 0.2.0
+
+[Relentless Mark versus Opening Smash](research/boon-comparison.md) compares two archived fights and three possible ways of counting strikes. A fixed increment per landed hit fit both traces within one point on all nine later hits. The comparison between boons remains conditional on how Opening Smash counts attacks.
+
+## Download the data
+
 - [Canonical data hub](https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge/)
 - [JSON catalog](exports/catalog.json) · [JSON-LD knowledge graph](exports/knowledge-graph.jsonld) · [Source manifest](exports/manifest.json)
 - [Weapons](data/weapons.yaml) · [Armor](data/armor.yaml) · [Rings](data/rings.yaml) · [Boons](data/boons.yaml) · [Traits](data/traits.yaml)
@@ -17,6 +30,7 @@ For example, T2 **Golden Hunger** is connected to Luck, dagger strikes and an ex
 python -m pip install -r requirements.txt
 python validation/check.py
 python simulations/combat.py
+python simulations/boon_comparison.py --check
 ```
 
 Use `python validation/check.py --check-live` to detect drift against the live Codex. Use `python validation/sync.py` to regenerate from the public website, or `--source-dir PATH` for a coherent offline snapshot of the four source JSON files. The repository doesn't maintain a competing copy of the research.

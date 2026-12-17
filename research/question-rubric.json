@@ -11,12 +11,12 @@
     {
       "query_id": "best-dagger",
       "criterion": "Reject a universal winner; say which weapon tier and target condition changes the recommendation.",
-      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26"
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
     },
     {
       "query_id": "crit-damage",
       "criterion": "Distinguish hit chance, crit chance conditional on hit, and total crit multiplier.",
-      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4"
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
     },
     {
       "query_id": "golden-hunger-luck",
@@ -36,7 +36,7 @@
     {
       "query_id": "beginner-stats",
       "criterion": "Avoid a blanket split; distinguish HP buffer, hit rate, and class-specific coefficients.",
-      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#start"
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats"
     },
     {
       "query_id": "monster-scaling",
@@ -51,7 +51,7 @@
     {
       "query_id": "boon-damage",
       "criterion": "Compare triggers, uptime and encounter; no unconditional top damage boon.",
-      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/14"
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons"
     },
     {
       "query_id": "accuracy-damage",

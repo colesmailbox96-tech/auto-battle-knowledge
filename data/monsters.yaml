@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -1048,6 +1048,7 @@ entries:
     scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
     upstream_class: bestiary_record
   related_entity_ids:
+  - mechanic/broken-luck
   - stage/3-1
   - stage/3-2
   - stage/3-4a

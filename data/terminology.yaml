@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -62,8 +62,6 @@ entries:
     scope: Example scoped to Vampire Lord Stage 3-5, Retreat ↑↑.
   related_entity_ids:
   - mechanic/ice-vortex
-  - mechanic/ring-activation
-  - mechanic/vampire-lord-healing
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: term/critical-hit
@@ -74,18 +72,16 @@ entries:
   - critical strike
   description: A damage outcome of a landed attack that checks applicable crit chance and multiplier;
     a miss cannot crit.
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
     scope: Applies to eligible weapon hits; enemy overrides may apply.
   related_entity_ids:
   - armor-item/edged-iron-plate
   - boon/crit-chain
   - boon/vital-drain
   - formula/single-strike-expectation
-  - mechanic/crit-chain
-  - mechanic/crit-lotto
   - synergy/dagger-crit-charge
   - synergy/vital-drain-crit
   - term/multi-hit
@@ -120,15 +116,13 @@ entries:
   - DEX
   description: A character attribute contributing to attack, critical performance and movement; weapon
     weighting depends on the class and calibration.
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: The character panel reports multiple DEX outputs.
   related_entity_ids:
   - build/early-game-balanced
-  - mechanic/accuracy-evasion
-  - mechanic/weapon-damage
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -145,10 +139,6 @@ entries:
     scope: Deep, Deep+ and Endless use different costs and rules.
   related_entity_ids:
   - mechanic/deep-and-deep-plus
-  - mechanic/endless-dungeon
-  - mechanic/enemy-hp-scaling
-  - mechanic/gear-recovery
-  - mechanic/gear-tier-affixes
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: term/elite-plus
@@ -162,8 +152,7 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
     scope: Does not establish a shared stats scaler or Trait eligibility.
-  related_entity_ids:
-  - mechanic/enemy-hp-scaling
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: term/evasion
@@ -181,11 +170,6 @@ entries:
   related_entity_ids:
   - armor-item/mirrors-grace
   - build/counter-armor
-  - mechanic/broken-luck
-  - mechanic/counterattack-armor
-  - mechanic/crit-chain
-  - mechanic/endless-dungeon
-  - mechanic/vital-drain-breath-of-life
   - synergy/evade-counter
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -202,7 +186,6 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
     scope: Weapon HUD labels and named gear modifiers.
   related_entity_ids:
-  - mechanic/golden-hunger
   - synergy/golden-hunger-emperor
   - term/attrition
   - weapon/golden-hunger
@@ -236,7 +219,6 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
     scope: Recorded with eligible Iron Shell variant; amount unknown.
   related_entity_ids:
-  - mechanic/broken-luck
   - synergy/broken-luck-crit-chain
   - weapon/broken-luck
 - game_version: iOS v1.0.75
@@ -288,8 +270,7 @@ entries:
     classification: direct_observation
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
     scope: Do not use a Deep+ figure as an ordinary-mode stat.
-  related_entity_ids:
-  - mechanic/elite-plus
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: term/multi-hit
@@ -305,8 +286,6 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
     scope: Standard Dagger strikes; specific Trait or skill exceptions exist.
   related_entity_ids:
-  - mechanic/accuracy-evasion
-  - mechanic/crit-charge
   - synergy/hit-ring-feedback
   - synergy/stacks-durable-target
   - term/accuracy
@@ -352,10 +331,10 @@ entries:
   - STR
   description: An attack coefficient input; Dagger and calibrated Broken Luck panel formulas differ in
     relative STR/DEX weighting.
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
   evidence:
     classification: experimental_support
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: Applies to named panel calibrations, not total damage dealt.
   related_entity_ids:
   - build/early-game-balanced

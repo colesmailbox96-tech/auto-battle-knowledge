@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -26,7 +26,6 @@ entries:
   - Evasion is not guaranteed, especially against bosses
   related_entity_ids:
   - armor-item/mirrors-grace
-  - mechanic/crit-charge
   - synergy/evade-counter
   - term/evasion
 - game_version: iOS v1.0.75
@@ -36,10 +35,10 @@ entries:
   kind: build
   description: Favor landed hits and crit reliability alongside per-strike damage instead of comparing
     only headline ATK.
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
   evidence:
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: General strategy archetype, not a verified universal ranking.
   members:
   - term/dagger
@@ -52,6 +51,7 @@ entries:
   related_entity_ids:
   - boon/crit-chain
   - formula/single-strike-expectation
+  - mechanic/best-dagger
   - synergy/dagger-crit-chain
   - term/dagger
 - game_version: iOS v1.0.75
@@ -61,10 +61,10 @@ entries:
   kind: build
   description: 'Use accessible gear and fix the failure mode first: HP and defense for burst deaths, hit
     rate for missed triggers, and class-specific damage stats after survival is adequate.'
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#start
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
   evidence:
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#start
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: General strategy archetype, not a verified universal ranking.
   members:
   - term/accuracy
@@ -74,6 +74,7 @@ entries:
   - No universal stat split
   - Available gear and encounter matter
   related_entity_ids:
+  - mechanic/beginner-stats
   - term/accuracy
   - term/dexterity
   - term/strength
@@ -98,6 +99,7 @@ entries:
   - Not necessarily best for quick fights or currency farming
   related_entity_ids:
   - formula/greed-eater
+  - mechanic/best-dagger
   - synergy/golden-hunger-emperor
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
@@ -107,19 +109,20 @@ entries:
   kind: build
   description: Compare repeated-hit stack boons on a durable target separately from crowd and on-kill
     setups.
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
   evidence:
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: General strategy archetype, not a verified universal ranking.
   members:
   - boon/relentless-mark
   - synergy/stacks-durable-target
   - term/accuracy
   limitations:
-  - Switching targets changes stack benefit
+  - Target-switch behavior is unresolved
   - Target hit rate and fight length matter
   related_entity_ids:
   - boon/relentless-mark
+  - mechanic/damage-boons
   - synergy/stacks-durable-target
   - term/accuracy

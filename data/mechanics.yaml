@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -43,9 +43,123 @@ entries:
     scope: These are listed limits, not guaranteed odds against a specific enemy.
     upstream_class: codex_explanation
   related_entity_ids:
-  - synergy/dagger-crit-chain
-  - term/dexterity
-  - term/multi-hit
+  - formula/dagger-weapon-atk
+  - mechanic/beginner-stats
+  - mechanic/broken-luck
+  - mechanic/counterattack-armor
+  - mechanic/crit-chain
+  - mechanic/critical-damage
+  - mechanic/endless-dungeon
+  - mechanic/vital-drain-breath-of-life
+  - mechanic/weapon-classes
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/beginner-stats
+  name: Which stats should a beginner raise first?
+  kind: mechanic
+  category: Strategy
+  description: If you die in a single burst, start with HP. If misses interrupt your attacks, check your
+    actual hit chance and test DEX or Accuracy gear. If you survive and land hits reliably, try STR for
+    physical damage. Your weapon and the fight that ended your run determine where the next points help
+    most.
+  scope: HP, STR, DEX and INT are allocation choices. Accuracy, defense and recovery are outcomes to check
+    on your panel or gear. No fixed split fits every weapon.
+  table:
+    heading: Read the last fight first
+    cols:
+    - What happened
+    - Try first
+    - Check next run
+    rows:
+    - - A burst killed you
+      - HP and matching defense
+      - Use DEF against physical damage and MDEF against magic. Check the Death Recap.
+    - - Your dagger missed
+      - DEX or Accuracy gear
+      - Count hits and attempts against the same enemy type.
+    - - Hits landed but felt weak
+      - STR with a physical weapon
+      - Compare ordinary damage per strike on the same target.
+    - - Your Ring ran dry
+      - INT or MP support
+      - Check MP cost, recovery and whether cooldown was the real limit.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: HP, STR, DEX and INT are allocation choices. Accuracy, defense and recovery are outcomes to
+      check on your panel or gear. No fixed split fits every weapon.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/true-eye
+  - build/early-game-balanced
+  - mechanic/accuracy-evasion
+  - mechanic/best-dagger
+  - mechanic/extraction
+  - mechanic/ring-activation
+  - mechanic/stat-reset
+  - mechanic/weapon-classes
+  - mechanic/weapon-damage
+  - weapon/broken-luck
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/best-dagger
+  name: What is the best dagger for your build?
+  kind: mechanic
+  category: Strategy
+  description: For a long single-target fight with Gold to spend, try T2 Golden Hunger. For a line of
+    enemies, try T3 Long Needle. When misses waste your opening turn, try T3 Charge Trace. The best dagger
+    depends on your roll, the room and what you need to bring home.
+  scope: These are choices for specific encounters. The tiers below identify the cards used for each example.
+    Compare your own weapons at similar enhancement levels.
+  table:
+    heading: Choose by encounter
+    cols:
+    - Situation
+    - Dagger
+    - Why it fits
+    rows:
+    - - One durable target
+      - Golden Hunger · T2
+      - Each Luck adds 0.5% Final Damage, up to +100% at 200 Luck.
+    - - Enemies in a line
+      - Long Needle · T3
+      - On a successful Accuracy check, tiles two and three can take 210% and 420% of the first target’s
+        damage.
+    - - A hard target to hit
+      - Charge Trace · T3
+      - The dash attack cannot miss. Each tile moved adds 70% Weapon Damage.
+    - - A target you can freeze
+      - Frost Fang · T2
+      - The first Freeze takes three hits. Bosses lose 10 Break instead. Each trigger raises the hit requirement
+        by one.
+    - - Frequent crits, room for risk
+      - Gambler’s Notch · T2
+      - The listed Weapon Damage adjustment on a crit ranges from −42.35% to +305.25%. The average roll
+        is unknown.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: These are choices for specific encounters. The tiers below identify the cards used for each
+      example. Compare your own weapons at similar enhancement levels.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - armor-item/emperor-armor
+  - build/dagger-crit
+  - build/long-fight-gold
+  - mechanic/beginner-stats
+  - mechanic/crit-lotto
+  - mechanic/critical-damage
+  - mechanic/damage-boons
+  - mechanic/golden-hunger
+  - mechanic/weapon-classes
+  - weapon/charge-trace
+  - weapon/frost-fang
+  - weapon/gamblers-notch
+  - weapon/golden-hunger
+  - weapon/long-needle
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/boss-run
@@ -83,8 +197,9 @@ entries:
     scope: Broken Luck weapon effect; the 86.25% value applies to the starred T3 card.
     upstream_class: codex_explanation
   related_entity_ids:
-  - term/evasion
-  - term/iron-shell
+  - enemy/scorpion
+  - mechanic/accuracy-evasion
+  - mechanic/critical-damage
   - weapon/broken-luck
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -118,7 +233,8 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - armor-item/mirrors-grace
-  - term/evasion
+  - mechanic/accuracy-evasion
+  - mechanic/crit-charge
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/crit-chain
@@ -138,8 +254,10 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - boon/crit-chain
-  - term/critical-hit
-  - term/evasion
+  - mechanic/accuracy-evasion
+  - mechanic/crit-lotto
+  - mechanic/critical-damage
+  - mechanic/damage-boons
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/crit-charge
@@ -160,9 +278,9 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - armor-item/edged-iron-plate
-  - build/counter-armor
+  - mechanic/counterattack-armor
+  - mechanic/weapon-classes
   - term/attrition
-  - term/multi-hit
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/crit-lotto
@@ -198,9 +316,110 @@ entries:
       limits.
     upstream_class: codex_explanation
   related_entity_ids:
-  - synergy/dagger-crit-chain
-  - term/critical-hit
+  - mechanic/best-dagger
+  - mechanic/crit-chain
+  - mechanic/critical-damage
   - weapon/gamblers-notch
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/critical-damage
+  name: How does critical damage work?
+  kind: mechanic
+  category: Strategy
+  description: An attack must land before it can crit. At 75% hit chance and 20% Crit Chance on a hit,
+    15% of attempts crit. With 150% total Crit Damage, a normal 100 becomes 150 on a crit. That gives
+    82.5 expected damage per attempt, or 165 for two identical strikes.
+  scope: This calculation holds the target and normal damage fixed. It excludes extra attacks, caps, changing
+    buffs, overkill and variable Crit Lotto rolls.
+  table:
+    heading: Where the 82.5 comes from
+    cols:
+    - Outcome
+    - Chance per attempt
+    - Contribution
+    rows:
+    - - Miss
+      - 25%
+      - 0.25 × 0 = 0
+    - - Normal hit
+      - 60%
+      - 0.60 × 100 = 60
+    - - Critical hit
+      - 15%
+      - 0.15 × 150 = 22.5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: This calculation holds the target and normal damage fixed. It excludes extra attacks, caps,
+      changing buffs, overkill and variable Crit Lotto rolls.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/absolute-strike
+  - formula/single-strike-expectation
+  - mechanic/accuracy-evasion
+  - mechanic/best-dagger
+  - mechanic/broken-luck
+  - mechanic/crit-chain
+  - mechanic/crit-lotto
+  - mechanic/damage-boons
+  - mechanic/weapon-damage
+  - trait/flowing-edge
+  - trait/quick-recovery
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/damage-boons
+  name: Which boons give the most damage?
+  kind: mechanic
+  category: Strategy
+  description: Opening Smash favors a quick kill on a fresh enemy. Relentless Mark rewards repeated hits
+    on one durable target. If every strike lands and each strike counts once, Mark passes Smash on the
+    sixth hit in total damage. The crossover changes with misses and how the game counts dagger attacks.
+  scope: The six-hit result is a calculation under stated assumptions. The archived fights test Mark’s
+    growth. They do not establish how Opening Smash consumes its first four attacks.
+  table:
+    heading: Match the trigger to the fight
+    cols:
+    - Situation
+    - Boon
+    - What matters
+    rows:
+    - - Many fresh targets
+      - Opening Smash
+      - The opener deals 4× damage. The next three attacks each deal 0.8×.
+    - - A durable target
+      - Relentless Mark
+      - The first hit has no bonus. Each prior landed hit adds 20% of base damage, up to +400%.
+    - - Frequent landed crits
+      - Crit Chain
+      - Each eligible crit has a 75% chance to add an attack. A miss can stop the chain.
+    - - Mostly Elite+ fights
+      - Giant Slayer
+      - The card lists +75% Weapon Damage against Elite+ targets, including bosses.
+    - - Crowded rooms
+      - Chain Blast
+      - A kill can damage nearby enemies. An isolated target gives the blast no one else to hit.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: The six-hit result is a calculation under stated assumptions. The archived fights test Mark’s
+      growth. They do not establish how Opening Smash consumes its first four attacks.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/chain-blast
+  - boon/crit-chain
+  - boon/giant-slayer
+  - boon/opening-smash
+  - boon/relentless-mark
+  - build/single-target-attrition
+  - formula/opening-smash-total
+  - formula/relentless-mark-expectation
+  - formula/relentless-mark-total
+  - mechanic/best-dagger
+  - mechanic/crit-chain
+  - mechanic/critical-damage
+  - mechanic/elite-plus
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/deep-and-deep-plus
@@ -233,7 +452,9 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - mechanic/endless-dungeon
+  - mechanic/enemy-hp-scaling
   - mechanic/gear-recovery
+  - mechanic/gear-tier-affixes
   - term/echo
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -274,7 +495,8 @@ entries:
       all Traits use the same rule.
     upstream_class: codex_explanation
   related_entity_ids:
-  - term/measurement-scope
+  - mechanic/damage-boons
+  - mechanic/enemy-hp-scaling
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/endless-dungeon
@@ -306,10 +528,9 @@ entries:
     scope: Endless Dungeon only. Safe-return floors are not the Normal dungeon's Extract rule.
     upstream_class: codex_explanation
   related_entity_ids:
+  - mechanic/accuracy-evasion
   - mechanic/deep-and-deep-plus
   - mechanic/extraction
-  - term/echo
-  - term/evasion
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/enemy-hp-scaling
@@ -351,8 +572,8 @@ entries:
   related_entity_ids:
   - enemy/imp
   - enemy/sticky-slime
-  - term/echo
-  - term/elite-plus
+  - mechanic/deep-and-deep-plus
+  - mechanic/elite-plus
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/extraction
@@ -371,6 +592,7 @@ entries:
     scope: Standard dungeon rules. Boss Run and Endless have their own extraction windows.
     upstream_class: codex_explanation
   related_entity_ids:
+  - mechanic/beginner-stats
   - mechanic/boss-run
   - mechanic/endless-dungeon
   - mechanic/gear-recovery
@@ -407,7 +629,6 @@ entries:
   related_entity_ids:
   - mechanic/deep-and-deep-plus
   - mechanic/extraction
-  - term/echo
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/gear-tier-affixes
@@ -428,7 +649,7 @@ entries:
       those affixes.
     upstream_class: codex_explanation
   related_entity_ids:
-  - term/echo
+  - mechanic/deep-and-deep-plus
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/golden-hunger
@@ -460,7 +681,8 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - armor-item/emperor-armor
-  - term/final-damage
+  - mechanic/best-dagger
+  - mechanic/weapon-damage
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -484,6 +706,7 @@ entries:
   related_entity_ids:
   - enemy/vampire-lord
   - enemy/vampire-lords-bats
+  - mechanic/ring-activation
   - mechanic/vampire-lord-healing
   - term/break
 - game_version: iOS v1.0.75
@@ -507,7 +730,8 @@ entries:
   related_entity_ids:
   - boon/burning-hand
   - boon/ring-feedback
-  - term/break
+  - mechanic/beginner-stats
+  - mechanic/ice-vortex
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/stat-reset
@@ -542,7 +766,8 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset
     scope: Permanent character stats in the lobby; does not describe Trait refunds.
     upstream_class: codex_explanation
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/beginner-stats
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/vampire-lord-healing
@@ -581,7 +806,6 @@ entries:
   - enemy/vampire-lord
   - enemy/vampire-lords-bats
   - mechanic/ice-vortex
-  - term/break
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/vital-drain-breath-of-life
@@ -604,7 +828,7 @@ entries:
   related_entity_ids:
   - boon/breath-of-life
   - boon/vital-drain
-  - term/evasion
+  - mechanic/accuracy-evasion
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/weapon-classes
@@ -641,6 +865,10 @@ entries:
     scope: Standard weapon-class rules, before item and Trait exceptions.
     upstream_class: codex_explanation
   related_entity_ids:
+  - mechanic/accuracy-evasion
+  - mechanic/beginner-stats
+  - mechanic/best-dagger
+  - mechanic/crit-charge
   - trait/flowing-edge
   - trait/quick-recovery
 - game_version: iOS v1.0.75
@@ -665,4 +893,7 @@ entries:
   related_entity_ids:
   - boon/destructive-instinct
   - formula/crit-chain-finite-cap
-  - term/dexterity
+  - formula/dagger-weapon-atk
+  - mechanic/beginner-stats
+  - mechanic/critical-damage
+  - mechanic/golden-hunger

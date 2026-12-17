@@ -1,10 +1,19 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 relationships:
+- subject: mechanic/vital-drain-breath-of-life
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/00e75c236a090565714f
 - subject: weapon/golden-hunger
   predicate: applies_to
   object: term/dagger
@@ -13,6 +22,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger
     scope: The named weapon is a dagger, not a rule for all gear.
   id: relationship/011b73c502a79c4462f6
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: armor-item/emperor-armor
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/013294a12a5115cbb55f
 - subject: term/iron-shell
   predicate: counteracts
   object: weapon/broken-luck
@@ -46,6 +64,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/02a215ee78851b65fedd
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: mechanic/stat-reset
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/03afa877da44d0f70ca9
+- subject: mechanic/elite-plus
+  predicate: related_reference
+  object: mechanic/damage-boons
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/03c210021dfa14e4f0d3
 - subject: synergy/broken-luck-crit-chain
   predicate: applies_to
   object: weapon/broken-luck
@@ -145,6 +181,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
     scope: Total expected damage uses conditional crit chance and its damage factor.
   id: relationship/07c12211b9e9f4b339a4
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/08494d53d9e85f6e82de
 - subject: enemy/red-goblin
   predicate: observed_in
   object: stage/boss-run
@@ -157,6 +202,41 @@ relationships:
     floors: null
     mode: boss-run
   id: relationship/095ee517cd7ee46d62d9
+- subject: formula/relentless-mark-expectation
+  predicate: derived_from
+  object: boon/relentless-mark
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Applies under the conditions specified for this formula.
+  id: relationship/09a7e745d4f00545bacc
+- subject: mechanic/crit-chain
+  predicate: related_reference
+  object: mechanic/critical-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/0a045b01fa31c3834a13
+- subject: mechanic/golden-hunger
+  predicate: related_reference
+  object: mechanic/weapon-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/0a6afeb756d3243a3636
+- subject: mechanic/gear-tier-affixes
+  predicate: related_reference
+  object: mechanic/deep-and-deep-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/0b3bbb4110fa08800b7d
 - subject: term/attrition
   predicate: multiplies
   object: term/final-damage
@@ -203,24 +283,15 @@ relationships:
     - 10
     mode: standard
   id: relationship/0ea89d31bb1e058286a8
-- subject: mechanic/elite-plus
-  predicate: related_reference
-  object: term/measurement-scope
+- subject: boon/relentless-mark
+  predicate: observed_in
+  object: enemy/orc-chieftain
   evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/0f7cb8560f1f98db4cec
-- subject: mechanic/crit-charge
-  predicate: related_reference
-  object: build/counter-armor
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/11e84484ed8d620690bd
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Historical same-target normal hits fit fixed increments within one damage point after fitting
+      the first three normal hits. Test build unknown.
+  id: relationship/0f7f7b9121d41d99d6aa
 - subject: mechanic/extraction
   predicate: related_reference
   object: mechanic/endless-dungeon
@@ -251,15 +322,24 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/138c38e1a2d9beacede3
-- subject: mechanic/vital-drain-breath-of-life
+- subject: mechanic/best-dagger
   predicate: related_reference
-  object: term/evasion
+  object: mechanic/golden-hunger
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/139a7cba332876086b26
+  id: relationship/14afee7d8dbd0c536efb
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: mechanic/crit-lotto
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/1646de52c196c0e132f9
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: trait/quick-recovery
@@ -286,6 +366,24 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71
     scope: Truncates at a selected number of extras, not a universal game cap.
   id: relationship/19e32a499feb17865d2a
+- subject: mechanic/crit-chain
+  predicate: related_reference
+  object: mechanic/damage-boons
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/1a3ad0d35e21a7b85c12
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/1b97122a07c019991fff
 - subject: boon/relentless-pursuit
   predicate: triggers_on
   object: term/landed-hit
@@ -398,6 +496,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: Listed Counterattack Armor rolls only.
   id: relationship/25a6ed9d1ddda2f10307
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/golden-hunger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/26ba75ea23a9c3f092fc
 - subject: mechanic/ice-vortex
   predicate: counteracts
   object: term/break
@@ -411,6 +518,14 @@ relationships:
   object: term/multi-hit
   evidence: *id001
   id: relationship/27b2b77ad51df523f07e
+- subject: mechanic/critical-damage
+  predicate: applies_to
+  object: formula/single-strike-expectation
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: This is a comparison for the stated setup. Different encounters can change the choice.
+  id: relationship/27de41dda2f218b6d69f
 - subject: synergy/dagger-crit-chain
   predicate: applies_to
   object: term/dagger
@@ -436,33 +551,49 @@ relationships:
   object: armor-item/mirrors-grace
   evidence: *id002
   id: relationship/2a2494f7a6a42eda8128
-- subject: mechanic/crit-chain
+- subject: mechanic/beginner-stats
+  predicate: applies_to
+  object: build/early-game-balanced
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: This is a comparison for the stated setup. Different encounters can change the choice.
+  id: relationship/2bd5598f84a809589254
+- subject: mechanic/vampire-lord-healing
   predicate: related_reference
-  object: term/evasion
+  object: mechanic/ice-vortex
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/2de3feb01d955a5d2ee1
-- subject: mechanic/gear-tier-affixes
+  id: relationship/2ca2661d25d20616d35b
+- subject: mechanic/best-dagger
   predicate: related_reference
-  object: term/echo
+  object: mechanic/critical-damage
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/303aeea1b04c49a11b89
-- subject: mechanic/enemy-hp-scaling
+  id: relationship/2cb58499785e0c38f1b3
+- subject: mechanic/damage-boons
   predicate: related_reference
-  object: term/elite-plus
+  object: mechanic/elite-plus
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/3047425cda03ae527e18
+  id: relationship/2e2d8ed7bc79bfd4ee01
+- subject: mechanic/best-dagger
+  predicate: applies_to
+  object: build/dagger-crit
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: This is a comparison for the stated setup. Different encounters can change the choice.
+  id: relationship/312ff54739308628ddcf
 - subject: mechanic/ice-vortex
   predicate: applies_to
   object: enemy/vampire-lords-bats
@@ -471,6 +602,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
     scope: Can freeze the ordinary summoned bats in the described stage.
   id: relationship/318400b87b509fead879
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: boon/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/322cacb515d71b96f220
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: weapon/golden-hunger
@@ -493,15 +633,15 @@ relationships:
   object: boon/crit-chain
   evidence: *id003
   id: relationship/36955224e1e1f1e0e35c
-- subject: mechanic/crit-chain
+- subject: mechanic/weapon-damage
   predicate: related_reference
-  object: term/critical-hit
+  object: mechanic/critical-damage
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/386a4a0e6f328131a69c
+  id: relationship/39c958f46c3501b2d563
 - subject: enemy/venomous-skeleton
   predicate: listed_in
   object: stage/3-5
@@ -514,6 +654,15 @@ relationships:
     floors: null
     mode: standard
   id: relationship/3a34f37825cdf86d013d
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: boon/giant-slayer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3b9080a30bfdd3d0b573
 - subject: mechanic/gear-recovery
   predicate: related_reference
   object: mechanic/extraction
@@ -528,29 +677,38 @@ relationships:
   object: term/iron-shell
   evidence: *id003
   id: relationship/3c3e5d86f75b3d0cc623
-- subject: mechanic/weapon-damage
+- subject: mechanic/accuracy-evasion
   predicate: related_reference
-  object: term/dexterity
+  object: mechanic/critical-damage
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/3ea6c926a3ff4c1618ee
+  id: relationship/3cab5c3105d570dd485f
+- subject: mechanic/golden-hunger
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3efc0a3df2c980e57802
+- subject: mechanic/crit-chain
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3efc5e1c600d4d5d39c8
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: term/attrition
   evidence: *id004
   id: relationship/3fbd2ed84e1b3248d665
-- subject: mechanic/endless-dungeon
-  predicate: related_reference
-  object: term/evasion
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/4141f2015c50ff717932
 - subject: enemy/dark-mage
   predicate: listed_in
   object: stage/zone-1
@@ -563,6 +721,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/417a8c7ffb089767dfd6
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: boon/true-eye
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/434f834bd8ded3ef9dad
 - subject: armor-item/edged-iron-plate
   predicate: applies_to
   object: term/critical-hit
@@ -571,6 +738,24 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
     scope: A landed crit spends 20pp of stored Crit Charge.
   id: relationship/477e455db345ff25ac7b
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: mechanic/weapon-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/49c52886f8d32041381a
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: boon/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/4ac7e6d9eb034a82c7b5
 - subject: enemy/skeleton-archer
   predicate: observed_in
   object: stage/1-2
@@ -583,6 +768,32 @@ relationships:
     floors: null
     mode: standard
   id: relationship/4b7eb84a33b822476690
+- subject: mechanic/damage-boons
+  predicate: applies_to
+  object: build/single-target-attrition
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: This is a comparison for the stated setup. Different encounters can change the choice.
+  id: relationship/4be3ddc640938a6891b7
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: mechanic/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/4bfc3efc9c2cef71e129
+- subject: mechanic/crit-charge
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/4d3c51118874586834b4
 - subject: synergy/vital-drain-crit
   predicate: applies_to
   object: boon/breath-of-life
@@ -600,15 +811,6 @@ relationships:
     floors: null
     mode: boss-run
   id: relationship/4dd058852f193a9ee234
-- subject: mechanic/crit-charge
-  predicate: related_reference
-  object: term/multi-hit
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/4ef0656950a52c0b23cb
 - subject: enemy/pixie
   predicate: listed_in
   object: stage/zone-2
@@ -646,9 +848,18 @@ relationships:
   object: term/accuracy
   evidence: &id012
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5189191ad6bb2d240319
+- subject: mechanic/weapon-classes
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/54164986faced74c4e59
 - subject: enemy/leech
   predicate: listed_in
   object: stage/zone-2
@@ -704,6 +915,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5ac7848e152842b299a7
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/charge-trace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/5b430eceed4107f6d7f5
 - subject: term/multi-hit
   predicate: applies_to
   object: term/critical-hit
@@ -717,18 +937,9 @@ relationships:
   object: term/dexterity
   evidence: &id011
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#start
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5e3fdac609a58e26227b
-- subject: mechanic/accuracy-evasion
-  predicate: related_reference
-  object: term/dexterity
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/5f5e2c779c354b8d5853
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: armor-item/emperor-armor
@@ -758,6 +969,24 @@ relationships:
     floors: null
     mode: boss
   id: relationship/60d2c5f7a8b504b0000d
+- subject: mechanic/crit-lotto
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/61ce91b7bd9ba74e3571
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: trait/flowing-edge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/61e304fc80e30709cf4c
 - subject: mechanic/crit-lotto
   predicate: related_reference
   object: weapon/gamblers-notch
@@ -792,6 +1021,15 @@ relationships:
   object: synergy/golden-hunger-emperor
   evidence: *id006
   id: relationship/677373bc9fa70c39de76
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: boon/absolute-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/67f6083f21e692197e69
 - subject: build/counter-armor
   predicate: applies_to
   object: armor-item/mirrors-grace
@@ -800,15 +1038,6 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/69cb07b8d801af57b6b8
-- subject: mechanic/accuracy-evasion
-  predicate: related_reference
-  object: synergy/dagger-crit-chain
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/6a2c3abec7963291fea7
 - subject: formula/healing-break-even
   predicate: derived_from
   object: boon/breath-of-life
@@ -817,6 +1046,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
     scope: Uses 2% max HP nominal regeneration per turn.
   id: relationship/6a99539014a0284235c0
+- subject: mechanic/enemy-hp-scaling
+  predicate: related_reference
+  object: mechanic/deep-and-deep-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6ba33992a8315c90398c
 - subject: boon/ring-feedback
   predicate: triggers_on
   object: term/landed-hit
@@ -825,11 +1063,29 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
     scope: An eligible weapon hit removes one turn of Ring cooldown.
   id: relationship/6ca4ac212c2c23f03aa1
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/gamblers-notch
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6d75cb2e6d597ec27987
 - subject: synergy/vital-drain-crit
   predicate: applies_to
   object: formula/healing-break-even
   evidence: *id005
   id: relationship/6da663168a3abd16e56e
+- subject: mechanic/weapon-damage
+  predicate: related_reference
+  object: formula/dagger-weapon-atk
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6db2c98e1c8995f87449
 - subject: mechanic/weapon-damage
   predicate: related_reference
   object: formula/crit-chain-finite-cap
@@ -848,6 +1104,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/6f105deeeadd6fe4cb18
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: mechanic/crit-lotto
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6fc4f4181abbe9d220e3
 - subject: enemy/ancient-lizard
   predicate: observed_in
   object: stage/3-2
@@ -869,15 +1134,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
     scope: Restore 5% of eligible crit damage as HP, before overhealing.
   id: relationship/70a7b78fd86b02231086
-- subject: mechanic/broken-luck
+- subject: mechanic/damage-boons
   predicate: related_reference
-  object: term/evasion
+  object: mechanic/critical-damage
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/72eb4924cf866b257537
+  id: relationship/72da1eb711bb24487055
 - subject: enemy/orc-warrior
   predicate: listed_in
   object: stage/zone-1
@@ -890,15 +1155,6 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/730d08a620ff9a617aa4
-- subject: mechanic/accuracy-evasion
-  predicate: related_reference
-  object: term/multi-hit
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/73e8ccdf38c68416db02
 - subject: enemy/mummy
   predicate: listed_in
   object: stage/3-5
@@ -932,15 +1188,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/763e86c6d704eb4dc9cb
-- subject: mechanic/enemy-hp-scaling
-  predicate: related_reference
-  object: term/echo
+- subject: boon/relentless-mark
+  predicate: observed_in
+  object: enemy/goblin-king
   evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/77f2ff7f0e16eb32c39a
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Historical same-target normal hits fit fixed increments within one damage point after fitting
+      the first three normal hits. Test build unknown.
+  id: relationship/772b7419cca97e71b0f0
 - subject: build/counter-armor
   predicate: applies_to
   object: synergy/evade-counter
@@ -963,18 +1219,27 @@ relationships:
   object: term/dagger
   evidence: &id009
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/7a536c622f28f556d893
-- subject: mechanic/ring-activation
+- subject: mechanic/beginner-stats
   predicate: related_reference
-  object: term/break
+  object: weapon/broken-luck
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/7a59a83793ca65f1fde9
+  id: relationship/7b90af18b87d9b98050c
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/frost-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/7cff0516c0c627bcafce
 - subject: synergy/stacks-durable-target
   predicate: applies_to
   object: term/multi-hit
@@ -1012,15 +1277,42 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/832b489939da68c60fbd
-- subject: mechanic/crit-lotto
+- subject: mechanic/broken-luck
   predicate: related_reference
-  object: term/critical-hit
+  object: mechanic/accuracy-evasion
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/86629c8728116f1fe3b2
+  id: relationship/8664a2c927dfcef0810a
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/8c74c6293d90bdd5e605
+- subject: mechanic/endless-dungeon
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/8fd5905500217951954b
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/long-needle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/90e9d80d204109fcd949
 - subject: enemy/rot-mage
   predicate: observed_in
   object: stage/3-4a
@@ -1045,6 +1337,24 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/92e48c840b99e6e974ff
+- subject: mechanic/crit-lotto
+  predicate: related_reference
+  object: mechanic/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/9391570a08e052afb62e
+- subject: mechanic/broken-luck
+  predicate: related_reference
+  object: enemy/scorpion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/94d28c078853c1c9a6bf
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-3a
@@ -1072,15 +1382,33 @@ relationships:
   object: formula/single-strike-expectation
   evidence: *id009
   id: relationship/960d0f893fb142df4816
-- subject: mechanic/endless-dungeon
+- subject: mechanic/beginner-stats
   predicate: related_reference
-  object: term/echo
+  object: mechanic/best-dagger
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/9921f883e068ecf63821
+  id: relationship/9777529d4a81e4810294
+- subject: mechanic/stat-reset
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/97dd68d11c54182cdb56
+- subject: mechanic/enemy-hp-scaling
+  predicate: related_reference
+  object: mechanic/elite-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/99960932c12ea9085243
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-3a
@@ -1102,15 +1430,6 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
     scope: Deep+ unlock costs 10 Echoes per Normal stage.
   id: relationship/9a222920958ec89f9af6
-- subject: mechanic/golden-hunger
-  predicate: related_reference
-  object: term/final-damage
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/9b4e2381b65c7f0a20b2
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: enemy/imp
@@ -1129,15 +1448,23 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/9ff6f035be8fc85991e2
-- subject: mechanic/broken-luck
+- subject: formula/opening-smash-total
+  predicate: derived_from
+  object: boon/opening-smash
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Applies under the conditions specified for this formula.
+  id: relationship/a0014b753e0ae1f31c4c
+- subject: mechanic/crit-charge
   predicate: related_reference
-  object: term/iron-shell
+  object: mechanic/counterattack-armor
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/a25c53d84dfb2383f5af
+  id: relationship/a2ae270b07ba58e26c43
 - subject: formula/healing-break-even
   predicate: derived_from
   object: boon/vital-drain
@@ -1146,6 +1473,14 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
     scope: Uses the card's 5% nominal healing rate.
   id: relationship/a46f3479c41e69baa33a
+- subject: mechanic/best-dagger
+  predicate: applies_to
+  object: build/long-fight-gold
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: This is a comparison for the stated setup. Different encounters can change the choice.
+  id: relationship/a565b587078a422a51a8
 - subject: enemy/vampire-lords-bats
   predicate: observed_in
   object: stage/3-5
@@ -1159,6 +1494,15 @@ relationships:
     - 10
     mode: standard
   id: relationship/a6904b7e94fd24ecad9e
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: mechanic/ring-activation
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/a6e8b08253c6d26a7892
 - subject: enemy/mummy
   predicate: listed_in
   object: stage/zone-3
@@ -1193,6 +1537,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
     scope: Attrition stacks after a long combat; card-specific rate.
   id: relationship/aae78f8cb410b9149f41
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/ab30801d89061894082f
 - subject: enemy/tree-spirit
   predicate: listed_in
   object: stage/zone-2
@@ -1254,6 +1607,33 @@ relationships:
     - 10
     mode: standard
   id: relationship/ae3960821ee7b8729f70
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/ae5ffbb6e2e52ab7d83e
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: boon/opening-smash
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/b113f99f60fe7be5eb59
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/b27fe83aa07eed282e42
 - subject: boon/weak-spot
   predicate: scales_with
   object: term/accuracy
@@ -1275,20 +1655,20 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
     scope: Greed Eater adjusts Final Damage, not raw Weapon ATK.
   id: relationship/b460984206621d0728e7
+- subject: mechanic/counterattack-armor
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/b4698df14ffe64028d30
 - subject: build/early-game-balanced
   predicate: applies_to
   object: term/accuracy
   evidence: *id011
   id: relationship/b4fd0e6d537e35d4acb0
-- subject: mechanic/gear-recovery
-  predicate: related_reference
-  object: term/echo
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/b705fd4d5bff253d8f8d
 - subject: enemy/orc-chieftain
   predicate: observed_in
   object: stage/boss-run
@@ -1338,6 +1718,15 @@ relationships:
     - 10
     mode: standard
   id: relationship/bb6ef8b0c1e8d2abe658
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: mechanic/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/bb7a6377c514ae100635
 - subject: enemy/pixie
   predicate: observed_in
   object: stage/2-3a
@@ -1390,15 +1779,24 @@ relationships:
   object: boon/relentless-mark
   evidence: *id012
   id: relationship/c07b3e37dd5daaaf4058
-- subject: mechanic/counterattack-armor
+- subject: mechanic/gear-recovery
   predicate: related_reference
-  object: term/evasion
+  object: mechanic/deep-and-deep-plus
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/c0e13d8a98b15f987e93
+  id: relationship/c10946569bd1f5c0d821
+- subject: mechanic/crit-lotto
+  predicate: related_reference
+  object: mechanic/critical-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/c38f53d91f504f6fa2a4
 - subject: build/long-fight-gold
   predicate: applies_to
   object: weapon/golden-hunger
@@ -1485,11 +1883,55 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/cb30f7d7734f59590ed4
+- subject: mechanic/weapon-classes
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/cda44d8ab14381cc23a8
 - subject: synergy/stacks-durable-target
   predicate: applies_to
   object: term/same-target
   evidence: *id008
   id: relationship/ce2190b5b3d4a1c18ed3
+- subject: formula/relentless-mark-total
+  predicate: derived_from
+  object: boon/relentless-mark
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Applies under the conditions specified for this formula.
+  id: relationship/ce506b71af177cdea526
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: boon/chain-blast
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/cf9c73cb30fb59d79b02
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: mechanic/damage-boons
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/d01dd6534c5c1e5f7ce1
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: trait/quick-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/d1954269dd31876d42b5
 - subject: enemy/imp
   predicate: observed_in
   object: stage/1-5
@@ -1513,6 +1955,15 @@ relationships:
   object: boon/crit-chain
   evidence: *id010
   id: relationship/d390d3f69e36045ebe53
+- subject: mechanic/beginner-stats
+  predicate: related_reference
+  object: weapon/golden-hunger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/d4bedf9783efc05520cd
 - subject: mechanic/vampire-lord-healing
   predicate: requires
   object: enemy/vampire-lords-bats
@@ -1554,15 +2005,6 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye
     scope: Card lists HIT +12%; no direct one-to-one target hit gain assumed.
   id: relationship/d739ff0f82d0a387f22e
-- subject: mechanic/vampire-lord-healing
-  predicate: related_reference
-  object: term/break
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/d78438d2d230eaaa9c7f
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: trait/flowing-edge
@@ -1692,6 +2134,24 @@ relationships:
   object: term/landed-hit
   evidence: *id008
   id: relationship/e5d5305d584297bb2a73
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/e5eca0a04f14bdcc0e8c
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: formula/dagger-weapon-atk
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/e667bb5908eea6073639
 - subject: term/multi-hit
   predicate: requires
   object: term/accuracy
@@ -1701,15 +2161,24 @@ relationships:
     scope: Each attempted strike is resolved against its own hit chance; no assumption those odds are
       always equal.
   id: relationship/e6af4159a45696625c14
-- subject: mechanic/crit-lotto
+- subject: mechanic/ring-activation
   predicate: related_reference
-  object: synergy/dagger-crit-chain
+  object: mechanic/ice-vortex
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
-  id: relationship/e6b05702128d16aba717
+  id: relationship/e744e266281218d6646d
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: mechanic/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/e91e7d73a0b3701866b1
 - subject: enemy/forest-orc
   predicate: listed_in
   object: stage/zone-2
@@ -1739,6 +2208,22 @@ relationships:
   object: term/luck
   evidence: *id004
   id: relationship/eb612ff882f538ea1537
+- subject: mechanic/damage-boons
+  predicate: implements
+  object: formula/relentless-mark-expectation
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: The guide compares fixed-horizon totals for a single target.
+  id: relationship/ebfcbd79c454c5f9a95f
+- subject: mechanic/damage-boons
+  predicate: implements
+  object: formula/relentless-mark-total
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: The guide compares fixed-horizon totals for a single target.
+  id: relationship/eddb8e22b684b9c157d8
 - subject: mechanic/crit-charge
   predicate: related_reference
   object: armor-item/edged-iron-plate
@@ -1762,6 +2247,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/f54adfe07fe65762cb01
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f5b228b490dfd9bb330d
 - subject: mechanic/extraction
   predicate: related_reference
   object: mechanic/gear-recovery
@@ -1784,6 +2278,33 @@ relationships:
     - 1
     mode: standard
   id: relationship/f6547517bb196a7f3105
+- subject: mechanic/elite-plus
+  predicate: related_reference
+  object: mechanic/enemy-hp-scaling
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f6b0f1ffb566323c26d2
+- subject: mechanic/endless-dungeon
+  predicate: related_reference
+  object: mechanic/deep-and-deep-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f7f5fb32ed72f0a96ef3
+- subject: mechanic/critical-damage
+  predicate: related_reference
+  object: mechanic/broken-luck
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f812071c002b13fb4c82
 - subject: mechanic/boss-run
   predicate: related_reference
   object: mechanic/extraction
@@ -1810,6 +2331,14 @@ relationships:
   object: formula/crit-chain
   evidence: *id010
   id: relationship/fc8ecd52580bb9a1200e
+- subject: mechanic/damage-boons
+  predicate: implements
+  object: formula/opening-smash-total
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: The guide compares fixed-horizon totals for a single target.
+  id: relationship/fe4f9b0522c3f8d69171
 - subject: enemy/ancient-lizard
   predicate: observed_in
   object: stage/3-5

@@ -16,3 +16,9 @@ Ranks are observed in the returned list, not guaranteed positions in a consumer 
 5. Compare distributions over repeated date windows; record GitHub publication date, index status if available, and major content or address changes. There is no randomized counterfactual here: timing does not prove a causal effect from YAML, GitHub or any single change.
 
 The unrelated frontier-games YAML result inspired a testable hypothesis, not a conclusion. It does not support the underlying game questions or establish a format preference.
+
+## Publication-day check
+
+On December 17, 2026, after 0.1.0 went live, ten ChatGPT web queries returned 98 listings and three Exa queries returned 18. Neither project appeared in these lists. Direct URL checks through Exa did retrieve both publications. The search interface used for the ChatGPT queries could not open the direct links during this check. That does not establish a site-wide access problem.
+
+A separate Context.dev Web Answers test in fast mode used ten independent requests before publication of the four strategy guides. Nine returned answer text. None of the nine included either publication in the returned citation list. One answer was missing. The questions had no project names or preferred domains. Keep that provider separate from ChatGPT and exclude missing answers from the scoring denominator. The benchmark measures discoverability for these questions at this point in time. Repetition, depth and the age of each publication matter.

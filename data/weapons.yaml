@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -818,6 +818,7 @@ entries:
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
   - formula/broken-luck-panel-atk
+  - mechanic/beginner-stats
   - mechanic/broken-luck
   - synergy/broken-luck-crit-chain
   - term/critical-hit
@@ -887,7 +888,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/consecrated-fang
@@ -1751,7 +1753,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/gamblers-notch
@@ -1841,6 +1844,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - mechanic/best-dagger
   - mechanic/crit-lotto
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -2087,6 +2091,8 @@ entries:
   - armor-item/emperor-armor
   - build/long-fight-gold
   - formula/greed-eater
+  - mechanic/beginner-stats
+  - mechanic/best-dagger
   - mechanic/golden-hunger
   - synergy/golden-hunger-emperor
   - term/dagger
@@ -4049,7 +4055,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/mana-erosion

@@ -1,0 +1,18 @@
+{
+  "scope": "Two historical single-target Relentless Mark sequences. Only normal damage is fitted. The archive did not establish a game version for each fight.",
+  "classification": "direct_observation",
+  "series": [
+    {
+      "enemy": "Goblin King",
+      "first_prior_hits": 0,
+      "normal_damage": [654, 785, 916, 1047, 1178, 1309, 1440, 1571],
+      "context": "A miss within the sequence did not interrupt the progression. Treat the first recorded normal hit as stack zero."
+    },
+    {
+      "enemy": "Orc Chieftain",
+      "first_prior_hits": 1,
+      "normal_damage": [337, 394, 450, 507, 563, 619, 675],
+      "context": "Zone 2, T2 Boss Run, round 1. The opening 715 crit counts as one landed hit. Exclude its damage from the fit. Knockback interrupted attacks."
+    }
+  ]
+}

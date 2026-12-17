@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -1722,6 +1722,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - mechanic/best-dagger
   - mechanic/golden-hunger
   - synergy/golden-hunger-emperor
   - term/attrition

@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -26,7 +26,8 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/absolute-strike
     scope: Listed roll and in-game scope apply; see the cited entry.
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/critical-damage
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: boon/afterimage
@@ -682,7 +683,7 @@ entries:
   kind: boon
   category: Magic
   aliases: []
-  description: null
+  description: A kill can damage neighboring targets based on finishing damage.
   base_stats: null
   variants:
   - id: effect-1
@@ -693,12 +694,11 @@ entries:
     canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast#roll-effect-1
   canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast
   evidence:
-    classification: null
+    classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast
-    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
-      no unqualified effect inference is made.
-    upstream_class: catalog_snapshot
-  related_entity_ids: []
+    scope: Card effect only. The timing of successive dagger strike rolls requires a separate test.
+  related_entity_ids:
+  - mechanic/damage-boons
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: boon/clairvoyance
@@ -821,6 +821,7 @@ entries:
   - build/dagger-crit
   - formula/crit-chain
   - mechanic/crit-chain
+  - mechanic/damage-boons
   - synergy/broken-luck-crit-chain
   - synergy/dagger-crit-chain
   - term/critical-hit
@@ -1696,7 +1697,7 @@ entries:
   kind: boon
   category: Legend
   aliases: []
-  description: null
+  description: Weapon Damage increases by 75% against eligible Elite+ enemies.
   base_stats: null
   variants:
   - id: effect-1
@@ -1707,12 +1708,11 @@ entries:
     canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer#roll-effect-1
   canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer
   evidence:
-    classification: null
+    classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer
-    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
-      no unqualified effect inference is made.
-    upstream_class: catalog_snapshot
-  related_entity_ids: []
+    scope: Card effect only. The timing of successive dagger strike rolls requires a separate test.
+  related_entity_ids:
+  - mechanic/damage-boons
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: boon/giants-bulwark
@@ -2848,7 +2848,7 @@ entries:
   kind: boon
   category: Keystone
   aliases: []
-  description: null
+  description: The first attack on each new enemy has a +300% bonus. The next three deal 80% each.
   base_stats: null
   variants:
   - id: effect-1
@@ -2859,12 +2859,12 @@ entries:
     canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash#roll-effect-1
   canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash
   evidence:
-    classification: null
+    classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash
-    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
-      no unqualified effect inference is made.
-    upstream_class: catalog_snapshot
-  related_entity_ids: []
+    scope: Card effect only. The timing of successive dagger strike rolls requires a separate test.
+  related_entity_ids:
+  - formula/opening-smash-total
+  - mechanic/damage-boons
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: boon/overload-vent
@@ -3367,6 +3367,11 @@ entries:
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
   - build/single-target-attrition
+  - enemy/goblin-king
+  - enemy/orc-chieftain
+  - formula/relentless-mark-expectation
+  - formula/relentless-mark-total
+  - mechanic/damage-boons
   - synergy/stacks-durable-target
   - term/landed-hit
   - term/same-target
@@ -4280,6 +4285,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - mechanic/beginner-stats
   - term/accuracy
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'

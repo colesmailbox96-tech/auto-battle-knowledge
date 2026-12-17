@@ -164,7 +164,13 @@ def make(snap, manifest):
             push(entry)
             for other in entry.get("members", []):
                 all_edges.append({"subject": entry["id"], "predicate": "applies_to", "object": other, "evidence": entry["evidence"]})
-    ref_by_url = {v["canonical_url"]: v["id"] for v in out.values()}
+    # Several formulas and terms cite the same page. A navigation link
+    # should resolve to the actual guide or item, independent of insertion order.
+    ref_by_url = {}
+    for v in out.values():
+        ref_by_url.setdefault(v["canonical_url"], v["id"])
+        if v["kind"] in ("mechanic","weapon","armor","ring","trait","boon"):
+            ref_by_url[v["canonical_url"]] = v["id"]
     assert not set(anns) - set(out), "Unknown content annotation IDs"
     for x in mechanics["entries"]:
         key = "mechanic/" + x["id"]

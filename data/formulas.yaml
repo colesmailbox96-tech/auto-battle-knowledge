@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.1.0
+release_version: 0.2.0
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -104,7 +104,9 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
     scope: Calibrated for T2 Golden Hunger +102% and T3 Gambler's Notch +161%, not all dagger procs or
       all weapons.
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/accuracy-evasion
+  - mechanic/weapon-damage
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: formula/greed-eater
@@ -199,6 +201,78 @@ entries:
   - term/stalwart
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
+  id: formula/opening-smash-total
+  name: Opening Smash cumulative damage
+  kind: formula
+  description: D/B = 4 + 0.8 min(k − 1, 3) + max(k − 4, 0), k ≥ 1
+  expression: D/B = 4 + 0.8 min(k − 1, 3) + max(k − 4, 0), k ≥ 1
+  parameters:
+    k: Successful strikes against one target, each advancing the counter once
+    B: Unmodified damage per landed hit
+  example:
+    inputs:
+      k: 6
+      B: 100
+    expected: 840
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: All strikes land. Dagger action grouping and the effect of misses are unresolved.
+  related_entity_ids:
+  - boon/opening-smash
+  - mechanic/damage-boons
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/relentless-mark-expectation
+  name: Relentless Mark expected damage through 21 attempts
+  kind: formula
+  description: E[D]/B = np + 0.1 n(n − 1)p², 0 ≤ n ≤ 21
+  expression: E[D]/B = np + 0.1 n(n − 1)p², 0 ≤ n ≤ 21
+  parameters:
+    n: Attempted strikes on a surviving target
+    p: Fixed hit probability, 0–1
+    B: Unmodified damage per landed hit
+  example:
+    inputs:
+      n: 6
+      p: 0.75
+      B: 100
+    expected: 618.75
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Independent strikes and retained stacks on a miss. The binomial sum is needed beyond the cap.
+  related_entity_ids:
+  - boon/relentless-mark
+  - mechanic/damage-boons
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/relentless-mark-total
+  name: Relentless Mark cumulative damage
+  kind: formula
+  description: D/B = m + 0.1m(m − 1) + 5(k − m), m = min(k, 21)
+  expression: D/B = m + 0.1m(m − 1) + 5(k − m), m = min(k, 21)
+  parameters:
+    k: Landed hits on one target
+    m: Number through the first capped hit
+    B: Unmodified damage per landed hit
+  example:
+    inputs:
+      k: 6
+      B: 100
+    expected: 900
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: A fixed 20% base increment and the listed +400% cap. No crits, target changes or damage clipping.
+  related_entity_ids:
+  - boon/relentless-mark
+  - mechanic/damage-boons
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
   id: formula/single-strike-expectation
   name: Expected damage per ordinary strike
   kind: formula
@@ -216,13 +290,14 @@ entries:
       c: 0.2
       C: 1.5
     expected: 82.5
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
   evidence:
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage
     scope: No Crit Lotto, cap, or chain; multipliers and probabilities fixed.
   related_entity_ids:
   - build/dagger-crit
+  - mechanic/critical-damage
   - term/accuracy
   - term/critical-hit
 - game_version: iOS v1.0.75

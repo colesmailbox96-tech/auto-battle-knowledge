@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_version": "0.1.0",
+  "release_version": "0.2.0",
   "codex_revision": 25,
   "game_version": "iOS v1.0.75",
   "last_verified": "2026-12-17",
@@ -16,11 +16,11 @@
     },
     "mechanics.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics.json",
-      "sha256": "dab359563475ebdcb54507e59fdb3fb0807ad77c621aac629dc73ae3e61f489a"
+      "sha256": "cdb2aea2efe49c0e53e7ce185431ec115f6c1371110fc7d4a124aeae7002898c"
     },
     "knowledge.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge.json",
-      "sha256": "de3d3c1eb71eae89818b380cf340b6defb542dbabee8efc47849b2ae893aecbd"
+      "sha256": "64976f9555f49eff63d8bebd4ddb27cd94592fc22a992b6ed483073d90af97b7"
     }
   }
 }

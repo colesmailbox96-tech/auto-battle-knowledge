@@ -1,0 +1,256 @@
+{
+  "classification": "mathematical_inference",
+  "metric": "Expected raw total in multiples of an unmodified normal hit over a fixed number of attempts",
+  "assumptions": [
+    "One surviving target, no target switches, identical independent hit chances and equal base damage.",
+    "Misses preserve Mark. No other multipliers, crits, defense, overkill, or secondary effects.",
+    "Alternative Smash counters are hypotheses. The paired scenario assumes both strikes inherit the action multiplier."
+  ],
+  "fit_design": "Retrospective. Estimate a separate base from the first three normal values in each trace via least squares. Report errors on the rest.",
+  "fits": {
+    "Goblin King": {
+      "fixed_increment": {
+        "base": 654.1818,
+        "predicted_remaining": [
+          1046.691,
+          1177.527,
+          1308.364,
+          1439.2,
+          1570.036
+        ],
+        "mean_abs_error": 0.6364,
+        "max_abs_error": 0.9636
+      },
+      "compounding": {
+        "base": 645.8348,
+        "predicted_remaining": [
+          1116.003,
+          1339.203,
+          1607.044,
+          1928.452,
+          2314.143
+        ],
+        "mean_abs_error": 351.9689,
+        "max_abs_error": 743.1429
+      }
+    },
+    "Orc Chieftain": {
+      "fixed_increment": {
+        "base": 281.2081,
+        "predicted_remaining": [
+          506.174,
+          562.416,
+          618.658,
+          674.899
+        ],
+        "mean_abs_error": 0.4631,
+        "max_abs_error": 0.8255
+      },
+      "compounding": {
+        "base": 269.1495,
+        "predicted_remaining": [
+          558.108,
+          669.73,
+          803.676,
+          964.411
+        ],
+        "mean_abs_error": 157.9816,
+        "max_abs_error": 289.4114
+      }
+    }
+  },
+  "first_attempt_count_with_mark_strictly_ahead": [
+    {
+      "hit_probability": 0.5,
+      "smash_attempts": 8,
+      "smash_landed": 11,
+      "smash_paired_actions": 12
+    },
+    {
+      "hit_probability": 0.75,
+      "smash_attempts": 7,
+      "smash_landed": 8,
+      "smash_paired_actions": 10
+    },
+    {
+      "hit_probability": 0.9,
+      "smash_attempts": 6,
+      "smash_landed": 6,
+      "smash_paired_actions": 8
+    },
+    {
+      "hit_probability": 0.95,
+      "smash_attempts": 6,
+      "smash_landed": 6,
+      "smash_paired_actions": 8
+    },
+    {
+      "hit_probability": 1.0,
+      "smash_attempts": 6,
+      "smash_landed": 6,
+      "smash_paired_actions": 8
+    }
+  ],
+  "examples": [
+    {
+      "hit_probability": 0.75,
+      "attempts": 1,
+      "mark": 0.75,
+      "smash_attempts": 3.0,
+      "smash_landed": 3.0,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 2,
+      "mark": 1.6125,
+      "smash_attempts": 3.6,
+      "smash_landed": 4.2,
+      "smash_paired_actions": 6.0
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 3,
+      "mark": 2.5875,
+      "smash_attempts": 4.2,
+      "smash_landed": 4.95,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 4,
+      "mark": 3.675,
+      "smash_attempts": 4.8,
+      "smash_landed": 5.5875,
+      "smash_paired_actions": 7.2
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 5,
+      "mark": 4.875,
+      "smash_attempts": 5.55,
+      "smash_landed": 6.244336,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 6,
+      "mark": 6.1875,
+      "smash_attempts": 6.3,
+      "smash_landed": 6.941602,
+      "smash_paired_actions": 8.4
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 7,
+      "mark": 7.6125,
+      "smash_attempts": 7.05,
+      "smash_landed": 7.666772,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 8,
+      "mark": 9.15,
+      "smash_attempts": 7.8,
+      "smash_landed": 8.406335,
+      "smash_paired_actions": 9.6
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 9,
+      "mark": 10.8,
+      "smash_attempts": 8.55,
+      "smash_landed": 9.152277,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 0.75,
+      "attempts": 10,
+      "mark": 12.5625,
+      "smash_attempts": 9.3,
+      "smash_landed": 9.900787,
+      "smash_paired_actions": 11.1
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 1,
+      "mark": 1.0,
+      "smash_attempts": 4.0,
+      "smash_landed": 4.0,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 2,
+      "mark": 2.2,
+      "smash_attempts": 4.8,
+      "smash_landed": 4.8,
+      "smash_paired_actions": 8.0
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 3,
+      "mark": 3.6,
+      "smash_attempts": 5.6,
+      "smash_landed": 5.6,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 4,
+      "mark": 5.2,
+      "smash_attempts": 6.4,
+      "smash_landed": 6.4,
+      "smash_paired_actions": 9.6
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 5,
+      "mark": 7.0,
+      "smash_attempts": 7.4,
+      "smash_landed": 7.4,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 6,
+      "mark": 9.0,
+      "smash_attempts": 8.4,
+      "smash_landed": 8.4,
+      "smash_paired_actions": 11.2
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 7,
+      "mark": 11.2,
+      "smash_attempts": 9.4,
+      "smash_landed": 9.4,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 8,
+      "mark": 13.6,
+      "smash_attempts": 10.4,
+      "smash_landed": 10.4,
+      "smash_paired_actions": 12.8
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 9,
+      "mark": 16.2,
+      "smash_attempts": 11.4,
+      "smash_landed": 11.4,
+      "smash_paired_actions": null
+    },
+    {
+      "hit_probability": 1.0,
+      "attempts": 10,
+      "mark": 19.0,
+      "smash_attempts": 12.4,
+      "smash_landed": 12.4,
+      "smash_paired_actions": 14.8
+    }
+  ]
+}

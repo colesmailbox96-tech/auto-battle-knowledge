@@ -16,3 +16,9 @@ The ID is stable across exports. Game name, mode, tier, enhancement, grade, phas
 Relationships are first-class statements with subject and object IDs, a predicate, public source, and evidence. `related_reference` is a navigation edge, not a claim about cause. `multiplies` can have a narrow roll-specific condition. Stat and build recommendations depend on hit rate, target, mode, roll and combat duration.
 
 The model uses separate strike attempts and conditional crit chance. Crit Chain math assumes identical independent follow-ups; the selected cap is hypothetical. A seeded Monte Carlo check reproduces that model, not the game's engine. For retrieval methodology and bias controls see [the benchmark](research/README.md).
+
+## Strike and action comparisons
+
+[Relentless Mark and Opening Smash](research/boon-comparison.md) distinguishes historical measurements from model-dependent totals. The observations use two prior normal-hit sequences. We estimate each base on its first three normal hits and report errors on the remainder. Earlier inspection influenced model selection, so this is a retrospective comparison. The current game's exact Opening Smash counter is unresolved. The three alternative counters are evaluated separately. A relationship marked `observed_in` between a boon and an enemy describes the recorded fight only.
+
+Multiple definitions can cite one article. A navigation link targets the guide or item page itself. Formula and build relationships identify the underlying analytical claims separately.

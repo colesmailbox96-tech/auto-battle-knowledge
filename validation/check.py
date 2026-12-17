@@ -14,6 +14,7 @@ import yaml
 from sync import ROOT, KINDS, EVIDENCE, load_snapshots, make, safe_cite
 sys.path.insert(0,str(ROOT/"simulations"))
 import combat
+import boon_comparison
 
 def run():
     p=argparse.ArgumentParser()
@@ -85,8 +86,30 @@ def run():
     if args.source_dir or args.check_live:
         snapshots, addresses=load_snapshots(args.source_dir)
         assert make(snapshots,addresses)==data,"canonical data changed; regenerate this release before publishing"
+    study=boon_comparison.report()
+    assert json.loads((ROOT/"research/boon-results.json").read_text())==study
+    for entry in study["fits"].values():
+        assert entry["fixed_increment"]["max_abs_error"] < 1
+        assert entry["compounding"]["mean_abs_error"] > 100
+    by_id={e["id"]:e for e in ents}
+    scenario=next(x for x in study["first_attempt_count_with_mark_strictly_ahead"] if x["hit_probability"]==0.75)
+    assert [scenario[k] for k in ("smash_attempts","smash_landed","smash_paired_actions")]==[7,8,10]
+    model_values={
+        "relentless-mark-total":boon_comparison.mark_total(6)*100,
+        "opening-smash-total":boon_comparison.opening_total(6)*100,
+        "relentless-mark-expectation":boon_comparison.outcomes(6,boon_comparison.F(3,4))["mark"]*100
+    }
+    for key,value in model_values.items():
+        assert by_id["formula/"+key]["example"]["expected"]==value
+    for gid in ("best-dagger","critical-damage","beginner-stats","damage-boons"):
+        doc=by_id["mechanic/"+gid]
+        assert doc["category"]=="Strategy" and doc["canonical_url"].endswith("/mechanics/"+gid)
+    guide_urls={e["canonical_url"] for e in ents if e["kind"]=="mechanic"}
+    item_urls={e["canonical_url"] for e in ents if e["kind"]=="boon"}
+    rubric=json.loads((ROOT/"research/question-rubric.json").read_text())["questions"]
+    assert len(rubric)==10 and all(q["reference"] in guide_urls|item_urls for q in rubric)
     counts=Counter(e["kind"] for e in ents)
-    print(json.dumps({"entities":len(ents),"relationships":len(edges),"entity_counts":counts,"monte_carlo":sim,"model_fixtures":len(models)},indent=2))
+    print(json.dumps({"entities":len(ents),"relationships":len(edges),"entity_counts":counts,"monte_carlo":sim,"model_fixtures":len(models)+len(model_values),"historical_fights":len(study["fits"])},indent=2))
 
 if __name__=="__main__":
     run()
