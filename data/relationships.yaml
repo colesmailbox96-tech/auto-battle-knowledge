@@ -22,15 +22,6 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger
     scope: The named weapon is a dagger, not a rule for all gear.
   id: relationship/011b73c502a79c4462f6
-- subject: mechanic/best-dagger
-  predicate: related_reference
-  object: armor-item/emperor-armor
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/013294a12a5115cbb55f
 - subject: term/iron-shell
   predicate: counteracts
   object: weapon/broken-luck
@@ -940,6 +931,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5e3fdac609a58e26227b
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/light-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/5f2978dfd538c4536872
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: armor-item/emperor-armor
@@ -1202,6 +1202,15 @@ relationships:
   object: synergy/evade-counter
   evidence: *id007
   id: relationship/78f893a065dd8d5e1ab0
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/returning-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/7902f75ad141d4292a6f
 - subject: enemy/orc-chieftain
   predicate: listed_in
   object: stage/zone-2
@@ -1231,6 +1240,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/7b90af18b87d9b98050c
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: boon/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/7cca8993dd7c1e641700
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/frost-fang
@@ -1277,6 +1295,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/832b489939da68c60fbd
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/hook-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/83e6792383b3df6453a7
 - subject: mechanic/broken-luck
   predicate: related_reference
   object: mechanic/accuracy-evasion
@@ -1456,6 +1483,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: Applies under the conditions specified for this formula.
   id: relationship/a0014b753e0ae1f31c4c
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/plain-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/a01278494684280ea189
 - subject: mechanic/crit-charge
   predicate: related_reference
   object: mechanic/counterattack-armor
@@ -1616,6 +1652,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/ae5ffbb6e2e52ab7d83e
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: mechanic/ring-activation
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/b081c3c78ff90af8e5fe
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: boon/opening-smash
@@ -1788,6 +1833,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/c10946569bd1f5c0d821
+- subject: mechanic/best-dagger
+  predicate: related_reference
+  object: weapon/graveyard-pact
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/c30b985b8286e0869e9a
 - subject: mechanic/crit-lotto
   predicate: related_reference
   object: mechanic/critical-damage
@@ -1914,15 +1968,6 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/cf9c73cb30fb59d79b02
-- subject: mechanic/best-dagger
-  predicate: related_reference
-  object: mechanic/damage-boons
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/d01dd6534c5c1e5f7ce1
 - subject: mechanic/critical-damage
   predicate: related_reference
   object: trait/quick-recovery

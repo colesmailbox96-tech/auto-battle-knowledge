@@ -1,5 +1,9 @@
 # Changelog
 
+## Guide refresh · 2026-12-17
+
+The canonical dagger guide now compares eight situations, including starter drops, clustered rooms, reliable boss damage, status/Break, ring cooldown and high-variance crits. Regenerated its structured references and manifest. The game snapshot and campaign/build-guide exports are unchanged.
+
 ## 0.2.0 · 2026-12-17
 
 Four strategy pages now cover dagger selection, critical damage, beginner stats and damage boons. The ten-question rubric links to full public pages. The game data snapshot remains iOS v1.0.75, Codex revision 25. Updated mechanics and analysis files have new manifest hashes.

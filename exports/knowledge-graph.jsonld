@@ -371,7 +371,6 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
-        "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/golden-hunger",
         "urn:abt-codex:synergy/golden-hunger-emperor",
         "urn:abt-codex:term/attrition",
@@ -4164,6 +4163,7 @@
         "urn:abt-codex:enemy/orc-chieftain",
         "urn:abt-codex:formula/relentless-mark-expectation",
         "urn:abt-codex:formula/relentless-mark-total",
+        "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/damage-boons",
         "urn:abt-codex:synergy/stacks-durable-target",
         "urn:abt-codex:term/landed-hit",
@@ -6122,19 +6122,19 @@
         "schema:Thing",
         "Mechanic"
       ],
-      "name": "What is the best dagger for your build?",
-      "description": "For a long single-target fight with Gold to spend, try T2 Golden Hunger. For a line of enemies, try T3 Long Needle. When misses waste your opening turn, try T3 Charge Trace. The best dagger depends on your roll, the room and what you need to bring home.",
+      "name": "Which dagger should you use?",
+      "description": "Start with a reliable dagger you already own. Pick Long Needle for lined-up enemies, Frost Fang for control or boss Break, and Charge Trace when misses cost you fights. On a boss, compare damage you can keep landing rather than the largest possible crit.",
       "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
-        "scope": "These are choices for specific encounters. The tiers below identify the cards used for each example. Compare your own weapons at similar enhancement levels.",
+        "scope": "No single dagger wins everywhere. Compare similar tier and roll quality, then choose by target count, access, reliability and the effect you can trigger.",
         "upstream_class": "codex_explanation"
       },
       "related_entity_ids": [
-        "urn:abt-codex:armor-item/emperor-armor",
+        "urn:abt-codex:boon/relentless-mark",
         "urn:abt-codex:build/dagger-crit",
         "urn:abt-codex:build/long-fight-gold",
         "urn:abt-codex:mechanic/beginner-stats",
@@ -6142,12 +6142,18 @@
         "urn:abt-codex:mechanic/critical-damage",
         "urn:abt-codex:mechanic/damage-boons",
         "urn:abt-codex:mechanic/golden-hunger",
+        "urn:abt-codex:mechanic/ring-activation",
         "urn:abt-codex:mechanic/weapon-classes",
         "urn:abt-codex:weapon/charge-trace",
         "urn:abt-codex:weapon/frost-fang",
         "urn:abt-codex:weapon/gamblers-notch",
         "urn:abt-codex:weapon/golden-hunger",
-        "urn:abt-codex:weapon/long-needle"
+        "urn:abt-codex:weapon/graveyard-pact",
+        "urn:abt-codex:weapon/hook-dagger",
+        "urn:abt-codex:weapon/light-dagger",
+        "urn:abt-codex:weapon/long-needle",
+        "urn:abt-codex:weapon/plain-dagger",
+        "urn:abt-codex:weapon/returning-mark"
       ]
     },
     {
@@ -6586,6 +6592,7 @@
         "urn:abt-codex:boon/burning-hand",
         "urn:abt-codex:boon/ring-feedback",
         "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/ice-vortex"
       ]
     },
@@ -9230,7 +9237,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/best-dagger"
+      ]
     },
     {
       "@id": "urn:abt-codex:weapon/greatsword-of-resolve",
@@ -9363,7 +9372,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/best-dagger"
+      ]
     },
     {
       "@id": "urn:abt-codex:weapon/hooking-axe",
@@ -9515,7 +9526,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/best-dagger"
+      ]
     },
     {
       "@id": "urn:abt-codex:weapon/long-needle",
@@ -9631,7 +9644,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/best-dagger"
+      ]
     },
     {
       "@id": "urn:abt-codex:weapon/rampart-shard",
@@ -9707,7 +9722,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/best-dagger"
+      ]
     },
     {
       "@id": "urn:abt-codex:weapon/silver-dagger",
@@ -9960,19 +9977,6 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger",
         "scope": "The named weapon is a dagger, not a rule for all gear."
-      }
-    },
-    {
-      "@id": "urn:abt-codex:relationship/013294a12a5115cbb55f",
-      "@type": "Relationship",
-      "subject": "urn:abt-codex:mechanic/best-dagger",
-      "predicate": "related_reference",
-      "object": "urn:abt-codex:armor-item/emperor-armor",
-      "evidence": {
-        "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
-        "scope": "Document navigation only, not a mechanical causal claim.",
-        "upstream_class": "reference_link"
       }
     },
     {
@@ -11320,6 +11324,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/5f2978dfd538c4536872",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/light-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/603b53714400ea1c4af3",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/golden-hunger-emperor",
@@ -11716,6 +11733,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/7902f75ad141d4292a6f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/returning-mark",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/79149fd5e1e350e32b93",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/orc-chieftain",
@@ -11753,6 +11783,19 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/7cca8993dd7c1e641700",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:boon/relentless-mark",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
       }
@@ -11824,6 +11867,19 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/83e6792383b3df6453a7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/hook-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
       }
@@ -12092,6 +12148,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/a01278494684280ea189",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/plain-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/a2ae270b07ba58e26c43",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/crit-charge",
@@ -12324,6 +12393,19 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/b081c3c78ff90af8e5fe",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/ring-activation",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
       }
@@ -12599,6 +12681,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/c30b985b8286e0869e9a",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/best-dagger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/graveyard-pact",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/c38f53d91f504f6fa2a4",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/crit-lotto",
@@ -12794,19 +12889,6 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
-        "scope": "Document navigation only, not a mechanical causal claim.",
-        "upstream_class": "reference_link"
-      }
-    },
-    {
-      "@id": "urn:abt-codex:relationship/d01dd6534c5c1e5f7ce1",
-      "@type": "Relationship",
-      "subject": "urn:abt-codex:mechanic/best-dagger",
-      "predicate": "related_reference",
-      "object": "urn:abt-codex:mechanic/damage-boons",
-      "evidence": {
-        "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
       }

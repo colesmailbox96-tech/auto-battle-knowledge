@@ -105,48 +105,62 @@ entries:
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/best-dagger
-  name: What is the best dagger for your build?
+  name: Which dagger should you use?
   kind: mechanic
   category: Strategy
-  description: For a long single-target fight with Gold to spend, try T2 Golden Hunger. For a line of
-    enemies, try T3 Long Needle. When misses waste your opening turn, try T3 Charge Trace. The best dagger
-    depends on your roll, the room and what you need to bring home.
-  scope: These are choices for specific encounters. The tiers below identify the cards used for each example.
-    Compare your own weapons at similar enhancement levels.
+  description: Start with a reliable dagger you already own. Pick Long Needle for lined-up enemies, Frost
+    Fang for control or boss Break, and Charge Trace when misses cost you fights. On a boss, compare damage
+    you can keep landing rather than the largest possible crit.
+  scope: No single dagger wins everywhere. Compare similar tier and roll quality, then choose by target
+    count, access, reliability and the effect you can trigger.
   table:
-    heading: Choose by encounter
+    heading: Choose for your next run
     cols:
-    - Situation
-    - Dagger
-    - Why it fits
+    - When
+    - Try
+    - What changes
     rows:
-    - - One durable target
-      - Golden Hunger · T2
-      - Each Luck adds 0.5% Final Damage, up to +100% at 200 Luck.
-    - - Enemies in a line
-      - Long Needle · T3
-      - On a successful Accuracy check, tiles two and three can take 210% and 420% of the first target’s
-        damage.
-    - - A hard target to hit
-      - Charge Trace · T3
-      - The dash attack cannot miss. Each tile moved adds 70% Weapon Damage.
-    - - A target you can freeze
-      - Frost Fang · T2
-      - The first Freeze takes three hits. Bosses lose 10 Break instead. Each trigger raises the hit requirement
-        by one.
-    - - Frequent crits, room for risk
-      - Gambler’s Notch · T2
-      - The listed Weapon Damage adjustment on a crit ranges from −42.35% to +305.25%. The average roll
-        is unknown.
+    - - New save · gear you already have
+      - Plain Dagger or Light Dagger
+      - Plain Dagger is the empty-slot fallback. A higher-tier plain, Light or Hook Dagger can be a better
+        next step than a low-tier unique effect.
+    - - Pack clearing · enemies line up
+      - Long Needle
+      - Pierces multiple enemies in a line after an Accuracy check. Extra tiles add nothing against an
+        isolated enemy.
+    - - Pack clearing · adds keep spawning
+      - Graveyard Pact
+      - Non-boss kills raise undead. They scale with INT and reduce incoming damage while alive. An isolated
+        boss cannot provide those kills.
+    - - Repeated misses · you can reach the target
+      - Charge Trace
+      - The dash attack cannot miss. Its damage bonus depends on distance moved, so do not budget the
+        full bonus every turn.
+    - - Status or Break · you can land hits
+      - Frost Fang
+      - Its first Freeze takes three hits. Against bosses it removes 10 Break instead of freezing them.
+        Each trigger raises the hit requirement.
+    - - Ring-centered build · room to retreat
+      - Returning Mark
+      - Attempts to retreat after attacking. A retreat attempt lowers ring cooldown by five turns; the
+        ring still needs its other activation requirements.
+    - - Long boss fight · consistent ramp
+      - A reliable dagger with Relentless Mark
+      - Mark grows on repeated landed hits against the same target. If you can afford to give up Gold,
+        Golden Hunger is an alternate long-fight option.
+    - - Crit build · can accept a bad streak
+      - Gambler’s Notch
+      - Crits can become weaker or stronger. Its listed endpoints are not enough to rank average damage
+        above other daggers.
   canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
   evidence:
     classification: null
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
-    scope: These are choices for specific encounters. The tiers below identify the cards used for each
-      example. Compare your own weapons at similar enhancement levels.
+    scope: No single dagger wins everywhere. Compare similar tier and roll quality, then choose by target
+      count, access, reliability and the effect you can trigger.
     upstream_class: codex_explanation
   related_entity_ids:
-  - armor-item/emperor-armor
+  - boon/relentless-mark
   - build/dagger-crit
   - build/long-fight-gold
   - mechanic/beginner-stats
@@ -154,12 +168,18 @@ entries:
   - mechanic/critical-damage
   - mechanic/damage-boons
   - mechanic/golden-hunger
+  - mechanic/ring-activation
   - mechanic/weapon-classes
   - weapon/charge-trace
   - weapon/frost-fang
   - weapon/gamblers-notch
   - weapon/golden-hunger
+  - weapon/graveyard-pact
+  - weapon/hook-dagger
+  - weapon/light-dagger
   - weapon/long-needle
+  - weapon/plain-dagger
+  - weapon/returning-mark
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/boss-run
@@ -731,6 +751,7 @@ entries:
   - boon/burning-hand
   - boon/ring-feedback
   - mechanic/beginner-stats
+  - mechanic/best-dagger
   - mechanic/ice-vortex
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
