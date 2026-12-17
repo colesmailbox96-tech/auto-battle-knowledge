@@ -13,7 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://auto-battle-codex.beautifulend535.chatgpt.site"
 INPUTS = ("catalog.json", "bestiary.json", "mechanics.json", "knowledge.json")
-SUPPLEMENTS = ("campaign.json", "build-guides.json")
+SUPPLEMENTS = ("campaign.json", "build-guides.json", "bestiary-templates.json")
 EVIDENCE = {
     "developer_documented", "direct_observation", "experimental_support",
     "mathematical_inference", "unverified_hypothesis",
@@ -81,9 +81,9 @@ def classify_enemy(raw):
     scope = raw.get("scope", "")
     evidence = raw.get("evidence")
     cls = ENEMY_EVIDENCE.get(evidence)
-    if cls is None and evidence == "confirmed" and "Compendium" in scope:
-        cls = "developer_documented" if "says" in scope or "in-game" in scope.lower() else None
-    return fact(cls, raw.get("url"), scope, evidence)
+    if cls is None and evidence == "confirmed" and raw.get("source_type") == "in-game monster compendium":
+        cls = "developer_documented"
+    return fact(cls, raw.get("canonical_url") or raw.get("url"), scope, evidence)
 
 def make(snap, manifest):
     catalog, best, mechanics, seed = (snap[x] for x in INPUTS)
@@ -131,8 +131,8 @@ def make(snap, manifest):
         push({"id": keyed, "name": st["label"], "kind": "stage", "category": st["group"],
               "aliases": [st["id"]], "canonical_url": st["browse_url"],
               "evidence": fact(None, st["browse_url"], stage_scope, "stage_index")})
-    campaign, guides = (snap[name] for name in SUPPLEMENTS)
-    assert campaign["game_version"] in version and guides["game_version"] in version, "Campaign and build versions must match"
+    campaign, guides, templates = (snap[name] for name in SUPPLEMENTS)
+    assert all(source["game_version"] in version for source in (campaign, guides, templates)), "Supplement game versions must match"
     routes = {st["id"]:st for st in campaign["stages"]}
     assert len(routes) == len(campaign["stages"])
     for key,st in routes.items():
@@ -154,31 +154,62 @@ def make(snap, manifest):
             assert next_stage in routes, (key,next_stage)
             all_edges.append({"subject":ident,"predicate":"unlocks","object":"stage/"+next_stage,
                               "evidence":fact(None,url,"Main campaign unlock route listed in the Codex.","campaign_route")})
-    for e in best["entries"]:
-        eid = "enemy/" + e["id"]
-        citation = ORIGIN + "/bestiary-reference#" + e["id"]
+    raw_by_slug = {e["id"]:e for e in best["entries"]}
+    template_by_slug = {t["entity_id"].removeprefix("enemy/"):t for t in templates["entries"]}
+    assert len(template_by_slug) == len(templates["entries"])
+    for slug in sorted(set(raw_by_slug) | set(template_by_slug)):
+        e = raw_by_slug.get(slug, {})
+        t = template_by_slug.get(slug, {})
+        eid = "enemy/" + slug
+        citation = e.get("canonical_url") or t["canonical_url"]
+        assert citation == ORIGIN + "/monsters/" + slug
+        location_sources = list(e.get("locations", ()))
+        if t.get("stage") and not any(x["stage"] == t["stage"] and x["evidence"] == "roster" for x in location_sources):
+            location_sources.append({"stage":t["stage"],"mode":"boss","floors":None,
+                                     "evidence":"template_roster","note":"Main campaign boss listed in the game template; combat observations may have narrower floor evidence."})
         entries = []
         locations = []
-        for x in e["locations"]:
+        for x in location_sources:
             y = fields(x, "stage", "floors", "mode", "note")
             y["stage"] = "stage/" + y["stage"]
-            s = x.get("note") or "Only the listed stage, mode and floors."
-            class_ = ENEMY_EVIDENCE.get(x["evidence"])
-            y["evidence"] = fact(class_, citation, s, x["evidence"])
+            assert y["stage"] in out, (eid,y["stage"])
+            mode = x["evidence"]
+            scope = x.get("note") or "Only the listed stage, mode and floors."
+            class_ = ENEMY_EVIDENCE.get(mode)
+            y["evidence"] = fact(class_, citation + "#locations", scope, mode)
             locations.append(y)
             all_edges.append({
                 "subject": eid,
-                "predicate": "listed_in" if x["evidence"] == "roster" else "observed_in",
+                "predicate": "listed_in" if mode in ("roster","template_roster") else "observed_in",
                 "object": y["stage"],
                 "evidence": y["evidence"],
                 "qualifiers": fields(y, "floors", "mode"),
             })
-        for x in e["facts"]:
+        for x in e.get("facts", ()):
             entries.append({**fields(x, "id", "kind", "label", "value", "quantity", "unit", "series"),
                             "evidence": classify_enemy(x)})
-        push({"id": eid, "name": e["name"], "kind": e["kind"], "aliases": e.get("aliases", []),
-              "base_stats": None, "facts": entries, "locations": locations, "known_unknowns": e.get("unknown", []),
-              "canonical_url": citation, "evidence": fact(None, citation, "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.", "bestiary_record")})
+        node = {"id":eid,"name":e.get("name") or t["name"],"kind":e.get("kind") or t["kind"],
+                "aliases":e.get("aliases",[]),"base_stats":t.get("template_stats"),"facts":entries,
+                "locations":locations,"known_unknowns":[("Encounter max HP (after floor and variant scaling)" if t and x.casefold()=="max hp" else x)
+                                  for x in e.get("unknown",[]) if not (t and re.fullmatch(r"(?i)base (?:hp|atk|attack|physical attack|stats)(?: and (?:hp|atk|attack))?",x))],"canonical_url":citation,
+                "legacy_reference_url":e.get("legacy_reference_url") or t.get("legacy_reference_url"),
+                "evidence":fact(None,citation,"Evidence and encounter scope are attached to each value.","bestiary_record")}
+        if t:
+            node.update({"template_id":t["id"],"template_flags":fields(t,"ranged","flying"),
+                         "base_stats_evidence":fact(None,citation+"#base-stats","Base template only; not scaled encounter or damage-log stats.","game_template"),
+                         **fields(t,"phase_layout")})
+            gate = t.get("earliest_eligible_zone")
+            if gate is not None:
+                node["template_zone_gate"] = gate
+                if isinstance(gate,int) and 1 <= gate <= 6:
+                    node["earliest_eligible_zone"] = gate
+            if t.get("stage"):
+                node["strategy_url"] = routes[t["stage"]]["canonical_url"]
+        push(node)
+        for other in e.get("related", ()):
+            if other != slug and other in (raw_by_slug.keys() | template_by_slug.keys()):
+                all_edges.append({"subject":eid,"predicate":"related_reference","object":"enemy/"+other,
+                                  "evidence":fact(None,citation,"Bestiary navigation link, not a causal combat relationship.","reference_link")})
     for entry in mechanics["entries"]:
         push({"id": "mechanic/" + entry["id"], "name": entry["question"], "kind": "mechanic",
               "category": entry["topic"], "description": entry["answer"], "scope": entry["scope"], "table": entry.get("table"),
@@ -199,7 +230,10 @@ def make(snap, manifest):
         if url in ref_by_url:
             return ref_by_url[url]
         u = urlsplit(url)
-        if u.fragment and u.path.startswith("/mechanics/"):
+        if u.fragment and u.path == "/bestiary-reference":
+            key = "enemy/" + u.fragment
+            return key if key in out else None
+        if u.fragment and u.path.startswith(("/mechanics/","/monsters/")):
             return ref_by_url.get(url.split("#")[0])
         return None
     for b in guides["entries"]:
@@ -266,6 +300,7 @@ def graph(ds):
     id_=lambda s:"urn:abt-codex:"+s
     nodes = [{"@id": id_(row["id"]), "@type": ["schema:Thing",row["kind"].capitalize()],
               **fields(row,"name","description","canonical_url","game_version","last_verified","evidence"),
+              **({k:row[k] for k in ("base_stats","base_stats_evidence","template_id","strategy_url","locations","legacy_reference_url") if row.get(k) is not None} if row["kind"] in ("monster","boss","summon") else {}),
               "related_entity_ids":[id_(k) for k in row["related_entity_ids"]]} for row in ds["entities"]]
     nodes.extend({"@id": id_(edge["id"]),"@type":"Relationship",
                   "subject":id_(edge["subject"]),"predicate":edge["predicate"],"object":id_(edge["object"]),
@@ -298,7 +333,7 @@ def export(ds,root=ROOT):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--source-dir",type=Path,help="Read the four matching canonically generated JSON inputs locally.")
+    p.add_argument("--source-dir",type=Path,help="Read the seven matching canonically generated JSON inputs locally.")
     p.add_argument("--output",type=Path,default=ROOT)
     args=p.parse_args()
     snap,m=load_snapshots(args.source_dir)

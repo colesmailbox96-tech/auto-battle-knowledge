@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.1
+release_version: 0.2.2
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -7,12 +7,88 @@ canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
+  id: enemy/cosmic-void
+  name: Cosmic Void
+  kind: boss
+  aliases: []
+  base_stats:
+    hp: 2282208
+    physical_attack: 5403
+    physical_defense: 21
+    hit_bonus: 28
+    evasion_bonus: -30
+    attack_range: 99
+    movement_tiles_per_turn: 0
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations:
+  - stage: stage/6-5
+    floors: null
+    mode: boss
+    note: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void#locations
+      scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+        evidence.
+      upstream_class: template_roster
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#cosmic-void
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1042
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  phase_layout:
+    thresholds:
+    - 0.75
+    - 0.5
+    - 0.25
+    break_max:
+    - 100
+    - 100
+    - 100
+    - 100
+    stun_turns:
+    - 6
+    - 6
+    - 6
+    - 6
+    broken_defense: 5
+  strategy_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+  related_entity_ids:
+  - stage/6-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
   id: enemy/goblin-king
   name: Goblin King
   kind: boss
   aliases:
   - king goblin
-  base_stats: null
+  base_stats:
+    hp: 25740
+    physical_attack: 90
+    physical_defense: 3
+    hit_bonus: 18
+    evasion_bonus: 12
+    attack_range: 4
+    movement_tiles_per_turn: 1.2
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 0.6
+    special_damage_multiplier: 1.35
   facts:
   - id: weak
     kind: ability
@@ -22,7 +98,7 @@ entries:
     unit: null
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king/goblin-king-interactions
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#fact-weak
       scope: Boss card and T1 Boss Run
       upstream_class: confirmed
   - id: patterns
@@ -33,7 +109,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king/goblin-king-interactions
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#fact-patterns
       scope: T1 Boss Run
       upstream_class: observed
   locations:
@@ -43,7 +119,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/area-1
@@ -51,7 +127,7 @@ entries:
     mode: boss
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   - stage: stage/boss-run
@@ -60,25 +136,121 @@ entries:
     note: T1 Boss Run
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
       scope: T1 Boss Run
       upstream_class: observed
+  - stage: stage/1-5
+    floors: null
+    mode: boss
+    note: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
+      scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+        evidence.
+      upstream_class: template_roster
   known_unknowns:
-  - Base HP and ATK
   - Longsword weakness multiplier
   - Full control thresholds
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1024
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  phase_layout:
+    thresholds:
+    - 0.5
+    break_max:
+    - 100
+    - 100
+    stun_turns:
+    - 3
+    - 3
+    broken_defense: 0
+  strategy_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
   related_entity_ids:
   - boon/relentless-mark
+  - enemy/orc-chieftain
+  - enemy/red-goblin
   - stage/1-5
   - stage/area-1
   - stage/boss-run
   - stage/zone-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/ice-fiend
+  name: Ice Fiend
+  kind: boss
+  aliases: []
+  base_stats:
+    hp: 780373
+    physical_attack: 516
+    physical_defense: 13
+    hit_bonus: 23
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1.495
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations:
+  - stage: stage/4-5
+    floors: null
+    mode: boss
+    note: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend#locations
+      scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+        evidence.
+      upstream_class: template_roster
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-fiend
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1021
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  phase_layout:
+    thresholds:
+    - 0.76
+    - 0.33
+    break_max:
+    - 100
+    - 100
+    - 100
+    stun_turns:
+    - 0
+    - 4
+    - 4
+    broken_defense: 0
+  strategy_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+  related_entity_ids:
+  - stage/4-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/orc-chieftain
@@ -87,7 +259,17 @@ entries:
   aliases:
   - orc
   - chieftain
-  base_stats: null
+  base_stats:
+    hp: 228856
+    physical_attack: 203
+    physical_defense: 14
+    hit_bonus: 19
+    evasion_bonus: -5
+    attack_range: 1.5
+    movement_tiles_per_turn: 0.8
+    melee_damage_multiplier: 1.2
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 5
   facts:
   - id: patterns
     kind: ability
@@ -97,7 +279,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#fact-patterns
       scope: T2 Boss Run; wall collision and sandstorm deal separate damage.
       upstream_class: observed
   - id: t2r2
@@ -112,7 +294,7 @@ entries:
       def_multiplier: 1.46
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#fact-t2r2
       scope: T2 Boss Run, Round 2; modifiers rather than base values.
       upstream_class: confirmed
   - id: slam
@@ -123,7 +305,7 @@ entries:
     unit: turns
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#fact-slam
       scope: Smash ↑↑ awakening
       upstream_class: confirmed
   locations:
@@ -133,7 +315,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/area-2
@@ -141,7 +323,7 @@ entries:
     mode: boss
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   - stage: stage/boss-run
@@ -150,25 +332,123 @@ entries:
     note: T2 Boss Run
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
       scope: T2 Boss Run
       upstream_class: observed
+  - stage: stage/2-5
+    floors: null
+    mode: boss
+    note: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
+      scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+        evidence.
+      upstream_class: template_roster
   known_unknowns:
-  - Base HP and ATK
   - Stagger trigger
   - Exact resistance and Break rewards
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1029
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  phase_layout:
+    thresholds:
+    - 0.5
+    break_max:
+    - 100
+    - 100
+    stun_turns:
+    - 4
+    - 4
+    broken_defense: 0
+  strategy_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
   related_entity_ids:
   - boon/relentless-mark
+  - enemy/forest-orc
+  - enemy/goblin-king
+  - enemy/orc-warrior
+  - enemy/vampire-lord
   - stage/2-5
   - stage/area-2
   - stage/boss-run
   - stage/zone-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/red-dragon
+  name: Red Dragon
+  kind: boss
+  aliases: []
+  base_stats:
+    hp: 1173485
+    physical_attack: 1841
+    physical_defense: 18
+    hit_bonus: 30
+    evasion_bonus: 0
+    attack_range: 2
+    movement_tiles_per_turn: 0.7
+    melee_damage_multiplier: 0.8
+    ranged_damage_multiplier: 1.1
+    special_damage_multiplier: 3.5
+  facts: []
+  locations:
+  - stage: stage/5-5
+    floors: null
+    mode: boss
+    note: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon#locations
+      scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+        evidence.
+      upstream_class: template_roster
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-dragon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1033
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  phase_layout:
+    thresholds:
+    - 0.7
+    - 0.4
+    break_max:
+    - 100
+    - 100
+    - 100
+    stun_turns:
+    - 4
+    - 4
+    - 2
+    broken_defense: 0
+  strategy_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+  related_entity_ids:
+  - stage/5-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/vampire-lord
@@ -177,7 +457,17 @@ entries:
   aliases:
   - vampire
   - vl
-  base_stats: null
+  base_stats:
+    hp: 367969
+    physical_attack: 691
+    physical_defense: 17
+    hit_bonus: 21
+    evasion_bonus: 0
+    attack_range: 6
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 0.544
+    ranged_damage_multiplier: 0.544
+    special_damage_multiplier: 0.901
   facts:
   - id: dagger-clue
     kind: interaction
@@ -186,8 +476,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/vampire-lord-quick-stats
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-dagger-clue
       scope: Exact effect unknown. Do not assume it stops Life Siphon, Blood Drain or bat merges.
       upstream_class: confirmed
   - id: vl-hp
@@ -198,7 +488,7 @@ entries:
     unit: hp
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/vampire-lord-quick-stats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-vl-hp
       scope: Stage 3-5 F10, Path of Elite+, Retreat ↑↑ only
       upstream_class: estimated
   - id: vl-heal
@@ -219,7 +509,7 @@ entries:
       blood_drain: 9760
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/healing-by-phase
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-vl-heal
       scope: Phases 1 / 2 / 3 of the same Stage 3-5 configuration
       upstream_class: observed
   - id: vl-break
@@ -230,7 +520,7 @@ entries:
     unit: break reduction
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/break-and-control
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-vl-break
       scope: Stage 3-5 F10, Path of Elite+, Retreat ↑↑; T3 Ice Vortex Ring.
       upstream_class: observed
   locations:
@@ -240,7 +530,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-5
@@ -249,20 +539,58 @@ entries:
     mode: boss
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
+  - stage: stage/3-5
+    floors: null
+    mode: boss
+    note: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations
+      scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+        evidence.
+      upstream_class: template_roster
   known_unknowns:
   - Unawakened or Boss Run HP
   - Exact phase thresholds
   - Multiple-bat merge scaling
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1041
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  phase_layout:
+    thresholds:
+    - 0.6
+    - 0.3
+    break_max:
+    - 100
+    - 100
+    - 100
+    stun_turns:
+    - 4
+    - 4
+    - 3
+    broken_defense: 0
+  strategy_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
   related_entity_ids:
+  - enemy/mummy
+  - enemy/orc-chieftain
+  - enemy/vampire-lords-bats
   - mechanic/ice-vortex
   - mechanic/vampire-lord-healing
   - stage/3-5

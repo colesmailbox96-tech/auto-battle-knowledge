@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.2 · 2026-12-17
+
+- Added permanent individual reference pages and stable graph identities for 47 game monster
+  templates, including the six campaign bosses, and the separately documented Vampire Lord's bats.
+- Preserved all previous enemy identifiers and qualified encounter observations. Raw base template
+  values stay separate from confirmed or estimated encounter values; zone eligibility is not a sighting.
+- Synced the canonical campaign roster and bestiary template links with the public graph and checksum manifest.
+
+
 ## 0.2.1 · 2026-12-17
 
 The graph now connects all 41 campaign routes, seven existing published loadouts, and the new Relentless Mark mechanics guide. Typed edges distinguish unlock routes, suggested stages, and gear actually listed in a build from tested combat claims. The game snapshot remains iOS v1.0.75. The previous release remains available in Git history.

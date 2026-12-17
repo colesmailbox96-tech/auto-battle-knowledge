@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.1
+release_version: 0.2.2
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -35,7 +35,7 @@ relationships:
   object: stage/2-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations
     scope: 'F3: Mutation Den'
     upstream_class: observed
   qualifiers:
@@ -46,6 +46,15 @@ relationships:
     - 9
     mode: standard
   id: relationship/025211596bfad125bdf4
+- subject: enemy/magic-imp
+  predicate: related_reference
+  object: enemy/rot-mage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/0262432cf0d6489d6df0
 - subject: mechanic/weapon-damage
   predicate: related_reference
   object: boon/destructive-instinct
@@ -55,6 +64,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/02a215ee78851b65fedd
+- subject: enemy/orc-warrior
+  predicate: related_reference
+  object: enemy/forest-orc
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/0320d217158c37e47bb1
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/stat-reset
@@ -94,7 +112,7 @@ relationships:
   object: stage/3-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -106,7 +124,7 @@ relationships:
   object: stage/3-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -137,7 +155,7 @@ relationships:
   object: stage/3-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
     scope: Elite+ Iron Shell
     upstream_class: observed
   qualifiers:
@@ -145,12 +163,25 @@ relationships:
     - 8
     mode: standard
   id: relationship/05bf227e84ceb32933dd
+- subject: enemy/vampire-lord
+  predicate: listed_in
+  object: stage/3-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations
+    scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    upstream_class: template_roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/05d739139a41b9a66ed8
 - subject: enemy/scorpion
   predicate: observed_in
   object: stage/3-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -200,12 +231,21 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/08494d53d9e85f6e82de
+- subject: enemy/rot-mage
+  predicate: related_reference
+  object: enemy/magic-imp
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/093303ae5f0b93d2fe79
 - subject: enemy/red-goblin
   predicate: observed_in
   object: stage/boss-run
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations
     scope: T1 Goblin King adds
     upstream_class: observed
   qualifiers:
@@ -332,7 +372,7 @@ relationships:
   object: stage/3-4a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
     scope: Also appears earlier in the stage
     upstream_class: observed
   qualifiers:
@@ -369,6 +409,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/10713504a88dfc6706f6
+- subject: enemy/orc-chieftain
+  predicate: related_reference
+  object: enemy/goblin-king
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/10e5b338179d04cc640e
 - subject: stage/2-2
   predicate: related_reference
   object: mechanic/extraction
@@ -379,6 +428,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/111b11a50ebb6d7c1ba3
+- subject: enemy/pixie
+  predicate: related_reference
+  object: enemy/leech
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/11e208dfd38d2cb74710
 - subject: mechanic/extraction
   predicate: related_reference
   object: mechanic/endless-dungeon
@@ -388,6 +446,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/12494ddbb5d611192d9c
+- subject: enemy/mummy
+  predicate: related_reference
+  object: enemy/vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/12b38f50e30fa5c82aa7
 - subject: mechanic/vital-drain-breath-of-life
   predicate: related_reference
   object: boon/vital-drain
@@ -402,7 +469,7 @@ relationships:
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -436,6 +503,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/14b55a263da0586332e4
+- subject: enemy/goblin-king
+  predicate: related_reference
+  object: enemy/red-goblin
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/156f584c278ec1afef1f
 - subject: mechanic/critical-damage
   predicate: related_reference
   object: mechanic/crit-lotto
@@ -455,6 +531,19 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/1674d617b39f336a3a63
+- subject: enemy/ice-fiend
+  predicate: listed_in
+  object: stage/4-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend#locations
+    scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    upstream_class: template_roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/17214e28ebbd6ee84b9c
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: trait/quick-recovery
@@ -464,6 +553,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/178ce5701f0becd1f067
+- subject: enemy/rot-mage
+  predicate: related_reference
+  object: enemy/venomous-skeleton
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/179ff995a3f98a176b2d
 - subject: stage/1-1
   predicate: related_reference
   object: mechanic/extraction
@@ -483,6 +581,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/194d081de95543e74c16
+- subject: enemy/scorpion
+  predicate: related_reference
+  object: enemy/ancient-lizard
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/196125a75f3fddd524f1
 - subject: synergy/evade-counter
   predicate: applies_to
   object: term/evasion
@@ -509,6 +616,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/1a3ad0d35e21a7b85c12
+- subject: enemy/forest-orc
+  predicate: related_reference
+  object: enemy/orc-chieftain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/1b5e438caf5f2993fb4b
+- subject: enemy/imp
+  predicate: related_reference
+  object: enemy/sticky-slime
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/1b7295df002f6c7044b0
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: mechanic/best-dagger
@@ -569,7 +694,7 @@ relationships:
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -585,6 +710,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/1fbe10c2891e95844605
+- subject: enemy/goblin-king
+  predicate: related_reference
+  object: enemy/orc-chieftain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/1fc343dd87d4c865a387
 - subject: weapon/golden-hunger
   predicate: scales_with
   object: term/dexterity
@@ -598,7 +732,7 @@ relationships:
   object: stage/1-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -634,6 +768,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/216e1ea50b98bf009fb5
+- subject: enemy/vampire-lord
+  predicate: related_reference
+  object: enemy/orc-chieftain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/217ba75346d8a39d7d9a
 - subject: stage/5-3a
   predicate: unlocks
   object: stage/5-4a
@@ -643,6 +786,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/21f7d0d19ccdd83e4535
+- subject: enemy/venomous-skeleton
+  predicate: related_reference
+  object: enemy/skeleton-archer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/220d21df7200f5b57259
 - subject: mechanic/ice-vortex
   predicate: related_reference
   object: enemy/vampire-lord
@@ -657,7 +809,7 @@ relationships:
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -687,7 +839,7 @@ relationships:
   object: stage/2-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -704,6 +856,19 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: Listed Counterattack Armor rolls only.
   id: relationship/25a6ed9d1ddda2f10307
+- subject: enemy/orc-chieftain
+  predicate: listed_in
+  object: stage/2-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
+    scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    upstream_class: template_roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/25b37889126e39ce8e90
 - subject: mechanic/relentless-mark
   predicate: related_reference
   object: stage/1-5
@@ -775,7 +940,7 @@ relationships:
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -792,6 +957,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/2921d9f9dfd2cdcffcff
+- subject: enemy/sticky-slime
+  predicate: related_reference
+  object: enemy/imp
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/294649a5285fa3b1b442
 - subject: synergy/evade-counter
   predicate: applies_to
   object: armor-item/mirrors-grace
@@ -815,6 +989,24 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: This is a comparison for the stated setup. Different encounters can change the choice.
   id: relationship/2bd5598f84a809589254
+- subject: enemy/dark-mage
+  predicate: related_reference
+  object: enemy/rot-mage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/2bd8fe23adc7180be222
+- subject: enemy/gargoyle
+  predicate: related_reference
+  object: enemy/orc-warrior
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/2c63eff85744b062aadf
 - subject: mechanic/vampire-lord-healing
   predicate: related_reference
   object: mechanic/ice-vortex
@@ -852,6 +1044,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/2e2d8ed7bc79bfd4ee01
+- subject: enemy/pixie
+  predicate: related_reference
+  object: enemy/anaconda
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/2f8cc4d43c56e1e40665
 - subject: build-guide/long-needle-farming
   predicate: lists_in_loadout
   object: weapon/long-needle
@@ -896,6 +1097,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
     scope: Can freeze the ordinary summoned bats in the described stage.
   id: relationship/318400b87b509fead879
+- subject: enemy/gargoyle
+  predicate: related_reference
+  object: enemy/dark-mage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/31dd4970144b4fe8f14e
 - subject: stage/4-4b
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -977,6 +1187,15 @@ relationships:
   object: boon/crit-chain
   evidence: *id003
   id: relationship/36955224e1e1f1e0e35c
+- subject: enemy/leech
+  predicate: related_reference
+  object: enemy/anaconda
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/36edeedccd2263ae50bf
 - subject: mechanic/weapon-damage
   predicate: related_reference
   object: mechanic/critical-damage
@@ -991,13 +1210,22 @@ relationships:
   object: stage/3-5
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
     floors: null
     mode: standard
   id: relationship/3a34f37825cdf86d013d
+- subject: enemy/skeleton-archer
+  predicate: related_reference
+  object: enemy/venomous-skeleton
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/3ab75706172bbaaf813c
 - subject: stage/6-3b
   predicate: unlocks
   object: stage/6-4
@@ -1025,6 +1253,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/3b9080a30bfdd3d0b573
+- subject: enemy/red-goblin
+  predicate: related_reference
+  object: enemy/leech
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/3bc244710c92fc0870f8
 - subject: mechanic/gear-recovery
   predicate: related_reference
   object: mechanic/extraction
@@ -1095,7 +1332,7 @@ relationships:
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1180,13 +1417,26 @@ relationships:
   object: stage/1-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
     floors: null
     mode: standard
   id: relationship/4b7eb84a33b822476690
+- subject: enemy/red-dragon
+  predicate: listed_in
+  object: stage/5-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon#locations
+    scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    upstream_class: template_roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/4b930fd2827a02fec2f6
 - subject: mechanic/damage-boons
   predicate: applies_to
   object: build/single-target-attrition
@@ -1242,7 +1492,7 @@ relationships:
   object: stage/boss-run
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
     scope: T1 Boss Run
     upstream_class: observed
   qualifiers:
@@ -1273,7 +1523,7 @@ relationships:
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1293,7 +1543,7 @@ relationships:
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1308,6 +1558,19 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5189191ad6bb2d240319
+- subject: enemy/goblin-king
+  predicate: listed_in
+  object: stage/1-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
+    scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    upstream_class: template_roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/51eacb3a644f828176c2
 - subject: stage/5-4a
   predicate: unlocks
   object: stage/5-5
@@ -1349,7 +1612,7 @@ relationships:
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1361,7 +1624,7 @@ relationships:
   object: stage/1-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -1392,7 +1655,7 @@ relationships:
   object: stage/1-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -1509,7 +1772,7 @@ relationships:
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1531,7 +1794,7 @@ relationships:
   object: stage/area-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
@@ -1548,6 +1811,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/610ae639d63bf06aab61
+- subject: enemy/anaconda
+  predicate: related_reference
+  object: enemy/red-goblin
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/619557ce8ed3697cc158
 - subject: mechanic/crit-lotto
   predicate: related_reference
   object: mechanic/best-dagger
@@ -1602,6 +1874,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
     scope: Formula is computed from the listed two tier rates and fixed Luck cap.
   id: relationship/62efecfb5cb7b703ca1b
+- subject: enemy/orc-chieftain
+  predicate: related_reference
+  object: enemy/vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/62f26b34876afb075e2f
 - subject: stage/3-4a
   predicate: unlocks
   object: stage/3-5
@@ -1636,7 +1917,7 @@ relationships:
   object: stage/3-5
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
@@ -1792,7 +2073,7 @@ relationships:
   object: stage/3-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
     scope: Sealed Vault; also a Stalwart variant in the stage
     upstream_class: observed
   qualifiers:
@@ -1842,7 +2123,7 @@ relationships:
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1854,7 +2135,7 @@ relationships:
   object: stage/3-5
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
@@ -1875,7 +2156,7 @@ relationships:
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1891,6 +2172,19 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/76e2a75de2c613bc0805
+- subject: enemy/cosmic-void
+  predicate: listed_in
+  object: stage/6-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void#locations
+    scope: Main campaign boss listed in the game template; combat observations may have narrower floor
+      evidence.
+    upstream_class: template_roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/770c3380bf014550e01c
 - subject: boon/relentless-mark
   predicate: observed_in
   object: enemy/goblin-king
@@ -1937,7 +2231,7 @@ relationships:
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -1962,6 +2256,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/7a536c622f28f556d893
+- subject: enemy/skeleton-archer
+  predicate: related_reference
+  object: enemy/sticky-slime
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/7a6c8148f1fe8d527a78
 - subject: stage/6-3b
   predicate: related_reference
   object: mechanic/extraction
@@ -2043,6 +2346,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/7f9fe0ea1860a1b4ef94
+- subject: enemy/dark-mage
+  predicate: related_reference
+  object: enemy/skeleton-archer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/7fb9199a831ebee088c2
 - subject: stage/3-1
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -2076,7 +2388,7 @@ relationships:
   object: stage/1-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -2094,6 +2406,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/832b489939da68c60fbd
+- subject: stage/6-5
+  predicate: related_reference
+  object: enemy/cosmic-void
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/83e1f1a5911f4e91a107
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/hook-dagger
@@ -2250,19 +2572,28 @@ relationships:
   object: stage/3-4a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
     floors: null
     mode: standard
   id: relationship/9171090adc1f323d3310
+- subject: enemy/red-goblin
+  predicate: related_reference
+  object: enemy/goblin-king
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/919e5d3bdf2a14db74ff
 - subject: enemy/sticky-slime
   predicate: listed_in
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -2302,7 +2633,7 @@ relationships:
   object: stage/1-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Path of Elite+, Stalwart
     upstream_class: observed
   qualifiers:
@@ -2351,6 +2682,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/962f681283029a932052
+- subject: enemy/ancient-lizard
+  predicate: related_reference
+  object: enemy/scorpion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/9703f0098a03dfa4bb18
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/best-dagger
@@ -2403,7 +2743,7 @@ relationships:
   object: stage/1-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Max HP unknown at this floor.
     upstream_class: observed
   qualifiers:
@@ -2419,6 +2759,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
     scope: Deep+ unlock costs 10 Echoes per Normal stage.
   id: relationship/9a222920958ec89f9af6
+- subject: enemy/magic-imp
+  predicate: related_reference
+  object: enemy/imp
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/9a39f44d6a2b484e13be
 - subject: stage/2-4b
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -2429,6 +2778,24 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/9a8e8104e94316244113
+- subject: enemy/ancient-lizard
+  predicate: related_reference
+  object: enemy/venomous-skeleton
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/9ac4cfc1900c2eedf853
+- subject: enemy/scorpion
+  predicate: related_reference
+  object: enemy/venomous-skeleton
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/9cac9a7bd570e3ad7aac
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: enemy/imp
@@ -2532,7 +2899,7 @@ relationships:
   object: stage/3-5
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#locations
     scope: Summoned by Vampire Lord; not a roaming enemy
     upstream_class: observed
   qualifiers:
@@ -2567,12 +2934,21 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/a7999a733461a7501441
+- subject: enemy/tree-spirit
+  predicate: related_reference
+  object: enemy/anaconda
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/a79c912a4a1b70ca435a
 - subject: enemy/mummy
   predicate: listed_in
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -2584,7 +2960,7 @@ relationships:
   object: stage/1-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -2615,7 +2991,7 @@ relationships:
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -2670,7 +3046,7 @@ relationships:
   object: stage/3-5
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -2702,7 +3078,7 @@ relationships:
   object: stage/1-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Path of Elite+, Stalwart
     upstream_class: observed
   qualifiers:
@@ -2730,6 +3106,16 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/aed9cfb941bdd5f1df52
+- subject: stage/5-5
+  predicate: related_reference
+  object: enemy/red-dragon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/afda6ab6a77b9f529447
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: mechanic/ring-activation
@@ -2817,6 +3203,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/b4698df14ffe64028d30
+- subject: enemy/leech
+  predicate: related_reference
+  object: enemy/pixie
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/b4ddf62b85d2cc705203
 - subject: build/early-game-balanced
   predicate: applies_to
   object: term/accuracy
@@ -2837,7 +3232,7 @@ relationships:
   object: stage/boss-run
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
     scope: T2 Boss Run
     upstream_class: observed
   qualifiers:
@@ -2862,6 +3257,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/b9f87717de743ea52dc3
+- subject: enemy/sticky-slime
+  predicate: related_reference
+  object: enemy/skeleton-archer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/ba11c3df978bdaab4f83
 - subject: boon/relentless-mark
   predicate: requires
   object: term/same-target
@@ -2891,7 +3295,7 @@ relationships:
   object: stage/3-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -2922,7 +3326,7 @@ relationships:
   object: stage/2-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations
     scope: Mutation Den
     upstream_class: observed
   qualifiers:
@@ -2981,12 +3385,22 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
     scope: Unknown equality of cap fraction is the critical condition.
   id: relationship/be5dc5baeb7b7bf6139f
+- subject: stage/4-5
+  predicate: related_reference
+  object: enemy/ice-fiend
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/bff80be47c7b22cba6f5
 - subject: enemy/vampire-lord
   predicate: listed_in
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -3083,7 +3497,7 @@ relationships:
   object: stage/1-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Path of Elite+, Stalwart
     upstream_class: observed
   qualifiers:
@@ -3109,7 +3523,7 @@ relationships:
   object: stage/area-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
@@ -3144,6 +3558,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/c80b68fe4b8a9550a139
+- subject: enemy/vampire-lords-bats
+  predicate: related_reference
+  object: enemy/vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/c880aa796abc5e19e447
 - subject: stage/1-2
   predicate: related_reference
   object: mechanic/extraction
@@ -3187,7 +3610,7 @@ relationships:
   object: stage/2-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -3200,6 +3623,15 @@ relationships:
   object: term/final-damage
   evidence: *id004
   id: relationship/cac5e9167f80e98525f3
+- subject: enemy/orc-warrior
+  predicate: related_reference
+  object: enemy/orc-chieftain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/caf7234eb89e9e25e1e5
 - subject: build/dagger-crit
   predicate: applies_to
   object: synergy/dagger-crit-chain
@@ -3210,13 +3642,22 @@ relationships:
   object: stage/zone-3
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
     floors: null
     mode: zone-roster
   id: relationship/cb30f7d7734f59590ed4
+- subject: enemy/venomous-skeleton
+  predicate: related_reference
+  object: enemy/rot-mage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/cccce558eeb9b3473304
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: mechanic/best-dagger
@@ -3231,6 +3672,15 @@ relationships:
   object: term/same-target
   evidence: *id008
   id: relationship/ce2190b5b3d4a1c18ed3
+- subject: enemy/tree-spirit
+  predicate: related_reference
+  object: enemy/forest-orc
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/ce39e153ba02abdd9714
 - subject: formula/relentless-mark-total
   predicate: derived_from
   object: boon/relentless-mark
@@ -3282,7 +3732,7 @@ relationships:
   object: stage/1-5
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -3483,6 +3933,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/db8e4d47ab95463495f6
+- subject: enemy/vampire-lord
+  predicate: related_reference
+  object: enemy/vampire-lords-bats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/dc3d6fb9fd885b2f10c3
 - subject: mechanic/deep-and-deep-plus
   predicate: related_reference
   object: mechanic/endless-dungeon
@@ -3533,7 +3992,7 @@ relationships:
   object: stage/1-2
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -3546,7 +4005,7 @@ relationships:
   object: stage/3-4a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -3559,7 +4018,7 @@ relationships:
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -3571,7 +4030,7 @@ relationships:
   object: stage/1-1
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -3620,19 +4079,28 @@ relationships:
   object: stage/3-5
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
     floors: null
     mode: standard
   id: relationship/e2c323a3fd3cb8ebd9ab
+- subject: enemy/forest-orc
+  predicate: related_reference
+  object: enemy/orc-warrior
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/e2cd3b17724f3c2c9c3b
 - subject: enemy/scorpion
   predicate: listed_in
   object: stage/3-5
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: roster
   qualifiers:
@@ -3653,6 +4121,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/e46983f64105081eeb53
+- subject: enemy/anaconda
+  predicate: related_reference
+  object: enemy/leech
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/e4915c72c09a8d3f1336
 - subject: mechanic/relentless-mark
   predicate: related_reference
   object: mechanic/best-dagger
@@ -3730,12 +4207,21 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/e91e7d73a0b3701866b1
+- subject: enemy/imp
+  predicate: related_reference
+  object: enemy/magic-imp
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/e98bf5286f33f906993f
 - subject: enemy/forest-orc
   predicate: listed_in
   object: stage/zone-2
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -3747,7 +4233,7 @@ relationships:
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -3858,6 +4344,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/f2724ce0eb7e316a360c
+- subject: enemy/venomous-skeleton
+  predicate: related_reference
+  object: enemy/scorpion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton
+    scope: Bestiary navigation link, not a causal combat relationship.
+    upstream_class: reference_link
+  id: relationship/f2fd278f667c10b9ba0f
 - subject: stage/4-5
   predicate: related_reference
   object: mechanic/accuracy-evasion
@@ -3915,7 +4410,7 @@ relationships:
   object: stage/1-3a
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
     scope: Only the listed stage, mode and floors.
     upstream_class: observed
   qualifiers:
@@ -3964,7 +4459,7 @@ relationships:
   object: stage/zone-1
   evidence:
     classification: developer_documented
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#locations
     scope: In-game Monster Compendium; exact floors unknown.
     upstream_class: roster
   qualifiers:
@@ -4018,7 +4513,7 @@ relationships:
   object: stage/3-5
   evidence:
     classification: direct_observation
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
     scope: Reflective variant before Floor 10
     upstream_class: observed
   qualifiers:

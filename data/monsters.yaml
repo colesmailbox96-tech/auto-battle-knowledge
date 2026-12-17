@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.1
+release_version: 0.2.2
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -7,12 +7,61 @@ canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
+  id: enemy/abyssal-monster
+  name: Abyssal Monster
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 56789
+    physical_attack: 400
+    physical_defense: 92
+    hit_bonus: 5
+    evasion_bonus: -20
+    attack_range: 1
+    movement_tiles_per_turn: 0.7
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/abyssal-monster
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#abyssal-monster
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/abyssal-monster
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1001
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/abyssal-monster#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 6
+  earliest_eligible_zone: 6
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
   id: enemy/anaconda
   name: Anaconda
   kind: monster
   aliases:
   - snake
-  base_stats: null
+  base_stats:
+    hp: 1280
+    physical_attack: 90
+    physical_defense: 15
+    hit_bonus: 5
+    evasion_bonus: 0
+    attack_range: 2
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: attack
     kind: ability
@@ -22,7 +71,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/anaconda
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#fact-attack
       scope: Misty Flood F6; the Monster Compendium advises keeping more than two tiles away.
       upstream_class: observed
   - id: hp-bound
@@ -39,7 +88,7 @@ entries:
       total_damage: 2839
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/anaconda
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#fact-hp-bound
       scope: Misty Flood F6; full-health target, assuming no other damage, healing or shielding.
       upstream_class: estimated
   locations:
@@ -49,7 +98,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/2-3a
@@ -58,20 +107,35 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   known_unknowns:
   - Exact HP
-  - Base ATK
   - Debuff magnitude and fixed duration
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1003
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 2
+  earliest_eligible_zone: 2
   related_entity_ids:
+  - enemy/leech
+  - enemy/pixie
+  - enemy/red-goblin
+  - enemy/tree-spirit
   - stage/2-3a
   - stage/zone-2
 - game_version: iOS v1.0.75
@@ -83,7 +147,17 @@ entries:
   - lizard
   - reflective ancient lizard
   - stalwart ancient lizard
-  base_stats: null
+  base_stats:
+    hp: 2640
+    physical_attack: 84
+    physical_defense: 19
+    hit_bonus: 5
+    evasion_bonus: -15
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: enrage
     kind: ability
@@ -93,7 +167,7 @@ entries:
     unit: damage multiplier
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard/ancient-lizard-stats-and-abilities
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#fact-enrage
       scope: Ordinary and Stalwart variants
       upstream_class: confirmed
   - id: barrier
@@ -104,7 +178,7 @@ entries:
     unit: turns
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard/ancient-lizard-stats-and-abilities
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#fact-barrier
       scope: 'Poison clear: Monster Compendium. Immunity: 5 turns in Stage 3-2.'
       upstream_class: confirmed
   - id: max-hp
@@ -115,7 +189,7 @@ entries:
     unit: hp
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard/ancient-lizard-stats-and-abilities
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#fact-max-hp
       scope: Trap Ruins 3-2, Sealed Vault F7
       upstream_class: estimated
   locations:
@@ -125,7 +199,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-1
@@ -134,7 +208,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/3-2
@@ -144,7 +218,7 @@ entries:
     note: Sealed Vault; also a Stalwart variant in the stage
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
       scope: Sealed Vault; also a Stalwart variant in the stage
       upstream_class: observed
   - stage: stage/3-5
@@ -153,24 +227,76 @@ entries:
     note: Reflective variant before Floor 10
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations
       scope: Reflective variant before Floor 10
       upstream_class: observed
   known_unknowns:
-  - Base ATK
   - Reflective scaling
   - Whether the poison immunity blocks unrelated debuffs
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1004
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 3
+  earliest_eligible_zone: 3
   related_entity_ids:
+  - enemy/scorpion
+  - enemy/venomous-skeleton
   - stage/3-1
   - stage/3-2
   - stage/3-5
   - stage/zone-3
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/bomb-slime
+  name: Bomb Slime
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 14163
+    physical_attack: 312
+    physical_defense: 10
+    hit_bonus: 5
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/bomb-slime
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#bomb-slime
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/bomb-slime
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1005
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/bomb-slime#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 5
+  earliest_eligible_zone: 5
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/dark-mage
@@ -178,7 +304,17 @@ entries:
   kind: monster
   aliases:
   - mage dark
-  base_stats: null
+  base_stats:
+    hp: 108
+    physical_attack: 26
+    physical_defense: 0
+    hit_bonus: 15
+    evasion_bonus: 3
+    attack_range: 5
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: explosion
     kind: ability
@@ -187,8 +323,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/dark-mage
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#fact-explosion
       scope: Zone 1 Monster Compendium
       upstream_class: confirmed
   - id: warning
@@ -198,8 +334,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/dark-mage
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#fact-warning
       scope: Zone 1 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -209,21 +345,309 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   known_unknowns:
   - Blind duration
   - Specific stages and floors
   - Max HP and magic ATK
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1006
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 1
+  earliest_eligible_zone: 1
   related_entity_ids:
+  - enemy/gargoyle
+  - enemy/rot-mage
+  - enemy/skeleton-archer
   - stage/zone-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/dark-wisp
+  name: Dark Wisp
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 24452
+    physical_attack: 378
+    physical_defense: 22
+    hit_bonus: 20
+    evasion_bonus: 25
+    attack_range: 3
+    movement_tiles_per_turn: 1.4
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-wisp
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-wisp
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-wisp
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1007
+  template_flags:
+    ranged: true
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-wisp#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 6
+  earliest_eligible_zone: 6
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/elite-dark-mage
+  name: Elite Dark Mage
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 28395
+    physical_attack: 396
+    physical_defense: 26
+    hit_bonus: 25
+    evasion_bonus: 0
+    attack_range: 4
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/elite-dark-mage
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#elite-dark-mage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/elite-dark-mage
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1008
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/elite-dark-mage#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 6
+  earliest_eligible_zone: 6
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/fallen-angel
+  name: Fallen Angel
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 48899
+    physical_attack: 443
+    physical_defense: 70
+    hit_bonus: 22
+    evasion_bonus: 10
+    attack_range: 1
+    movement_tiles_per_turn: 1.2
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fallen-angel
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fallen-angel
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fallen-angel
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1009
+  template_flags:
+    ranged: false
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fallen-angel#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 6
+  earliest_eligible_zone: 6
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/fire-ant
+  name: Fire Ant
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 14707
+    physical_attack: 253
+    physical_defense: 17
+    hit_bonus: 15
+    evasion_bonus: 10
+    attack_range: 1
+    movement_tiles_per_turn: 1.3
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-ant
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-ant
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-ant
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1010
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-ant#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 5
+  earliest_eligible_zone: 5
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/fire-dragon-hatchling
+  name: Fire Dragon Hatchling
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 19231
+    physical_attack: 284
+    physical_defense: 31
+    hit_bonus: 12
+    evasion_bonus: 18
+    attack_range: 3
+    movement_tiles_per_turn: 1.2
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-dragon-hatchling
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-dragon-hatchling
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-dragon-hatchling
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1012
+  template_flags:
+    ranged: true
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-dragon-hatchling#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 5
+  earliest_eligible_zone: 5
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/fire-elemental
+  name: Fire Elemental
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 21494
+    physical_attack: 291
+    physical_defense: 31
+    hit_bonus: 18
+    evasion_bonus: 0
+    attack_range: 4
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-elemental
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-elemental
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-elemental
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1011
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-elemental#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 5
+  earliest_eligible_zone: 5
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/fire-lizard
+  name: Fire Lizard
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 19818
+    physical_attack: 246
+    physical_defense: 39
+    hit_bonus: 10
+    evasion_bonus: -8
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-lizard
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-lizard
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-lizard
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1013
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-lizard#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 5
+  earliest_eligible_zone: 5
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/forest-orc
@@ -231,7 +655,17 @@ entries:
   kind: monster
   aliases:
   - orc forest
-  base_stats: null
+  base_stats:
+    hp: 1183
+    physical_attack: 95
+    physical_defense: 15
+    hit_bonus: 5
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: heavy-strike
     kind: ability
@@ -240,8 +674,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/forest-orc
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#fact-heavy-strike
       scope: Zone 2 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -251,28 +685,91 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   known_unknowns:
   - Defense bypass amount
   - Specific stages and floors
   - Max HP and ATK
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1014
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 2
+  earliest_eligible_zone: 2
   related_entity_ids:
+  - enemy/orc-chieftain
+  - enemy/orc-warrior
+  - enemy/tree-spirit
   - stage/zone-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/frost-spirit-totem
+  name: Frost Spirit Totem
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 1
+    physical_attack: 1
+    physical_defense: 0
+    hit_bonus: 0
+    evasion_bonus: 0
+    attack_range: 3
+    movement_tiles_per_turn: 0
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/frost-spirit-totem
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#frost-spirit-totem
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/frost-spirit-totem
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1045
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/frost-spirit-totem#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 99
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/gargoyle
   name: Gargoyle
   kind: monster
   aliases: []
-  base_stats: null
+  base_stats:
+    hp: 191
+    physical_attack: 23
+    physical_defense: 15
+    hit_bonus: 3
+    evasion_bonus: 20
+    attack_range: 1
+    movement_tiles_per_turn: 1.2
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: dive
     kind: ability
@@ -281,8 +778,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/gargoyle
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#fact-dive
       scope: Zone 1 Monster Compendium
       upstream_class: confirmed
   - id: hardening
@@ -292,8 +789,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/gargoyle
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#fact-hardening
       scope: Zone 1 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -303,21 +800,305 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   known_unknowns:
   - Hardening trigger and duration
   - Specific stages and floors
   - Max HP and ATK
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1015
+  template_flags:
+    ranged: false
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 1
+  earliest_eligible_zone: 1
   related_entity_ids:
+  - enemy/dark-mage
+  - enemy/orc-warrior
   - stage/zone-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/goblin-grenadier
+  name: Goblin Grenadier
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 836
+    physical_attack: 56
+    physical_defense: 10
+    hit_bonus: 5
+    evasion_bonus: 0
+    attack_range: 3
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-grenadier
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-grenadier
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-grenadier
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1043
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-grenadier#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/healing-spirit-totem
+  name: Healing Spirit Totem
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 1
+    physical_attack: 1
+    physical_defense: 0
+    hit_bonus: 0
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 0
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/healing-spirit-totem
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#healing-spirit-totem
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/healing-spirit-totem
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1046
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/healing-spirit-totem#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 99
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/hellhound
+  name: Hellhound
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 15837
+    physical_attack: 274
+    physical_defense: 24
+    hit_bonus: 20
+    evasion_bonus: 5
+    attack_range: 1
+    movement_tiles_per_turn: 1.4
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hellhound
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#hellhound
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hellhound
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1017
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hellhound#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 5
+  earliest_eligible_zone: 5
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/hydra-totem
+  name: Hydra Totem
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 1
+    physical_attack: 1
+    physical_defense: 0
+    hit_bonus: 0
+    evasion_bonus: 0
+    attack_range: 8
+    movement_tiles_per_turn: 0
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hydra-totem
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#hydra-totem
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hydra-totem
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1044
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hydra-totem#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 99
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/ice-demon
+  name: Ice Demon
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 11670
+    physical_attack: 233
+    physical_defense: 41
+    hit_bonus: 8
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-demon
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-demon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-demon
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1018
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-demon#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 4
+  earliest_eligible_zone: 4
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/ice-dwarf
+  name: Ice Dwarf
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 6863
+    physical_attack: 180
+    physical_defense: 34
+    hit_bonus: 8
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-dwarf
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-dwarf
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-dwarf
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1019
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-dwarf#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 4
+  earliest_eligible_zone: 4
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/ice-elemental
+  name: Ice Elemental
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 9611
+    physical_attack: 225
+    physical_defense: 26
+    hit_bonus: 15
+    evasion_bonus: 0
+    attack_range: 4
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-elemental
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-elemental
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-elemental
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1020
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-elemental#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 4
+  earliest_eligible_zone: 4
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/imp
@@ -325,7 +1106,17 @@ entries:
   kind: monster
   aliases:
   - lifesteal imp
-  base_stats: null
+  base_stats:
+    hp: 83
+    physical_attack: 23
+    physical_defense: 3
+    hit_bonus: 3
+    evasion_bonus: 12
+    attack_range: 1
+    movement_tiles_per_turn: 1.3
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: flee
     kind: ability
@@ -334,8 +1125,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-flee
       scope: Zone 1 Monster Compendium
       upstream_class: confirmed
   - id: hit-type
@@ -346,7 +1137,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp/floor-1-imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-hit-type
       scope: Stages 1-2 and 1-5. Floor 1 in Stage 1-5.
       upstream_class: observed
   - id: f1-lethal
@@ -367,7 +1158,7 @@ entries:
       damage: 84
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp/floor-1-imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-f1-lethal
       scope: Ordinary Floor 1; not max HP
       upstream_class: observed
   - id: deep-hp
@@ -378,7 +1169,7 @@ entries:
     unit: hp
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp/deep-imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-deep-hp
       scope: 1-1 · Deep+ F5
       upstream_class: estimated
   locations:
@@ -388,7 +1179,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/1-1
@@ -397,7 +1188,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-1
@@ -407,7 +1198,7 @@ entries:
     mode: deep-plus
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-2
@@ -416,7 +1207,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-3a
@@ -425,7 +1216,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-5
@@ -434,20 +1225,33 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   known_unknowns:
   - Ordinary max HP
-  - Base ATK
   - Lifesteal percentage
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1023
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 1
+  earliest_eligible_zone: 1
   related_entity_ids:
+  - enemy/magic-imp
+  - enemy/sticky-slime
   - mechanic/enemy-hp-scaling
   - stage/1-1
   - stage/1-2
@@ -460,7 +1264,17 @@ entries:
   name: Leech
   kind: monster
   aliases: []
-  base_stats: null
+  base_stats:
+    hp: 984
+    physical_attack: 54
+    physical_defense: 15
+    hit_bonus: 0
+    evasion_bonus: -15
+    attack_range: 1
+    movement_tiles_per_turn: 0.8
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: latch
     kind: ability
@@ -469,8 +1283,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#fact-latch
       scope: Zone 2 Monster Compendium
       upstream_class: confirmed
   - id: physical
@@ -481,7 +1295,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#fact-physical
       scope: Misty Flood F3; individual attack rate unknown.
       upstream_class: observed
   - id: hp-bound
@@ -498,7 +1312,7 @@ entries:
       total_damage: 2195
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#fact-hp-bound
       scope: Misty Flood F6; full-health target, assuming no other damage, healing or shielding.
       upstream_class: estimated
   locations:
@@ -508,7 +1322,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/2-3a
@@ -521,23 +1335,76 @@ entries:
     note: 'F3: Mutation Den'
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations
       scope: 'F3: Mutation Den'
       upstream_class: observed
   known_unknowns:
   - Exact HP
   - Per-enemy strike count
-  - Base ATK
   - Healing amount
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1025
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 2
+  earliest_eligible_zone: 2
   related_entity_ids:
+  - enemy/anaconda
+  - enemy/pixie
+  - enemy/red-goblin
   - stage/2-3a
   - stage/zone-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/little-ice-demon
+  name: Little Ice Demon
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 5490
+    physical_attack: 195
+    physical_defense: 23
+    hit_bonus: 8
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 1.1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/little-ice-demon
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#little-ice-demon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/little-ice-demon
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1022
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/little-ice-demon#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 4
+  earliest_eligible_zone: 4
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/magic-imp
@@ -545,7 +1412,17 @@ entries:
   kind: monster
   aliases:
   - magicimp
-  base_stats: null
+  base_stats:
+    hp: 2712
+    physical_attack: 113
+    physical_defense: 7
+    hit_bonus: 18
+    evasion_bonus: 20
+    attack_range: 3
+    movement_tiles_per_turn: 1.3
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: magic
     kind: ability
@@ -554,8 +1431,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/magic-imp
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#fact-magic
       scope: Zone 3 Monster Compendium
       upstream_class: confirmed
   - id: identity
@@ -566,7 +1443,7 @@ entries:
     unit: null
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/magic-imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#fact-identity
       scope: In-game Stage 3-5 roster
       upstream_class: roster
   locations:
@@ -576,7 +1453,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-5
@@ -584,20 +1461,34 @@ entries:
     mode: standard
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   known_unknowns:
   - Spawn floors
   - Cast rate and magic damage
   - Max HP and defenses
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1026
+  template_flags:
+    ranged: true
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 3
+  earliest_eligible_zone: 3
   related_entity_ids:
+  - enemy/imp
+  - enemy/rot-mage
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
@@ -606,7 +1497,17 @@ entries:
   name: Mummy
   kind: monster
   aliases: []
-  base_stats: null
+  base_stats:
+    hp: 5034
+    physical_attack: 109
+    physical_defense: 35
+    hit_bonus: 3
+    evasion_bonus: -15
+    attack_range: 1
+    movement_tiles_per_turn: 0.7
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: seal
     kind: ability
@@ -616,7 +1517,7 @@ entries:
     unit: turns
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/mummy/mummy-abilities
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#fact-seal
       scope: 'Contact trigger: Zone 3 Monster Compendium.'
       upstream_class: confirmed
   - id: slow-weak
@@ -626,8 +1527,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/mummy
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#fact-slow-weak
       scope: Zone 3 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -637,7 +1538,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-5
@@ -645,22 +1546,74 @@ entries:
     mode: standard
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   known_unknowns:
-  - Max HP
+  - Encounter max HP (after floor and variant scaling)
   - Base ATK and defenses
   - Specific floors
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1027
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 3
+  earliest_eligible_zone: 3
   related_entity_ids:
+  - enemy/vampire-lord
   - stage/3-5
   - stage/zone-3
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/mystic-lizard
+  name: Mystic Lizard
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 33125
+    physical_attack: 361
+    physical_defense: 66
+    hit_bonus: 15
+    evasion_bonus: -8
+    attack_range: 1
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mystic-lizard
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mystic-lizard
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mystic-lizard
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1028
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mystic-lizard#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 6
+  earliest_eligible_zone: 6
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/orc-warrior
@@ -668,7 +1621,17 @@ entries:
   kind: monster
   aliases:
   - warrior orc
-  base_stats: null
+  base_stats:
+    hp: 206
+    physical_attack: 29
+    physical_defense: 12
+    hit_bonus: 2
+    evasion_bonus: -8
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: heavy-strike
     kind: ability
@@ -677,8 +1640,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-warrior
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#fact-heavy-strike
       scope: Zone 1 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -688,28 +1651,92 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   known_unknowns:
   - Defense bypass amount
   - Specific stages and floors
   - Max HP and ATK
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1030
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 1
+  earliest_eligible_zone: 1
   related_entity_ids:
+  - enemy/forest-orc
+  - enemy/gargoyle
+  - enemy/orc-chieftain
   - stage/zone-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/otherworldly-mage
+  name: Otherworldly Mage
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 43378
+    physical_attack: 421
+    physical_defense: 44
+    hit_bonus: 25
+    evasion_bonus: 0
+    attack_range: 4
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/otherworldly-mage
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#otherworldly-mage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/otherworldly-mage
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1002
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/otherworldly-mage#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 6
+  earliest_eligible_zone: 6
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/pixie
   name: Pixie
   kind: monster
   aliases: []
-  base_stats: null
+  base_stats:
+    hp: 544
+    physical_attack: 60
+    physical_defense: 3
+    hit_bonus: 5
+    evasion_bonus: 25
+    attack_range: 3
+    movement_tiles_per_turn: 1.5
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: retreat-heal
     kind: ability
@@ -718,8 +1745,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/pixie
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#fact-retreat-heal
       scope: Zone 2 Monster Compendium
       upstream_class: confirmed
   - id: magic
@@ -730,7 +1757,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/pixie
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#fact-magic
       scope: Misty Flood F3, Mutation Den; individual attack rate unknown.
       upstream_class: observed
   locations:
@@ -740,7 +1767,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/2-3a
@@ -750,21 +1777,35 @@ entries:
     note: Mutation Den
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations
       scope: Mutation Den
       upstream_class: observed
   known_unknowns:
-  - Max HP
+  - Encounter max HP (after floor and variant scaling)
   - Base magic ATK
   - Individual cast count
   - Healing amount and targets
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1031
+  template_flags:
+    ranged: true
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 2
+  earliest_eligible_zone: 2
   related_entity_ids:
+  - enemy/anaconda
+  - enemy/leech
   - stage/2-3a
   - stage/zone-2
 - game_version: iOS v1.0.75
@@ -775,7 +1816,17 @@ entries:
   aliases:
   - throwing goblin
   - goblin minion
-  base_stats: null
+  base_stats:
+    hp: 836
+    physical_attack: 56
+    physical_defense: 10
+    hit_bonus: 5
+    evasion_bonus: 0
+    attack_range: 1
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: ranged
     kind: ability
@@ -785,7 +1836,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-ranged
       scope: Misty Flood F6
       upstream_class: observed
   - id: hp-bound
@@ -803,7 +1854,7 @@ entries:
       sample_count: 2
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-hp-bound
       scope: Misty Flood F6; full-health target, assuming no other damage, healing or shielding.
       upstream_class: estimated
   - id: split
@@ -814,7 +1865,7 @@ entries:
     unit: minions
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-split
       scope: T1 Goblin King Boss Run, with Split Minions upgrade
       upstream_class: observed
   - id: rush
@@ -824,8 +1875,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-rush
       scope: Zone 2 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -835,7 +1886,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/2-3a
@@ -845,7 +1896,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/boss-run
@@ -854,20 +1905,34 @@ entries:
     note: T1 Goblin King adds
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations
       scope: T1 Goblin King adds
       upstream_class: observed
   known_unknowns:
   - Exact HP
   - DEF Down duration and amount
-  - Base ATK
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1034
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 2
+  earliest_eligible_zone: 2
   related_entity_ids:
+  - enemy/anaconda
+  - enemy/goblin-king
+  - enemy/leech
   - stage/2-3a
   - stage/boss-run
   - stage/zone-2
@@ -877,7 +1942,17 @@ entries:
   name: Rot Mage
   kind: monster
   aliases: []
-  base_stats: null
+  base_stats:
+    hp: 3098
+    physical_attack: 120
+    physical_defense: 12
+    hit_bonus: 15
+    evasion_bonus: 0
+    attack_range: 4
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: blind
     kind: ability
@@ -886,8 +1961,8 @@ entries:
     quantity: 3
     unit: turns
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/rot-mage
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#fact-blind
       scope: Zone 3 Monster Compendium
       upstream_class: confirmed
   - id: location
@@ -898,7 +1973,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/rot-mage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#fact-location
       scope: Stage 3-4A; exact floor unknown.
       upstream_class: observed
   locations:
@@ -908,7 +1983,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-4a
@@ -916,7 +1991,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/3-5
@@ -924,19 +1999,34 @@ entries:
     mode: standard
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   known_unknowns:
   - Cast interval and damage
   - Max HP and defenses
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1035
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 3
+  earliest_eligible_zone: 3
   related_entity_ids:
+  - enemy/dark-mage
+  - enemy/magic-imp
+  - enemy/venomous-skeleton
   - stage/3-4a
   - stage/3-5
   - stage/zone-3
@@ -947,7 +2037,17 @@ entries:
   kind: monster
   aliases:
   - iron shell scorpion
-  base_stats: null
+  base_stats:
+    hp: 1936
+    physical_attack: 86
+    physical_defense: 12
+    hit_bonus: 8
+    evasion_bonus: -8
+    attack_range: 1
+    movement_tiles_per_turn: 0.8
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: poison
     kind: ability
@@ -956,8 +2056,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#fact-poison
       scope: Zone 3 Monster Compendium
       upstream_class: confirmed
   - id: freeze
@@ -969,7 +2069,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion/scorpion-and-iron-shell
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#fact-freeze
       scope: Trap Ruins 3-2; ordinary F7 and Elite+ Iron Shell F8
       upstream_class: observed
   - id: crit
@@ -980,7 +2080,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion/scorpion-and-iron-shell
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#fact-crit
       scope: Elite+ Iron Shell F8; the reduction amount is unknown
       upstream_class: observed
   locations:
@@ -990,7 +2090,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-1
@@ -998,7 +2098,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/3-2
@@ -1007,7 +2107,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/3-2
@@ -1017,7 +2117,7 @@ entries:
     note: Elite+ Iron Shell
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
       scope: Elite+ Iron Shell
       upstream_class: observed
   - stage: stage/3-4a
@@ -1026,7 +2126,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/3-5
@@ -1034,20 +2134,33 @@ entries:
     mode: standard
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   known_unknowns:
-  - Max HP
-  - Base ATK
+  - Encounter max HP (after floor and variant scaling)
   - Exact crit chance reduction
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1036
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 3
+  earliest_eligible_zone: 3
   related_entity_ids:
+  - enemy/ancient-lizard
+  - enemy/venomous-skeleton
   - mechanic/broken-luck
   - stage/3-1
   - stage/3-2
@@ -1062,7 +2175,17 @@ entries:
   aliases:
   - archer
   - berserker skeleton archer
-  base_stats: null
+  base_stats:
+    hp: 77
+    physical_attack: 23
+    physical_defense: 0
+    hit_bonus: 12
+    evasion_bonus: 0
+    attack_range: 4
+    movement_tiles_per_turn: 1
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: attack
     kind: ability
@@ -1072,7 +2195,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer/skeleton-archer-stats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#fact-attack
       scope: 'Ranged physical attack in 1-1 and 1-2. Retreat: Zone 1 Monster Compendium.'
       upstream_class: observed
   - id: berserker
@@ -1083,7 +2206,7 @@ entries:
     unit: percent hp
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer/skeleton-archer-stats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#fact-berserker
       scope: Berserker; exact bonus unknown
       upstream_class: confirmed
   - id: deep-hp
@@ -1104,7 +2227,7 @@ entries:
       estimate: 4781
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer/skeleton-archer-stats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#fact-deep-hp
       scope: Stage 1-1 Deep+
       upstream_class: estimated
   locations:
@@ -1114,7 +2237,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/1-1
@@ -1124,7 +2247,7 @@ entries:
     mode: deep-plus
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-2
@@ -1132,23 +2255,115 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   known_unknowns:
   - Standard-mode max HP
-  - Base ATK
   - Berserker attack increase
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1037
+  template_flags:
+    ranged: true
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 1
+  earliest_eligible_zone: 1
   related_entity_ids:
+  - enemy/dark-mage
+  - enemy/sticky-slime
+  - enemy/venomous-skeleton
   - stage/1-1
   - stage/1-2
   - stage/zone-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/snow-cloud
+  name: Snow Cloud
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 5835
+    physical_attack: 184
+    physical_defense: 19
+    hit_bonus: 5
+    evasion_bonus: 18
+    attack_range: 1
+    movement_tiles_per_turn: 1.2
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snow-cloud
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#snow-cloud
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snow-cloud
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1038
+  template_flags:
+    ranged: false
+    flying: true
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snow-cloud#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 4
+  earliest_eligible_zone: 4
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/snowball-monster
+  name: Snowball Monster
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 14415
+    physical_attack: 206
+    physical_defense: 60
+    hit_bonus: 0
+    evasion_bonus: -20
+    attack_range: 1
+    movement_tiles_per_turn: 0.7
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snowball-monster
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#snowball-monster
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snowball-monster
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1039
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snowball-monster#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 4
+  earliest_eligible_zone: 4
+  related_entity_ids: []
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: enemy/sticky-slime
@@ -1158,7 +2373,17 @@ entries:
   - slime
   - small slime
   - stalwart sticky slime
-  base_stats: null
+  base_stats:
+    hp: 152
+    physical_attack: 20
+    physical_defense: 9
+    hit_bonus: 0
+    evasion_bonus: -10
+    attack_range: 1
+    movement_tiles_per_turn: 0.8
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: split
     kind: ability
@@ -1169,7 +2394,7 @@ entries:
     unit: percent
     evidence:
       classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/floor-1-ordinary
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-split
       scope: Ordinary Sticky Slime; snare and loot are in the Monster Compendium.
       upstream_class: confirmed
   - id: f1-lethal
@@ -1189,7 +2414,7 @@ entries:
       offspring: 21
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/floor-1-ordinary
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-f1-lethal
       scope: 1-1 → 1-2; ordinary Floor 1; not max HP.
       upstream_class: observed
   - id: stalwart-cap
@@ -1222,7 +2447,7 @@ entries:
       cap: 397
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/stalwart-damage-caps
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-stalwart-cap
       scope: 1-1 → 1-2; per-hit cap, not max HP.
       upstream_class: observed
   - id: deep-plus-hp
@@ -1242,7 +2467,7 @@ entries:
       offspring_estimate: 566
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/deep-hp
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-deep-plus-hp
       scope: 1-1 Deep+; parent
       upstream_class: estimated
   - id: 1-1-critical-kill
@@ -1253,7 +2478,7 @@ entries:
     unit: health damage
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/reading-killing-damage
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-1-1-critical-kill
       scope: Stage 1-1; floor unknown. Lethal damage, not max HP or base ATK.
       upstream_class: observed
   locations:
@@ -1263,7 +2488,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/1-1
@@ -1272,7 +2497,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-1
@@ -1282,7 +2507,7 @@ entries:
     mode: deep-plus
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-1
@@ -1295,7 +2520,7 @@ entries:
     note: Path of Elite+, Stalwart
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Path of Elite+, Stalwart
       upstream_class: observed
   - stage: stage/1-2
@@ -1304,7 +2529,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/1-2
@@ -1315,7 +2540,7 @@ entries:
     note: Path of Elite+, Stalwart
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Path of Elite+, Stalwart
       upstream_class: observed
   - stage: stage/1-3a
@@ -1325,7 +2550,7 @@ entries:
     note: Path of Elite+, Stalwart
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Path of Elite+, Stalwart
       upstream_class: observed
   - stage: stage/1-3a
@@ -1335,20 +2560,33 @@ entries:
     note: Max HP unknown at this floor.
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations
       scope: Max HP unknown at this floor.
       upstream_class: observed
   known_unknowns:
   - Ordinary max HP
-  - Base ATK
   - Global stage multiplier
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1016
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 1
+  earliest_eligible_zone: 1
   related_entity_ids:
+  - enemy/imp
+  - enemy/skeleton-archer
   - mechanic/enemy-hp-scaling
   - stage/1-1
   - stage/1-2
@@ -1361,7 +2599,17 @@ entries:
   name: Tree Spirit
   kind: monster
   aliases: []
-  base_stats: null
+  base_stats:
+    hp: 1627
+    physical_attack: 82
+    physical_defense: 26
+    hit_bonus: 0
+    evasion_bonus: -20
+    attack_range: 1
+    movement_tiles_per_turn: 0.7
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: root
     kind: ability
@@ -1370,8 +2618,8 @@ entries:
     quantity: 1
     unit: turns
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/tree-spirit
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#fact-root
       scope: Zone 2 Monster Compendium
       upstream_class: confirmed
   - id: tangle
@@ -1381,8 +2629,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/tree-spirit
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#fact-tangle
       scope: Zone 2 Monster Compendium
       upstream_class: confirmed
   locations:
@@ -1392,7 +2640,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   known_unknowns:
@@ -1400,13 +2648,27 @@ entries:
   - Slow amount and duration
   - Specific stages and floors
   - Max HP and ATK
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1040
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 2
+  earliest_eligible_zone: 2
   related_entity_ids:
+  - enemy/anaconda
+  - enemy/forest-orc
   - stage/zone-2
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -1429,7 +2691,7 @@ entries:
     unit: hp
     evidence:
       classification: mathematical_inference
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#fact-bat-hp
       scope: Path of Elite+, Retreat ↑↑
       upstream_class: estimated
   - id: bat-break
@@ -1440,7 +2702,7 @@ entries:
     unit: break reduction
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#fact-bat-break
       scope: Stage 3-5 F10
       upstream_class: observed
   - id: bat-heal
@@ -1451,7 +2713,7 @@ entries:
     unit: hp
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#fact-bat-heal
       scope: Stage 3-5 F10, Path of Elite+, Retreat ↑↑
       upstream_class: observed
   locations:
@@ -1462,19 +2724,21 @@ entries:
     note: Summoned by Vampire Lord; not a roaming enemy
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#locations
       scope: Summoned by Vampire Lord; not a roaming enemy
       upstream_class: observed
   known_unknowns:
   - Multiple-bat merge scaling
   - HP in other modes
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
   related_entity_ids:
+  - enemy/vampire-lord
   - mechanic/ice-vortex
   - mechanic/vampire-lord-healing
   - stage/3-5
@@ -1485,7 +2749,17 @@ entries:
   kind: monster
   aliases:
   - venom skeleton
-  base_stats: null
+  base_stats:
+    hp: 2140
+    physical_attack: 92
+    physical_defense: 7
+    hit_bonus: 5
+    evasion_bonus: 10
+    attack_range: 1
+    movement_tiles_per_turn: 0.9
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
   facts:
   - id: poison-cloud
     kind: ability
@@ -1494,8 +2768,8 @@ entries:
     quantity: null
     unit: null
     evidence:
-      classification: null
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/venomous-skeleton
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#fact-poison-cloud
       scope: Zone 3 Monster Compendium
       upstream_class: confirmed
   - id: freeze
@@ -1506,7 +2780,7 @@ entries:
     unit: null
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/venomous-skeleton
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#fact-freeze
       scope: Trap Ruins 3-2
       upstream_class: observed
   locations:
@@ -1516,7 +2790,7 @@ entries:
     note: In-game Monster Compendium; exact floors unknown.
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
       scope: In-game Monster Compendium; exact floors unknown.
       upstream_class: roster
   - stage: stage/3-2
@@ -1524,7 +2798,7 @@ entries:
     mode: standard
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: observed
   - stage: stage/3-4a
@@ -1534,7 +2808,7 @@ entries:
     note: Also appears earlier in the stage
     evidence:
       classification: direct_observation
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
       scope: Also appears earlier in the stage
       upstream_class: observed
   - stage: stage/3-5
@@ -1542,21 +2816,74 @@ entries:
     mode: standard
     evidence:
       classification: developer_documented
-      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations
       scope: Only the listed stage, mode and floors.
       upstream_class: roster
   known_unknowns:
-  - Max HP
-  - Base ATK
+  - Encounter max HP (after floor and variant scaling)
   - Poison damage, timer and radius
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
-    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton
+    scope: Evidence and encounter scope are attached to each value.
     upstream_class: bestiary_record
+  template_id: monster/1032
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 3
+  earliest_eligible_zone: 3
   related_entity_ids:
+  - enemy/ancient-lizard
+  - enemy/rot-mage
+  - enemy/scorpion
+  - enemy/skeleton-archer
   - stage/3-2
   - stage/3-4a
   - stage/3-5
   - stage/zone-3
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/void-tentacle
+  name: Void Tentacle
+  kind: monster
+  aliases: []
+  base_stats:
+    hp: 1
+    physical_attack: 0
+    physical_defense: 0
+    hit_bonus: 0
+    evasion_bonus: 0
+    attack_range: 0
+    movement_tiles_per_turn: 0
+    melee_damage_multiplier: 1
+    ranged_damage_multiplier: 1
+    special_damage_multiplier: 1
+  facts: []
+  locations: []
+  known_unknowns: []
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/void-tentacle
+  legacy_reference_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#void-tentacle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/void-tentacle
+    scope: Evidence and encounter scope are attached to each value.
+    upstream_class: bestiary_record
+  template_id: monster/1047
+  template_flags:
+    ranged: false
+    flying: false
+  base_stats_evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/void-tentacle#base-stats
+    scope: Base template only; not scaled encounter or damage-log stats.
+    upstream_class: game_template
+  template_zone_gate: 99
+  related_entity_ids: []

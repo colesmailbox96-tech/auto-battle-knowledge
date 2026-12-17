@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.1
+release_version: 0.2.2
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -641,6 +641,7 @@ entries:
   description: Use an Axe you can hit with. Break the Ice Fiend's Barrier, then use the opening to deal
     damage. Build enough sustain to live through its icicles while the Barrier is up.
   related_entity_ids:
+  - enemy/ice-fiend
   - mechanic/accuracy-evasion
   - mechanic/weapon-classes
   - stage/4-4a
@@ -790,6 +791,7 @@ entries:
   description: Bring a Greatsword with enough Accuracy to land hits. Red Dragon's scales resist magic;
     a Greatsword is the compendium's answer. Keep health in reserve for charges and breath.
   related_entity_ids:
+  - enemy/red-dragon
   - mechanic/accuracy-evasion
   - mechanic/weapon-classes
   - stage/5-4a
@@ -921,6 +923,7 @@ entries:
     HP to survive attacks between damage windows.
   related_entity_ids:
   - boon/weak-point-analysis
+  - enemy/cosmic-void
   - mechanic/critical-damage
   - mechanic/weapon-damage
   - stage/6-4

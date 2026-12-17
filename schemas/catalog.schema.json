@@ -41,7 +41,8 @@
         "mechanics.json",
         "knowledge.json",
         "campaign.json",
-        "build-guides.json"
+        "build-guides.json",
+        "bestiary-templates.json"
       ],
       "additionalProperties": {
         "type": "object",

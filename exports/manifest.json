@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_version": "0.2.1",
+  "release_version": "0.2.2",
   "codex_revision": 25,
   "game_version": "iOS v1.0.75",
   "last_verified": "2026-12-17",
@@ -12,23 +12,27 @@
     },
     "bestiary.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary.json",
-      "sha256": "63401026cc92ff10549438af958e3753f2ed09bcd65e0104f09195451ac3fc77"
+      "sha256": "82b28ea3b61216866cf2f40b9a2b6f2100a5b21ad20d2a992f7dab69cdf3c3bf"
     },
     "mechanics.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics.json",
-      "sha256": "209a1f0f50fc6a837aa7a8d35b1084a1732a1274837dcc9c67b1a5d48e24b1ac"
+      "sha256": "6e55bff11298cfd2f8c436fb17ad458d2e88a8ca5c0ee5fc131235daef61d15d"
     },
     "knowledge.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge.json",
-      "sha256": "cb2c2fb32f601196ba574c11d56728a7a7ec3347a166d8cf767a7559550b0b51"
+      "sha256": "59c0358f208879cef1174c5984605fd3f3abf632453c0156aa81163ccdd01f6a"
     },
     "campaign.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/campaign.json",
-      "sha256": "ad825466dbd213f55d2be875092e8c944c3169ffd640ae4e1213e2ed38a836c1"
+      "sha256": "1e643449678b2fcf8bd2a5f1bd5b02b38f03537b05e948789f56c4f2e210e986"
     },
     "build-guides.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/build-guides.json",
       "sha256": "98d1d1e2c1440a72c7f2f40e82dbd531911155c9c93c0475d986147a0825d433"
+    },
+    "bestiary-templates.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-templates.json",
+      "sha256": "cb45b7fb3a3f9f4f2172c6e632d2c16504571745fa5f509c6347c0b83c6a423c"
     }
   }
 }

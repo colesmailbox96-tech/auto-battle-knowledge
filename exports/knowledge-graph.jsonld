@@ -24,7 +24,7 @@
       "@type": "schema:Dataset",
       "name": "Auto-Battle Codex knowledge graph",
       "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge/",
-      "schema:version": "0.2.1",
+      "schema:version": "0.2.2",
       "schema:dateModified": "2026-12-17",
       "schema:license": "https://creativecommons.org/licenses/by/4.0/"
     },
@@ -5479,22 +5479,112 @@
       ]
     },
     {
+      "@id": "urn:abt-codex:enemy/abyssal-monster",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Abyssal Monster",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/abyssal-monster",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/abyssal-monster",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 56789,
+        "physical_attack": 400,
+        "physical_defense": 92,
+        "hit_bonus": 5,
+        "evasion_bonus": -20,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.7,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/abyssal-monster#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1001",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#abyssal-monster",
+      "related_entity_ids": []
+    },
+    {
       "@id": "urn:abt-codex:enemy/anaconda",
       "@type": [
         "schema:Thing",
         "Monster"
       ],
       "name": "Anaconda",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 1280,
+        "physical_attack": 90,
+        "physical_defense": 15,
+        "hit_bonus": 5,
+        "evasion_bonus": 0,
+        "attack_range": 2,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1003",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/2-3a",
+          "floors": [
+            6
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/leech",
+        "urn:abt-codex:enemy/pixie",
+        "urn:abt-codex:enemy/red-goblin",
+        "urn:abt-codex:enemy/tree-spirit",
         "urn:abt-codex:stage/2-3a",
         "urn:abt-codex:stage/zone-2"
       ]
@@ -5506,20 +5596,189 @@
         "Monster"
       ],
       "name": "Ancient Lizard",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 2640,
+        "physical_attack": 84,
+        "physical_defense": 19,
+        "hit_bonus": 5,
+        "evasion_bonus": -15,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1004",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-1",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-2",
+          "floors": [
+            7
+          ],
+          "mode": "standard",
+          "note": "Sealed Vault; also a Stalwart variant in the stage",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
+            "scope": "Sealed Vault; also a Stalwart variant in the stage",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "standard",
+          "note": "Reflective variant before Floor 10",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
+            "scope": "Reflective variant before Floor 10",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/scorpion",
+        "urn:abt-codex:enemy/venomous-skeleton",
         "urn:abt-codex:stage/3-1",
         "urn:abt-codex:stage/3-2",
         "urn:abt-codex:stage/3-5",
         "urn:abt-codex:stage/zone-3"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/bomb-slime",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Bomb Slime",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/bomb-slime",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/bomb-slime",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 14163,
+        "physical_attack": 312,
+        "physical_defense": 10,
+        "hit_bonus": 5,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/bomb-slime#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1005",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#bomb-slime",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/cosmic-void",
+      "@type": [
+        "schema:Thing",
+        "Boss"
+      ],
+      "name": "Cosmic Void",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 2282208,
+        "physical_attack": 5403,
+        "physical_defense": 21,
+        "hit_bonus": 28,
+        "evasion_bonus": -30,
+        "attack_range": 99,
+        "movement_tiles_per_turn": 0,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1042",
+      "strategy_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+      "locations": [
+        {
+          "stage": "stage/6-5",
+          "floors": null,
+          "mode": "boss",
+          "note": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+          "evidence": {
+            "classification": null,
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void#locations",
+            "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+            "upstream_class": "template_roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#cosmic-void",
+      "related_entity_ids": [
+        "urn:abt-codex:stage/6-5"
       ]
     },
     {
@@ -5529,18 +5788,328 @@
         "Monster"
       ],
       "name": "Dark Mage",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 108,
+        "physical_attack": 26,
+        "physical_defense": 0,
+        "hit_bonus": 15,
+        "evasion_bonus": 3,
+        "attack_range": 5,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1006",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/gargoyle",
+        "urn:abt-codex:enemy/rot-mage",
+        "urn:abt-codex:enemy/skeleton-archer",
         "urn:abt-codex:stage/zone-1"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/dark-wisp",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Dark Wisp",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-wisp",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-wisp",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 24452,
+        "physical_attack": 378,
+        "physical_defense": 22,
+        "hit_bonus": 20,
+        "evasion_bonus": 25,
+        "attack_range": 3,
+        "movement_tiles_per_turn": 1.4,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-wisp#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1007",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-wisp",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/elite-dark-mage",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Elite Dark Mage",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/elite-dark-mage",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/elite-dark-mage",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 28395,
+        "physical_attack": 396,
+        "physical_defense": 26,
+        "hit_bonus": 25,
+        "evasion_bonus": 0,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/elite-dark-mage#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1008",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#elite-dark-mage",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/fallen-angel",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Fallen Angel",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fallen-angel",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fallen-angel",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 48899,
+        "physical_attack": 443,
+        "physical_defense": 70,
+        "hit_bonus": 22,
+        "evasion_bonus": 10,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.2,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fallen-angel#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1009",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fallen-angel",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/fire-ant",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Fire Ant",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-ant",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-ant",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 14707,
+        "physical_attack": 253,
+        "physical_defense": 17,
+        "hit_bonus": 15,
+        "evasion_bonus": 10,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.3,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-ant#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1010",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-ant",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/fire-dragon-hatchling",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Fire Dragon Hatchling",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-dragon-hatchling",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-dragon-hatchling",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 19231,
+        "physical_attack": 284,
+        "physical_defense": 31,
+        "hit_bonus": 12,
+        "evasion_bonus": 18,
+        "attack_range": 3,
+        "movement_tiles_per_turn": 1.2,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-dragon-hatchling#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1012",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-dragon-hatchling",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/fire-elemental",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Fire Elemental",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-elemental",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-elemental",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 21494,
+        "physical_attack": 291,
+        "physical_defense": 31,
+        "hit_bonus": 18,
+        "evasion_bonus": 0,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-elemental#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1011",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-elemental",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/fire-lizard",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Fire Lizard",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-lizard",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-lizard",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 19818,
+        "physical_attack": 246,
+        "physical_defense": 39,
+        "hit_bonus": 10,
+        "evasion_bonus": -8,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/fire-lizard#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1013",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#fire-lizard",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/forest-orc",
@@ -5549,18 +6118,94 @@
         "Monster"
       ],
       "name": "Forest Orc",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 1183,
+        "physical_attack": 95,
+        "physical_defense": 15,
+        "hit_bonus": 5,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1014",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/orc-chieftain",
+        "urn:abt-codex:enemy/orc-warrior",
+        "urn:abt-codex:enemy/tree-spirit",
         "urn:abt-codex:stage/zone-2"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/frost-spirit-totem",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Frost Spirit Totem",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/frost-spirit-totem",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/frost-spirit-totem",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 1,
+        "physical_attack": 1,
+        "physical_defense": 0,
+        "hit_bonus": 0,
+        "evasion_bonus": 0,
+        "attack_range": 3,
+        "movement_tiles_per_turn": 0,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/frost-spirit-totem#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1045",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#frost-spirit-totem",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/gargoyle",
@@ -5569,18 +6214,93 @@
         "Monster"
       ],
       "name": "Gargoyle",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 191,
+        "physical_attack": 23,
+        "physical_defense": 15,
+        "hit_bonus": 3,
+        "evasion_bonus": 20,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.2,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1015",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/dark-mage",
+        "urn:abt-codex:enemy/orc-warrior",
         "urn:abt-codex:stage/zone-1"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/goblin-grenadier",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Goblin Grenadier",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-grenadier",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-grenadier",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 836,
+        "physical_attack": 56,
+        "physical_defense": 10,
+        "hit_bonus": 5,
+        "evasion_bonus": 0,
+        "attack_range": 3,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-grenadier#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1043",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-grenadier",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/goblin-king",
@@ -5589,21 +6309,382 @@
         "Boss"
       ],
       "name": "Goblin King",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 25740,
+        "physical_attack": 90,
+        "physical_defense": 3,
+        "hit_bonus": 18,
+        "evasion_bonus": 12,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1.2,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 0.6,
+        "special_damage_multiplier": 1.35
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1024",
+      "strategy_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/area-1",
+          "floors": null,
+          "mode": "boss",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/boss-run",
+          "floors": null,
+          "mode": "boss-run",
+          "note": "T1 Boss Run",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
+            "scope": "T1 Boss Run",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-5",
+          "floors": null,
+          "mode": "boss",
+          "note": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+          "evidence": {
+            "classification": null,
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
+            "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+            "upstream_class": "template_roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king",
       "related_entity_ids": [
         "urn:abt-codex:boon/relentless-mark",
+        "urn:abt-codex:enemy/orc-chieftain",
+        "urn:abt-codex:enemy/red-goblin",
         "urn:abt-codex:stage/1-5",
         "urn:abt-codex:stage/area-1",
         "urn:abt-codex:stage/boss-run",
         "urn:abt-codex:stage/zone-1"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/healing-spirit-totem",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Healing Spirit Totem",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/healing-spirit-totem",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/healing-spirit-totem",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 1,
+        "physical_attack": 1,
+        "physical_defense": 0,
+        "hit_bonus": 0,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/healing-spirit-totem#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1046",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#healing-spirit-totem",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/hellhound",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Hellhound",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hellhound",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hellhound",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 15837,
+        "physical_attack": 274,
+        "physical_defense": 24,
+        "hit_bonus": 20,
+        "evasion_bonus": 5,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.4,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hellhound#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1017",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#hellhound",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/hydra-totem",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Hydra Totem",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hydra-totem",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hydra-totem",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 1,
+        "physical_attack": 1,
+        "physical_defense": 0,
+        "hit_bonus": 0,
+        "evasion_bonus": 0,
+        "attack_range": 8,
+        "movement_tiles_per_turn": 0,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/hydra-totem#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1044",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#hydra-totem",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/ice-demon",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Ice Demon",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-demon",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-demon",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 11670,
+        "physical_attack": 233,
+        "physical_defense": 41,
+        "hit_bonus": 8,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-demon#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1018",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-demon",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/ice-dwarf",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Ice Dwarf",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-dwarf",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-dwarf",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 6863,
+        "physical_attack": 180,
+        "physical_defense": 34,
+        "hit_bonus": 8,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-dwarf#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1019",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-dwarf",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/ice-elemental",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Ice Elemental",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-elemental",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-elemental",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 9611,
+        "physical_attack": 225,
+        "physical_defense": 26,
+        "hit_bonus": 15,
+        "evasion_bonus": 0,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-elemental#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1020",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-elemental",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/ice-fiend",
+      "@type": [
+        "schema:Thing",
+        "Boss"
+      ],
+      "name": "Ice Fiend",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 780373,
+        "physical_attack": 516,
+        "physical_defense": 13,
+        "hit_bonus": 23,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1.495,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1021",
+      "strategy_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+      "locations": [
+        {
+          "stage": "stage/4-5",
+          "floors": null,
+          "mode": "boss",
+          "note": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+          "evidence": {
+            "classification": null,
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend#locations",
+            "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+            "upstream_class": "template_roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ice-fiend",
+      "related_entity_ids": [
+        "urn:abt-codex:stage/4-5"
       ]
     },
     {
@@ -5613,16 +6694,118 @@
         "Monster"
       ],
       "name": "Imp",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 83,
+        "physical_attack": 23,
+        "physical_defense": 3,
+        "hit_bonus": 3,
+        "evasion_bonus": 12,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.3,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1023",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/1-1",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-1",
+          "floors": [
+            5,
+            10
+          ],
+          "mode": "deep-plus",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-2",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-3a",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-5",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/magic-imp",
+        "urn:abt-codex:enemy/sticky-slime",
         "urn:abt-codex:mechanic/enemy-hp-scaling",
         "urn:abt-codex:stage/1-1",
         "urn:abt-codex:stage/1-2",
@@ -5638,19 +6821,112 @@
         "Monster"
       ],
       "name": "Leech",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 984,
+        "physical_attack": 54,
+        "physical_defense": 15,
+        "hit_bonus": 0,
+        "evasion_bonus": -15,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.8,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1025",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/2-3a",
+          "floors": [
+            2,
+            3,
+            6,
+            9
+          ],
+          "mode": "standard",
+          "note": "F3: Mutation Den",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations",
+            "scope": "F3: Mutation Den",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/anaconda",
+        "urn:abt-codex:enemy/pixie",
+        "urn:abt-codex:enemy/red-goblin",
         "urn:abt-codex:stage/2-3a",
         "urn:abt-codex:stage/zone-2"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/little-ice-demon",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Little Ice Demon",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/little-ice-demon",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/little-ice-demon",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 5490,
+        "physical_attack": 195,
+        "physical_defense": 23,
+        "hit_bonus": 8,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/little-ice-demon#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1022",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#little-ice-demon",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/magic-imp",
@@ -5659,16 +6935,63 @@
         "Monster"
       ],
       "name": "Magic Imp",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 2712,
+        "physical_attack": 113,
+        "physical_defense": 7,
+        "hit_bonus": 18,
+        "evasion_bonus": 20,
+        "attack_range": 3,
+        "movement_tiles_per_turn": 1.3,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1026",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/imp",
+        "urn:abt-codex:enemy/rot-mage",
         "urn:abt-codex:stage/3-5",
         "urn:abt-codex:stage/zone-3"
       ]
@@ -5680,19 +7003,104 @@
         "Monster"
       ],
       "name": "Mummy",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 5034,
+        "physical_attack": 109,
+        "physical_defense": 35,
+        "hit_bonus": 3,
+        "evasion_bonus": -15,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.7,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1027",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/vampire-lord",
         "urn:abt-codex:stage/3-5",
         "urn:abt-codex:stage/zone-3"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/mystic-lizard",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Mystic Lizard",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mystic-lizard",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mystic-lizard",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 33125,
+        "physical_attack": 361,
+        "physical_defense": 66,
+        "hit_bonus": 15,
+        "evasion_bonus": -8,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mystic-lizard#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1028",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mystic-lizard",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/orc-chieftain",
@@ -5701,17 +7109,91 @@
         "Boss"
       ],
       "name": "Orc Chieftain",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 228856,
+        "physical_attack": 203,
+        "physical_defense": 14,
+        "hit_bonus": 19,
+        "evasion_bonus": -5,
+        "attack_range": 1.5,
+        "movement_tiles_per_turn": 0.8,
+        "melee_damage_multiplier": 1.2,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 5
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1029",
+      "strategy_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/area-2",
+          "floors": null,
+          "mode": "boss",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/boss-run",
+          "floors": null,
+          "mode": "boss-run",
+          "note": "T2 Boss Run",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
+            "scope": "T2 Boss Run",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/2-5",
+          "floors": null,
+          "mode": "boss",
+          "note": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+          "evidence": {
+            "classification": null,
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
+            "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+            "upstream_class": "template_roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain",
       "related_entity_ids": [
         "urn:abt-codex:boon/relentless-mark",
+        "urn:abt-codex:enemy/forest-orc",
+        "urn:abt-codex:enemy/goblin-king",
+        "urn:abt-codex:enemy/orc-warrior",
+        "urn:abt-codex:enemy/vampire-lord",
         "urn:abt-codex:stage/2-5",
         "urn:abt-codex:stage/area-2",
         "urn:abt-codex:stage/boss-run",
@@ -5725,18 +7207,94 @@
         "Monster"
       ],
       "name": "Orc Warrior",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 206,
+        "physical_attack": 29,
+        "physical_defense": 12,
+        "hit_bonus": 2,
+        "evasion_bonus": -8,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1030",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/forest-orc",
+        "urn:abt-codex:enemy/gargoyle",
+        "urn:abt-codex:enemy/orc-chieftain",
         "urn:abt-codex:stage/zone-1"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/otherworldly-mage",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Otherworldly Mage",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/otherworldly-mage",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/otherworldly-mage",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 43378,
+        "physical_attack": 421,
+        "physical_defense": 44,
+        "hit_bonus": 25,
+        "evasion_bonus": 0,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/otherworldly-mage#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1002",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#otherworldly-mage",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/pixie",
@@ -5745,18 +7303,123 @@
         "Monster"
       ],
       "name": "Pixie",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 544,
+        "physical_attack": 60,
+        "physical_defense": 3,
+        "hit_bonus": 5,
+        "evasion_bonus": 25,
+        "attack_range": 3,
+        "movement_tiles_per_turn": 1.5,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1031",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/2-3a",
+          "floors": [
+            3
+          ],
+          "mode": "standard",
+          "note": "Mutation Den",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations",
+            "scope": "Mutation Den",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/anaconda",
+        "urn:abt-codex:enemy/leech",
         "urn:abt-codex:stage/2-3a",
         "urn:abt-codex:stage/zone-2"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/red-dragon",
+      "@type": [
+        "schema:Thing",
+        "Boss"
+      ],
+      "name": "Red Dragon",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 1173485,
+        "physical_attack": 1841,
+        "physical_defense": 18,
+        "hit_bonus": 30,
+        "evasion_bonus": 0,
+        "attack_range": 2,
+        "movement_tiles_per_turn": 0.7,
+        "melee_damage_multiplier": 0.8,
+        "ranged_damage_multiplier": 1.1,
+        "special_damage_multiplier": 3.5
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1033",
+      "strategy_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
+      "locations": [
+        {
+          "stage": "stage/5-5",
+          "floors": null,
+          "mode": "boss",
+          "note": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+          "evidence": {
+            "classification": null,
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon#locations",
+            "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+            "upstream_class": "template_roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-dragon",
+      "related_entity_ids": [
+        "urn:abt-codex:stage/5-5"
       ]
     },
     {
@@ -5766,16 +7429,79 @@
         "Monster"
       ],
       "name": "Red Goblin",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 836,
+        "physical_attack": 56,
+        "physical_defense": 10,
+        "hit_bonus": 5,
+        "evasion_bonus": 0,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1034",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/2-3a",
+          "floors": [
+            5,
+            6
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/boss-run",
+          "floors": null,
+          "mode": "boss-run",
+          "note": "T1 Goblin King adds",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations",
+            "scope": "T1 Goblin King adds",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/anaconda",
+        "urn:abt-codex:enemy/goblin-king",
+        "urn:abt-codex:enemy/leech",
         "urn:abt-codex:stage/2-3a",
         "urn:abt-codex:stage/boss-run",
         "urn:abt-codex:stage/zone-2"
@@ -5788,16 +7514,75 @@
         "Monster"
       ],
       "name": "Rot Mage",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 3098,
+        "physical_attack": 120,
+        "physical_defense": 12,
+        "hit_bonus": 15,
+        "evasion_bonus": 0,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1035",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-4a",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/dark-mage",
+        "urn:abt-codex:enemy/magic-imp",
+        "urn:abt-codex:enemy/venomous-skeleton",
         "urn:abt-codex:stage/3-4a",
         "urn:abt-codex:stage/3-5",
         "urn:abt-codex:stage/zone-3"
@@ -5810,16 +7595,114 @@
         "Monster"
       ],
       "name": "Scorpion",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 1936,
+        "physical_attack": 86,
+        "physical_defense": 12,
+        "hit_bonus": 8,
+        "evasion_bonus": -8,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.8,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1036",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-1",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-2",
+          "floors": [
+            7
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-2",
+          "floors": [
+            8
+          ],
+          "mode": "standard",
+          "note": "Elite+ Iron Shell",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
+            "scope": "Elite+ Iron Shell",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-4a",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/ancient-lizard",
+        "urn:abt-codex:enemy/venomous-skeleton",
         "urn:abt-codex:mechanic/broken-luck",
         "urn:abt-codex:stage/3-1",
         "urn:abt-codex:stage/3-2",
@@ -5835,20 +7718,160 @@
         "Monster"
       ],
       "name": "Skeleton Archer",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 77,
+        "physical_attack": 23,
+        "physical_defense": 0,
+        "hit_bonus": 12,
+        "evasion_bonus": 0,
+        "attack_range": 4,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1037",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/1-1",
+          "floors": [
+            4,
+            5
+          ],
+          "mode": "deep-plus",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-2",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/dark-mage",
+        "urn:abt-codex:enemy/sticky-slime",
+        "urn:abt-codex:enemy/venomous-skeleton",
         "urn:abt-codex:stage/1-1",
         "urn:abt-codex:stage/1-2",
         "urn:abt-codex:stage/zone-1"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/snow-cloud",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Snow Cloud",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snow-cloud",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snow-cloud",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 5835,
+        "physical_attack": 184,
+        "physical_defense": 19,
+        "hit_bonus": 5,
+        "evasion_bonus": 18,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 1.2,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snow-cloud#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1038",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#snow-cloud",
+      "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:enemy/snowball-monster",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Snowball Monster",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snowball-monster",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snowball-monster",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 14415,
+        "physical_attack": 206,
+        "physical_defense": 60,
+        "hit_bonus": 0,
+        "evasion_bonus": -20,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.7,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/snowball-monster#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1039",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#snowball-monster",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:enemy/sticky-slime",
@@ -5857,16 +7880,152 @@
         "Monster"
       ],
       "name": "Sticky Slime",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 152,
+        "physical_attack": 20,
+        "physical_defense": 9,
+        "hit_bonus": 0,
+        "evasion_bonus": -10,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.8,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1016",
+      "locations": [
+        {
+          "stage": "stage/zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/1-1",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-1",
+          "floors": [
+            4,
+            5
+          ],
+          "mode": "deep-plus",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-1",
+          "floors": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "mode": "standard",
+          "note": "Path of Elite+, Stalwart",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Path of Elite+, Stalwart",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-2",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-2",
+          "floors": [
+            8,
+            10
+          ],
+          "mode": "standard",
+          "note": "Path of Elite+, Stalwart",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Path of Elite+, Stalwart",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-3a",
+          "floors": [
+            9
+          ],
+          "mode": "standard",
+          "note": "Path of Elite+, Stalwart",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Path of Elite+, Stalwart",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/1-3a",
+          "floors": [
+            7
+          ],
+          "mode": "deep-plus",
+          "note": "Max HP unknown at this floor.",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
+            "scope": "Max HP unknown at this floor.",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/imp",
+        "urn:abt-codex:enemy/skeleton-archer",
         "urn:abt-codex:mechanic/enemy-hp-scaling",
         "urn:abt-codex:stage/1-1",
         "urn:abt-codex:stage/1-2",
@@ -5882,16 +8041,52 @@
         "Monster"
       ],
       "name": "Tree Spirit",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 1627,
+        "physical_attack": 82,
+        "physical_defense": 26,
+        "hit_bonus": 0,
+        "evasion_bonus": -20,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.7,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1040",
+      "locations": [
+        {
+          "stage": "stage/zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/anaconda",
+        "urn:abt-codex:enemy/forest-orc",
         "urn:abt-codex:stage/zone-2"
       ]
     },
@@ -5902,16 +8097,79 @@
         "Boss"
       ],
       "name": "Vampire Lord",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 367969,
+        "physical_attack": 691,
+        "physical_defense": 17,
+        "hit_bonus": 21,
+        "evasion_bonus": 0,
+        "attack_range": 6,
+        "movement_tiles_per_turn": 1,
+        "melee_damage_multiplier": 0.544,
+        "ranged_damage_multiplier": 0.544,
+        "special_damage_multiplier": 0.901
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1041",
+      "strategy_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": [
+            10
+          ],
+          "mode": "boss",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "boss",
+          "note": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+          "evidence": {
+            "classification": null,
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations",
+            "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+            "upstream_class": "template_roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/mummy",
+        "urn:abt-codex:enemy/orc-chieftain",
+        "urn:abt-codex:enemy/vampire-lords-bats",
         "urn:abt-codex:mechanic/ice-vortex",
         "urn:abt-codex:mechanic/vampire-lord-healing",
         "urn:abt-codex:stage/3-5",
@@ -5925,16 +8183,34 @@
         "Summon"
       ],
       "name": "Vampire Lord’s bats",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "locations": [
+        {
+          "stage": "stage/3-5",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "note": "Summoned by Vampire Lord; not a roaming enemy",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#locations",
+            "scope": "Summoned by Vampire Lord; not a roaming enemy",
+            "upstream_class": "observed"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/vampire-lord",
         "urn:abt-codex:mechanic/ice-vortex",
         "urn:abt-codex:mechanic/vampire-lord-healing",
         "urn:abt-codex:stage/3-5"
@@ -5947,21 +8223,134 @@
         "Monster"
       ],
       "name": "Venomous Skeleton",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
-        "scope": "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton",
+        "scope": "Evidence and encounter scope are attached to each value.",
         "upstream_class": "bestiary_record"
       },
+      "base_stats": {
+        "hp": 2140,
+        "physical_attack": 92,
+        "physical_defense": 7,
+        "hit_bonus": 5,
+        "evasion_bonus": 10,
+        "attack_range": 1,
+        "movement_tiles_per_turn": 0.9,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1032",
+      "locations": [
+        {
+          "stage": "stage/zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
+            "scope": "In-game Monster Compendium; exact floors unknown.",
+            "upstream_class": "roster"
+          }
+        },
+        {
+          "stage": "stage/3-2",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-4a",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "note": "Also appears earlier in the stage",
+          "evidence": {
+            "classification": "direct_observation",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
+            "scope": "Also appears earlier in the stage",
+            "upstream_class": "observed"
+          }
+        },
+        {
+          "stage": "stage/3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": {
+            "classification": "developer_documented",
+            "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
+            "scope": "Only the listed stage, mode and floors.",
+            "upstream_class": "roster"
+          }
+        }
+      ],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
       "related_entity_ids": [
+        "urn:abt-codex:enemy/ancient-lizard",
+        "urn:abt-codex:enemy/rot-mage",
+        "urn:abt-codex:enemy/scorpion",
+        "urn:abt-codex:enemy/skeleton-archer",
         "urn:abt-codex:stage/3-2",
         "urn:abt-codex:stage/3-4a",
         "urn:abt-codex:stage/3-5",
         "urn:abt-codex:stage/zone-3"
       ]
+    },
+    {
+      "@id": "urn:abt-codex:enemy/void-tentacle",
+      "@type": [
+        "schema:Thing",
+        "Monster"
+      ],
+      "name": "Void Tentacle",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/void-tentacle",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/void-tentacle",
+        "scope": "Evidence and encounter scope are attached to each value.",
+        "upstream_class": "bestiary_record"
+      },
+      "base_stats": {
+        "hp": 1,
+        "physical_attack": 0,
+        "physical_defense": 0,
+        "hit_bonus": 0,
+        "evasion_bonus": 0,
+        "attack_range": 0,
+        "movement_tiles_per_turn": 0,
+        "melee_damage_multiplier": 1,
+        "ranged_damage_multiplier": 1,
+        "special_damage_multiplier": 1
+      },
+      "base_stats_evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/void-tentacle#base-stats",
+        "scope": "Base template only; not scaled encounter or damage-log stats.",
+        "upstream_class": "game_template"
+      },
+      "template_id": "monster/1047",
+      "locations": [],
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#void-tentacle",
+      "related_entity_ids": []
     },
     {
       "@id": "urn:abt-codex:formula/broken-luck-panel-atk",
@@ -8469,6 +10858,7 @@
         "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:enemy/ice-fiend",
         "urn:abt-codex:mechanic/accuracy-evasion",
         "urn:abt-codex:mechanic/weapon-classes",
         "urn:abt-codex:stage/4-4a",
@@ -8639,6 +11029,7 @@
         "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:enemy/red-dragon",
         "urn:abt-codex:mechanic/accuracy-evasion",
         "urn:abt-codex:mechanic/weapon-classes",
         "urn:abt-codex:stage/5-4a",
@@ -8787,6 +11178,7 @@
       },
       "related_entity_ids": [
         "urn:abt-codex:boon/weak-point-analysis",
+        "urn:abt-codex:enemy/cosmic-void",
         "urn:abt-codex:mechanic/critical-damage",
         "urn:abt-codex:mechanic/weapon-damage",
         "urn:abt-codex:stage/6-4"
@@ -11141,7 +13533,7 @@
       "object": "urn:abt-codex:stage/2-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations",
         "scope": "F3: Mutation Den",
         "upstream_class": "observed"
       },
@@ -11156,6 +13548,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/0262432cf0d6489d6df0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/magic-imp",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/rot-mage",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/02a215ee78851b65fedd",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/weapon-damage",
@@ -11165,6 +13570,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/0320d217158c37e47bb1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/orc-warrior",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/forest-orc",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -11226,7 +13644,7 @@
       "object": "urn:abt-codex:stage/3-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -11243,7 +13661,7 @@
       "object": "urn:abt-codex:stage/3-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -11287,7 +13705,7 @@
       "object": "urn:abt-codex:stage/3-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
         "scope": "Elite+ Iron Shell",
         "upstream_class": "observed"
       },
@@ -11299,6 +13717,23 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/05d739139a41b9a66ed8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/vampire-lord",
+      "predicate": "listed_in",
+      "object": "urn:abt-codex:stage/3-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations",
+        "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+        "upstream_class": "template_roster"
+      },
+      "qualifiers": {
+        "floors": null,
+        "mode": "boss"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/05ef21cbcdc4387741ae",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/scorpion",
@@ -11306,7 +13741,7 @@
       "object": "urn:abt-codex:stage/3-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -11378,6 +13813,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/093303ae5f0b93d2fe79",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/rot-mage",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/magic-imp",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/095ee517cd7ee46d62d9",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/red-goblin",
@@ -11385,7 +13833,7 @@
       "object": "urn:abt-codex:stage/boss-run",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations",
         "scope": "T1 Goblin King adds",
         "upstream_class": "observed"
       },
@@ -11566,7 +14014,7 @@
       "object": "urn:abt-codex:stage/3-4a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
         "scope": "Also appears earlier in the stage",
         "upstream_class": "observed"
       },
@@ -11616,6 +14064,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/10e5b338179d04cc640e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/orc-chieftain",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/goblin-king",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/111b11a50ebb6d7c1ba3",
       "@type": "Relationship",
       "subject": "urn:abt-codex:stage/2-2",
@@ -11629,6 +14090,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/11e208dfd38d2cb74710",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/pixie",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/leech",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/12494ddbb5d611192d9c",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/extraction",
@@ -11638,6 +14112,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/12b38f50e30fa5c82aa7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/mummy",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/vampire-lord",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -11662,7 +14149,7 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -11711,6 +14198,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/156f584c278ec1afef1f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/goblin-king",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/red-goblin",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/1646de52c196c0e132f9",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/critical-damage",
@@ -11737,6 +14237,23 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/17214e28ebbd6ee84b9c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/ice-fiend",
+      "predicate": "listed_in",
+      "object": "urn:abt-codex:stage/4-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ice-fiend#locations",
+        "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+        "upstream_class": "template_roster"
+      },
+      "qualifiers": {
+        "floors": null,
+        "mode": "boss"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/178ce5701f0becd1f067",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/weapon-classes",
@@ -11746,6 +14263,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/179ff995a3f98a176b2d",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/rot-mage",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/venomous-skeleton",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -11773,6 +14303,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4",
         "scope": "Main campaign unlock route listed in the Codex.",
         "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/196125a75f3fddd524f1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/scorpion",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/ancient-lizard",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11809,6 +14352,32 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/1b5e438caf5f2993fb4b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/forest-orc",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-chieftain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/1b7295df002f6c7044b0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/imp",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/sticky-slime",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -11897,7 +14466,7 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -11920,6 +14489,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/1fc343dd87d4c865a387",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/goblin-king",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-chieftain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/1fe132d95e6bfad7697e",
       "@type": "Relationship",
       "subject": "urn:abt-codex:weapon/golden-hunger",
@@ -11939,7 +14521,7 @@
       "object": "urn:abt-codex:stage/1-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -11990,6 +14572,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/217ba75346d8a39d7d9a",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/vampire-lord",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-chieftain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/21f7d0d19ccdd83e4535",
       "@type": "Relationship",
       "subject": "urn:abt-codex:stage/5-3a",
@@ -12000,6 +14595,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a",
         "scope": "Main campaign unlock route listed in the Codex.",
         "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/220d21df7200f5b57259",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/venomous-skeleton",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/skeleton-archer",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12023,7 +14631,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -12066,7 +14674,7 @@
       "object": "urn:abt-codex:stage/2-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -12088,6 +14696,23 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor",
         "scope": "Listed Counterattack Armor rolls only."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/25b37889126e39ce8e90",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/orc-chieftain",
+      "predicate": "listed_in",
+      "object": "urn:abt-codex:stage/2-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
+        "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+        "upstream_class": "template_roster"
+      },
+      "qualifiers": {
+        "floors": null,
+        "mode": "boss"
       }
     },
     {
@@ -12198,7 +14823,7 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -12217,6 +14842,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
         "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/294649a5285fa3b1b442",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/sticky-slime",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/imp",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -12255,6 +14893,32 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
         "scope": "This is a comparison for the stated setup. Different encounters can change the choice."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/2bd8fe23adc7180be222",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/dark-mage",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/rot-mage",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/2c63eff85744b062aadf",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/gargoyle",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-warrior",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12306,6 +14970,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/2f8cc4d43c56e1e40665",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/pixie",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/anaconda",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -12370,6 +15047,19 @@
         "classification": "direct_observation",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats",
         "scope": "Can freeze the ordinary summoned bats in the described stage."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/31dd4970144b4fe8f14e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/gargoyle",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/dark-mage",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12487,6 +15177,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/36edeedccd2263ae50bf",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/leech",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/anaconda",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/39c958f46c3501b2d563",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/weapon-damage",
@@ -12507,13 +15210,26 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
       "qualifiers": {
         "floors": null,
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/3ab75706172bbaaf813c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/skeleton-archer",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/venomous-skeleton",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12552,6 +15268,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/3bc244710c92fc0870f8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/red-goblin",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/leech",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -12665,7 +15394,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -12785,13 +15514,30 @@
       "object": "urn:abt-codex:stage/1-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
       "qualifiers": {
         "floors": null,
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/4b930fd2827a02fec2f6",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/red-dragon",
+      "predicate": "listed_in",
+      "object": "urn:abt-codex:stage/5-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-dragon#locations",
+        "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+        "upstream_class": "template_roster"
+      },
+      "qualifiers": {
+        "floors": null,
+        "mode": "boss"
       }
     },
     {
@@ -12878,7 +15624,7 @@
       "object": "urn:abt-codex:stage/boss-run",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
         "scope": "T1 Boss Run",
         "upstream_class": "observed"
       },
@@ -12921,7 +15667,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -12950,7 +15696,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -12969,6 +15715,23 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "General strategy archetype, not a verified universal ranking."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/51eacb3a644f828176c2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/goblin-king",
+      "predicate": "listed_in",
+      "object": "urn:abt-codex:stage/1-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
+        "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+        "upstream_class": "template_roster"
+      },
+      "qualifiers": {
+        "floors": null,
+        "mode": "boss"
       }
     },
     {
@@ -13030,7 +15793,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -13047,7 +15810,7 @@
       "object": "urn:abt-codex:stage/1-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -13091,7 +15854,7 @@
       "object": "urn:abt-codex:stage/1-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -13262,7 +16025,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -13292,7 +16055,7 @@
       "object": "urn:abt-codex:stage/area-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
@@ -13311,6 +16074,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
         "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/619557ce8ed3697cc158",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/anaconda",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/red-goblin",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -13392,6 +16168,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/62f26b34876afb075e2f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/orc-chieftain",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/vampire-lord",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/6406f41cefa717b1cbd7",
       "@type": "Relationship",
       "subject": "urn:abt-codex:stage/3-4a",
@@ -13438,7 +16227,7 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
@@ -13671,7 +16460,7 @@
       "object": "urn:abt-codex:stage/3-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
         "scope": "Sealed Vault; also a Stalwart variant in the stage",
         "upstream_class": "observed"
       },
@@ -13741,7 +16530,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -13758,7 +16547,7 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
@@ -13787,7 +16576,7 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -13807,6 +16596,23 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
         "scope": "Main campaign unlock route listed in the Codex.",
         "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/770c3380bf014550e01c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/cosmic-void",
+      "predicate": "listed_in",
+      "object": "urn:abt-codex:stage/6-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/cosmic-void#locations",
+        "scope": "Main campaign boss listed in the game template; combat observations may have narrower floor evidence.",
+        "upstream_class": "template_roster"
+      },
+      "qualifiers": {
+        "floors": null,
+        "mode": "boss"
       }
     },
     {
@@ -13880,7 +16686,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -13912,6 +16718,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "General strategy archetype, not a verified universal ranking."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/7a6c8148f1fe8d527a78",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/skeleton-archer",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/sticky-slime",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -14031,6 +16850,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/7fb9199a831ebee088c2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/dark-mage",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/skeleton-archer",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/809e8332eb3c98b74068",
       "@type": "Relationship",
       "subject": "urn:abt-codex:stage/3-1",
@@ -14077,7 +16909,7 @@
       "object": "urn:abt-codex:stage/1-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -14099,6 +16931,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/83e1f1a5911f4e91a107",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/cosmic-void",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -14318,13 +17163,26 @@
       "object": "urn:abt-codex:stage/3-4a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
       "qualifiers": {
         "floors": null,
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/919e5d3bdf2a14db74ff",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/red-goblin",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/goblin-king",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -14335,7 +17193,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -14391,7 +17249,7 @@
       "object": "urn:abt-codex:stage/1-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Path of Elite+, Stalwart",
         "upstream_class": "observed"
       },
@@ -14463,6 +17321,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1",
         "scope": "Main campaign unlock route listed in the Codex.",
         "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/9703f0098a03dfa4bb18",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/ancient-lizard",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/scorpion",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -14538,7 +17409,7 @@
       "object": "urn:abt-codex:stage/1-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Max HP unknown at this floor.",
         "upstream_class": "observed"
       },
@@ -14562,6 +17433,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/9a39f44d6a2b484e13be",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/magic-imp",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/imp",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/9a8e8104e94316244113",
       "@type": "Relationship",
       "subject": "urn:abt-codex:stage/2-4b",
@@ -14571,6 +17455,32 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
         "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/9ac4cfc1900c2eedf853",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/ancient-lizard",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/venomous-skeleton",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/9cac9a7bd570e3ad7aac",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/scorpion",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/venomous-skeleton",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -14722,7 +17632,7 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#locations",
         "scope": "Summoned by Vampire Lord; not a roaming enemy",
         "upstream_class": "observed"
       },
@@ -14773,6 +17683,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/a79c912a4a1b70ca435a",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/tree-spirit",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/anaconda",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/a8d4b943b0a548d86298",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/mummy",
@@ -14780,7 +17703,7 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -14797,7 +17720,7 @@
       "object": "urn:abt-codex:stage/1-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -14842,7 +17765,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -14922,7 +17845,7 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -14967,7 +17890,7 @@
       "object": "urn:abt-codex:stage/1-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Path of Elite+, Stalwart",
         "upstream_class": "observed"
       },
@@ -15001,6 +17924,19 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/afda6ab6a77b9f529447",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/red-dragon",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
         "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
@@ -15133,6 +18069,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/b4ddf62b85d2cc705203",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/leech",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/pixie",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/b4fd0e6d537e35d4acb0",
       "@type": "Relationship",
       "subject": "urn:abt-codex:build/early-game-balanced",
@@ -15165,7 +18114,7 @@
       "object": "urn:abt-codex:stage/boss-run",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
         "scope": "T2 Boss Run",
         "upstream_class": "observed"
       },
@@ -15198,6 +18147,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
         "scope": "Main campaign unlock route listed in the Codex.",
         "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ba11c3df978bdaab4f83",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/sticky-slime",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/skeleton-archer",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -15244,7 +18206,7 @@
       "object": "urn:abt-codex:stage/3-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -15289,7 +18251,7 @@
       "object": "urn:abt-codex:stage/2-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#locations",
         "scope": "Mutation Den",
         "upstream_class": "observed"
       },
@@ -15377,6 +18339,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/bff80be47c7b22cba6f5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/ice-fiend",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/c0118682b8e337361213",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/vampire-lord",
@@ -15384,7 +18359,7 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -15529,7 +18504,7 @@
       "object": "urn:abt-codex:stage/1-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Path of Elite+, Stalwart",
         "upstream_class": "observed"
       },
@@ -15564,7 +18539,7 @@
       "object": "urn:abt-codex:stage/area-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
@@ -15609,6 +18584,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a",
         "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c880aa796abc5e19e447",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/vampire-lords-bats",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/vampire-lord",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
         "upstream_class": "reference_link"
       }
     },
@@ -15672,7 +18660,7 @@
       "object": "urn:abt-codex:stage/2-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -15696,6 +18684,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/caf7234eb89e9e25e1e5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/orc-warrior",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-chieftain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/cb22646dc9cf9c11aab8",
       "@type": "Relationship",
       "subject": "urn:abt-codex:build/dagger-crit",
@@ -15715,13 +18716,26 @@
       "object": "urn:abt-codex:stage/zone-3",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
       "qualifiers": {
         "floors": null,
         "mode": "zone-roster"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/cccce558eeb9b3473304",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/venomous-skeleton",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/rot-mage",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -15747,6 +18761,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark",
         "scope": "Must keep landing hits against the same target The initial hit gets +0%, with up to +400% on the card"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ce39e153ba02abdd9714",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/tree-spirit",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/forest-orc",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -15821,7 +18848,7 @@
       "object": "urn:abt-codex:stage/1-5",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -16136,6 +19163,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/dc3d6fb9fd885b2f10c3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/vampire-lord",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/vampire-lords-bats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/ddf1c0ff144418ee0430",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/deep-and-deep-plus",
@@ -16208,7 +19248,7 @@
       "object": "urn:abt-codex:stage/1-2",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -16227,7 +19267,7 @@
       "object": "urn:abt-codex:stage/3-4a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -16246,7 +19286,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -16263,7 +19303,7 @@
       "object": "urn:abt-codex:stage/1-1",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -16333,13 +19373,26 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
       "qualifiers": {
         "floors": null,
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e2cd3b17724f3c2c9c3b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/forest-orc",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-warrior",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -16350,7 +19403,7 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "roster"
       },
@@ -16382,6 +19435,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
         "scope": "Main campaign unlock route listed in the Codex.",
         "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e4915c72c09a8d3f1336",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/anaconda",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/leech",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -16500,6 +19566,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/e98bf5286f33f906993f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/imp",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/magic-imp",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/ea5122ab97006aad4b2e",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/forest-orc",
@@ -16507,7 +19586,7 @@
       "object": "urn:abt-codex:stage/zone-2",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -16524,7 +19603,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -16687,6 +19766,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/f2fd278f667c10b9ba0f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:enemy/venomous-skeleton",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/scorpion",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton",
+        "scope": "Bestiary navigation link, not a causal combat relationship.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/f46786575deb933d06f3",
       "@type": "Relationship",
       "subject": "urn:abt-codex:stage/4-5",
@@ -16771,7 +19863,7 @@
       "object": "urn:abt-codex:stage/1-3a",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#locations",
         "scope": "Only the listed stage, mode and floors.",
         "upstream_class": "observed"
       },
@@ -16842,7 +19934,7 @@
       "object": "urn:abt-codex:stage/zone-1",
       "evidence": {
         "classification": "developer_documented",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#locations",
         "scope": "In-game Monster Compendium; exact floors unknown.",
         "upstream_class": "roster"
       },
@@ -16922,7 +20014,7 @@
       "object": "urn:abt-codex:stage/3-5",
       "evidence": {
         "classification": "direct_observation",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#locations",
         "scope": "Reflective variant before Floor 10",
         "upstream_class": "observed"
       },
