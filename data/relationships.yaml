@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -114,6 +114,15 @@ relationships:
     - 7
     mode: standard
   id: relationship/0432446b985cbef95857
+- subject: stage/3-5
+  predicate: unlocks
+  object: stage/4-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/04c775bf8c987d847128
 - subject: synergy/vital-drain-crit
   predicate: applies_to
   object: boon/vital-drain
@@ -172,6 +181,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
     scope: Total expected damage uses conditional crit chance and its damage factor.
   id: relationship/07c12211b9e9f4b339a4
+- subject: stage/6-4
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/082bf31681b7bbe1150c
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/weapon-classes
@@ -210,6 +229,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/0a045b01fa31c3834a13
+- subject: stage/6-3a
+  predicate: unlocks
+  object: stage/6-4
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/0a0a3cf938c9656fa0a3
 - subject: mechanic/golden-hunger
   predicate: related_reference
   object: mechanic/weapon-damage
@@ -219,6 +247,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/0a6afeb756d3243a3636
+- subject: synergy/golden-hunger-emperor
+  predicate: multiplies
+  object: armor-item/emperor-armor
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger#emperor-armor
+    scope: Observed T2 Greed Eater and Attrition pairing is consistent with multiplicative Final Damage
+      factors; unrelated stacking is not established.
+  id: relationship/0aeff654ae43ce4617c3
 - subject: mechanic/gear-tier-affixes
   predicate: related_reference
   object: mechanic/deep-and-deep-plus
@@ -228,6 +265,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/0b3bbb4110fa08800b7d
+- subject: build-guide/first-clear
+  predicate: recommended_for
+  object: stage/1-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/0c2aad8f22a6a24a5988
+- subject: stage/1-3a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/0c9e22a699285968abe1
 - subject: term/attrition
   predicate: multiplies
   object: term/final-damage
@@ -236,6 +292,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
     scope: Named Final Damage factor; does not declare stack order across other named effects.
   id: relationship/0d0cf0ae99d8edb0822f
+- subject: stage/1-4a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/0d4ea6525226dc6be3f2
 - subject: mechanic/vital-drain-breath-of-life
   predicate: related_reference
   object: boon/breath-of-life
@@ -274,6 +340,16 @@ relationships:
     - 10
     mode: standard
   id: relationship/0ea89d31bb1e058286a8
+- subject: stage/5-3a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/0f614abf78f57e2dfdd3
 - subject: boon/relentless-mark
   predicate: observed_in
   object: enemy/orc-chieftain
@@ -283,6 +359,26 @@ relationships:
     scope: Historical same-target normal hits fit fixed increments within one damage point after fitting
       the first three normal hits. Test build unknown.
   id: relationship/0f7f7b9121d41d99d6aa
+- subject: stage/1-5
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/10713504a88dfc6706f6
+- subject: stage/2-2
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/111b11a50ebb6d7c1ba3
 - subject: mechanic/extraction
   predicate: related_reference
   object: mechanic/endless-dungeon
@@ -313,6 +409,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/138c38e1a2d9beacede3
+- subject: stage/4-4a
+  predicate: unlocks
+  object: stage/4-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/13918ac49d52a610f760
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: mechanic/golden-hunger
@@ -322,6 +427,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/14afee7d8dbd0c536efb
+- subject: mechanic/golden-hunger
+  predicate: related_reference
+  object: build-guide/golden-hunger-attrition
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/14b55a263da0586332e4
 - subject: mechanic/critical-damage
   predicate: related_reference
   object: mechanic/crit-lotto
@@ -331,6 +445,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/1646de52c196c0e132f9
+- subject: stage/2-4a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/1674d617b39f336a3a63
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: trait/quick-recovery
@@ -340,6 +464,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/178ce5701f0becd1f067
+- subject: stage/1-1
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/18970fdb20b2ded2c8df
+- subject: stage/6-4
+  predicate: unlocks
+  object: stage/6-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/194d081de95543e74c16
 - subject: synergy/evade-counter
   predicate: applies_to
   object: term/evasion
@@ -384,6 +527,25 @@ relationships:
     scope: +3% weapon damage and +0.5pp crit chance per hit; up to 20 stacks, resets after 3 turns out
       of combat.
   id: relationship/1c3ba7b653aeac26592b
+- subject: stage/6-3a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/1d1e82759e17261dda51
+- subject: build-guide/vampire-dagger
+  predicate: lists_in_loadout
+  object: boon/breath-of-life
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/1deaf996df8c6f1f5f79
 - subject: mechanic/counterattack-armor
   predicate: related_reference
   object: armor-item/mirrors-grace
@@ -393,6 +555,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/1e2af16bd67c836ab4c9
+- subject: stage/3-4b
+  predicate: unlocks
+  object: stage/3-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/1e9afba131c41b2546bc
 - subject: enemy/ancient-lizard
   predicate: listed_in
   object: stage/zone-3
@@ -405,6 +576,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/1f9546b6e03a5d4d4fca
+- subject: stage/6-2
+  predicate: unlocks
+  object: stage/6-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/1fbe10c2891e95844605
 - subject: weapon/golden-hunger
   predicate: scales_with
   object: term/dexterity
@@ -444,6 +624,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/213af4c2a77a34a96995
+- subject: stage/1-4a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/216e1ea50b98bf009fb5
+- subject: stage/5-3a
+  predicate: unlocks
+  object: stage/5-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/21f7d0d19ccdd83e4535
 - subject: mechanic/ice-vortex
   predicate: related_reference
   object: enemy/vampire-lord
@@ -465,6 +664,24 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/242701ede057227bf717
+- subject: build-guide/golden-hunger-attrition
+  predicate: lists_in_loadout
+  object: armor-item/emperor-armor
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/247ead6ef84f4549e5b7
+- subject: build-guide/long-needle-farming
+  predicate: recommended_for
+  object: stage/3-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/24ec43797a891d685489
 - subject: enemy/red-goblin
   predicate: observed_in
   object: stage/2-3a
@@ -487,6 +704,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: Listed Counterattack Armor rolls only.
   id: relationship/25a6ed9d1ddda2f10307
+- subject: mechanic/relentless-mark
+  predicate: related_reference
+  object: stage/1-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/26a97480d1208a940963
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/golden-hunger
@@ -504,6 +730,25 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
     scope: −15 from the studied Vampire Lord gauge instead of ordinary Freeze.
   id: relationship/2728695227f2a4075e1f
+- subject: stage/2-1
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/2787a9d09205a51cf099
+- subject: mechanic/relentless-mark
+  predicate: related_reference
+  object: mechanic/damage-boons
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/27b2abf2014c654db928
 - subject: synergy/hit-ring-feedback
   predicate: applies_to
   object: term/multi-hit
@@ -537,11 +782,31 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/2874846bf1224c1376e0
+- subject: stage/5-1
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/2921d9f9dfd2cdcffcff
 - subject: synergy/evade-counter
   predicate: applies_to
   object: armor-item/mirrors-grace
   evidence: *id002
   id: relationship/2a2494f7a6a42eda8128
+- subject: stage/5-3b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/2ba86d8a4f686632aaed
 - subject: mechanic/beginner-stats
   predicate: applies_to
   object: build/early-game-balanced
@@ -568,6 +833,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/2cb58499785e0c38f1b3
+- subject: stage/3-2
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/2ccfb4b8ea40d7771921
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: mechanic/elite-plus
@@ -577,6 +852,34 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/2e2d8ed7bc79bfd4ee01
+- subject: build-guide/long-needle-farming
+  predicate: lists_in_loadout
+  object: weapon/long-needle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/2fdcc56b45defc9346ad
+- subject: build-guide/broken-luck-crit-chain
+  predicate: lists_in_loadout
+  object: boon/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/3098fd8e40d9cd417d59
+- subject: stage/3-3a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/30d8dee229d13ee9f66f
 - subject: mechanic/best-dagger
   predicate: applies_to
   object: build/dagger-crit
@@ -593,6 +896,26 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
     scope: Can freeze the ordinary summoned bats in the described stage.
   id: relationship/318400b87b509fead879
+- subject: stage/4-4b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/31f98e30402c39ac2491
+- subject: stage/6-3a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/321701333880c6d7fa96
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: boon/relentless-mark
@@ -602,6 +925,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/322cacb515d71b96f220
+- subject: stage/3-4b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/32de639492e281009ba7
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: weapon/golden-hunger
@@ -611,6 +944,16 @@ relationships:
     scope: T2 Golden Hunger with Emperor Armor Attrition requires a long enough combat This does not establish
       universal modifier order
   id: relationship/34e4fa377cfa1471664d
+- subject: stage/5-4a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/3538c44185457d4d42a2
 - subject: formula/crit-chain
   predicate: derived_from
   object: boon/crit-chain
@@ -619,6 +962,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
     scope: Model assumes independent identical attempts and uncapped recursion.
   id: relationship/35d6238d48d981530315
+- subject: stage/1-4b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/3673088ac5e8c45b7061
 - subject: synergy/broken-luck-crit-chain
   predicate: applies_to
   object: boon/crit-chain
@@ -645,6 +998,24 @@ relationships:
     floors: null
     mode: standard
   id: relationship/3a34f37825cdf86d013d
+- subject: stage/6-3b
+  predicate: unlocks
+  object: stage/6-4
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/3b16cd66a0317f01f33b
+- subject: mechanic/relentless-mark
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3b3de9ce2299a8cac4b4
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: boon/giant-slayer
@@ -677,6 +1048,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/3cab5c3105d570dd485f
+- subject: build-guide/first-clear
+  predicate: lists_in_loadout
+  object: armor-item/worn-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/3d8dadb68f89dd1608ff
 - subject: mechanic/golden-hunger
   predicate: related_reference
   object: mechanic/best-dagger
@@ -700,6 +1080,16 @@ relationships:
   object: term/attrition
   evidence: *id004
   id: relationship/3fbd2ed84e1b3248d665
+- subject: stage/1-2
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/400ccc28c6c93503f379
 - subject: enemy/dark-mage
   predicate: listed_in
   object: stage/zone-1
@@ -721,6 +1111,34 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/434f834bd8ded3ef9dad
+- subject: stage/5-4b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/4386888853a5af22742e
+- subject: build-guide/mirror-counter
+  predicate: lists_in_loadout
+  object: boon/shadow-counter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/45e7afc63811b3d20888
+- subject: build-guide/first-clear
+  predicate: lists_in_loadout
+  object: weapon/plain-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/4693e8272caad3507091
 - subject: armor-item/edged-iron-plate
   predicate: applies_to
   object: term/critical-hit
@@ -729,6 +1147,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
     scope: A landed crit spends 20pp of stored Crit Charge.
   id: relationship/477e455db345ff25ac7b
+- subject: stage/6-3b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/48715facba0e3df339b3
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/weapon-damage
@@ -776,6 +1204,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/4bfc3efc9c2cef71e129
+- subject: stage/2-3a
+  predicate: unlocks
+  object: stage/2-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/4c19c543ef0e657154c2
+- subject: stage/1-4b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/4c2e3f72a52a0a3061a8
 - subject: mechanic/crit-charge
   predicate: related_reference
   object: mechanic/weapon-classes
@@ -802,6 +1249,25 @@ relationships:
     floors: null
     mode: boss-run
   id: relationship/4dd058852f193a9ee234
+- subject: stage/3-2
+  predicate: unlocks
+  object: stage/3-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/4e46f6a5c5b574fd06cf
+- subject: stage/2-5
+  predicate: related_reference
+  object: enemy/orc-chieftain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/4ecf33e86ce644182469
 - subject: enemy/pixie
   predicate: listed_in
   object: stage/zone-2
@@ -842,6 +1308,33 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5189191ad6bb2d240319
+- subject: stage/5-4a
+  predicate: unlocks
+  object: stage/5-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/51f7f06be43f285da6e5
+- subject: mechanic/relentless-mark
+  predicate: implements
+  object: formula/relentless-mark-total
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark#math
+    scope: The cap and fixed-increment equation describe the ordinary same-target model, not an independent
+      double-strike verification.
+  id: relationship/52463532b22ae6ffb69c
+- subject: stage/4-2
+  predicate: unlocks
+  object: stage/4-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/52af8517c3b8ccfeaee3
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -876,6 +1369,16 @@ relationships:
     - 1
     mode: standard
   id: relationship/56bf256f65da4e898b61
+- subject: stage/3-5
+  predicate: related_reference
+  object: enemy/vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/56c2012523bfc31ae0ae
 - subject: term/dagger
   predicate: applies_to
   object: term/multi-hit
@@ -898,6 +1401,24 @@ relationships:
     - 10
     mode: deep-plus
   id: relationship/583613bb33c0b2a58e54
+- subject: stage/4-5
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/5913a1ad82106df53bda
+- subject: mechanic/relentless-mark
+  predicate: derived_from
+  object: boon/relentless-mark
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: Listed same-target hit bonus and cap only; the dagger action’s two strikes were not isolated.
+  id: relationship/598310b77f8b9c718008
 - subject: build/long-fight-gold
   predicate: applies_to
   object: formula/greed-eater
@@ -923,6 +1444,25 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
     scope: Eligible landed strikes can crit separately.
   id: relationship/5c7440823b153a6beb5b
+- subject: stage/4-3a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/5d2cb381aef996caf0f3
+- subject: mechanic/damage-boons
+  predicate: related_reference
+  object: mechanic/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/5d66e8742b78a86b7729
 - subject: build/early-game-balanced
   predicate: applies_to
   object: term/dexterity
@@ -931,6 +1471,25 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/5e3fdac609a58e26227b
+- subject: stage/4-3a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/5e5e5033f75e474568ee
+- subject: build-guide/golden-hunger-attrition
+  predicate: lists_in_loadout
+  object: boon/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/5ecb8c19b3bf012b1192
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/light-dagger
@@ -957,6 +1516,16 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/6046a27728d1ef377e5c
+- subject: stage/1-1
+  predicate: related_reference
+  object: armor-item/worn-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/60a771d017a1b62ba6f8
 - subject: enemy/goblin-king
   predicate: listed_in
   object: stage/area-1
@@ -969,6 +1538,16 @@ relationships:
     floors: null
     mode: boss
   id: relationship/60d2c5f7a8b504b0000d
+- subject: stage/5-1
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/610ae639d63bf06aab61
 - subject: mechanic/crit-lotto
   predicate: related_reference
   object: mechanic/best-dagger
@@ -996,6 +1575,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/6291bafa1908a4e61b1c
+- subject: stage/5-2
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/62a2d3d22eeedcf55abf
+- subject: mechanic/weapon-classes
+  predicate: related_reference
+  object: mechanic/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/62d98c3fb13f64269d9e
 - subject: formula/greed-eater
   predicate: derived_from
   object: weapon/golden-hunger
@@ -1004,6 +1602,35 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
     scope: Formula is computed from the listed two tier rates and fixed Luck cap.
   id: relationship/62efecfb5cb7b703ca1b
+- subject: stage/3-4a
+  predicate: unlocks
+  object: stage/3-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/6406f41cefa717b1cbd7
+- subject: stage/4-4b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/6459184e12d3cc921803
+- subject: stage/3-2
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/648988ac8a572b4ba3dd
 - subject: enemy/magic-imp
   predicate: listed_in
   object: stage/3-5
@@ -1030,6 +1657,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/67f6083f21e692197e69
+- subject: stage/3-3b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/6905c2d3720b952d70b5
 - subject: build/counter-armor
   predicate: applies_to
   object: armor-item/mirrors-grace
@@ -1038,6 +1675,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/69cb07b8d801af57b6b8
+- subject: stage/2-4a
+  predicate: unlocks
+  object: stage/2-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/6a8930fad75fb9f341d4
 - subject: formula/healing-break-even
   predicate: derived_from
   object: boon/breath-of-life
@@ -1046,6 +1692,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
     scope: Uses 2% max HP nominal regeneration per turn.
   id: relationship/6a99539014a0284235c0
+- subject: build-guide/golden-hunger-attrition
+  predicate: lists_in_loadout
+  object: weapon/golden-hunger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/6adfbc9a53c03fd43392
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: mechanic/deep-and-deep-plus
@@ -1063,6 +1718,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
     scope: An eligible weapon hit removes one turn of Ring cooldown.
   id: relationship/6ca4ac212c2c23f03aa1
+- subject: stage/6-1
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/6d18632256cd166a6360
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/gamblers-notch
@@ -1086,6 +1751,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/6db2c98e1c8995f87449
+- subject: build-guide/vampire-dagger
+  predicate: recommended_for
+  object: stage/3-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/6dccef95fb4523aa8190
 - subject: mechanic/weapon-damage
   predicate: related_reference
   object: formula/crit-chain-finite-cap
@@ -1134,6 +1808,26 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
     scope: Restore 5% of eligible crit damage as HP, before overhealing.
   id: relationship/70a7b78fd86b02231086
+- subject: stage/1-1
+  predicate: related_reference
+  object: enemy/sticky-slime
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/71c37d610892dc31eaf3
+- subject: stage/6-5
+  predicate: related_reference
+  object: mechanic/weapon-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/7291d3f6c2e844325d73
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: mechanic/critical-damage
@@ -1188,6 +1882,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/763e86c6d704eb4dc9cb
+- subject: stage/5-5
+  predicate: unlocks
+  object: stage/6-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/76e2a75de2c613bc0805
 - subject: boon/relentless-mark
   predicate: observed_in
   object: enemy/goblin-king
@@ -1197,6 +1900,24 @@ relationships:
     scope: Historical same-target normal hits fit fixed increments within one damage point after fitting
       the first three normal hits. Test build unknown.
   id: relationship/772b7419cca97e71b0f0
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: stage/3-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/7783c13941c8f6b6bbc3
+- subject: stage/1-5
+  predicate: unlocks
+  object: stage/2-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/78e0a240f2372edf2e22
 - subject: build/counter-armor
   predicate: applies_to
   object: synergy/evade-counter
@@ -1223,6 +1944,16 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/79149fd5e1e350e32b93
+- subject: stage/5-3a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/7a2e4ed8f04966714217
 - subject: build/dagger-crit
   predicate: applies_to
   object: term/dagger
@@ -1231,6 +1962,25 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: General strategy archetype, not a verified universal ranking.
   id: relationship/7a536c622f28f556d893
+- subject: stage/6-3b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/7ad77d6e478855c27980
+- subject: mechanic/vampire-lord-healing
+  predicate: related_reference
+  object: build-guide/vampire-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/7af515072b1049bda2a6
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: weapon/broken-luck
@@ -1240,6 +1990,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/7b90af18b87d9b98050c
+- subject: stage/5-5
+  predicate: related_reference
+  object: mechanic/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/7c00a374f0e86fd387ef
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: boon/relentless-mark
@@ -1258,11 +2018,41 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/7cff0516c0c627bcafce
+- subject: stage/6-1
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/7d238da4790d05d314d4
 - subject: synergy/stacks-durable-target
   predicate: applies_to
   object: term/multi-hit
   evidence: *id008
   id: relationship/7eaf9bbc3fc72952e462
+- subject: stage/5-4b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/7f9fe0ea1860a1b4ef94
+- subject: stage/3-1
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/809e8332eb3c98b74068
 - subject: mechanic/ice-vortex
   predicate: related_reference
   object: mechanic/vampire-lord-healing
@@ -1272,6 +2062,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/81c1c6e9f342ffbb8d07
+- subject: mechanic/vampire-lord-healing
+  predicate: related_reference
+  object: stage/3-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/82c08b2d39cdd7bd8126
 - subject: enemy/skeleton-archer
   predicate: observed_in
   object: stage/1-1
@@ -1304,6 +2103,35 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/83e6792383b3df6453a7
+- subject: stage/4-4a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/846b0bad6a8cd245fca0
+- subject: stage/3-3b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/8498e6e20394c30abf44
+- subject: stage/3-1
+  predicate: unlocks
+  object: stage/3-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/858b3a29df754f60d195
 - subject: mechanic/broken-luck
   predicate: related_reference
   object: mechanic/accuracy-evasion
@@ -1313,6 +2141,54 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/8664a2c927dfcef0810a
+- subject: stage/3-5
+  predicate: related_reference
+  object: mechanic/vampire-lord-healing
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/877e4586f93e142d01b0
+- subject: stage/4-2
+  predicate: unlocks
+  object: stage/4-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/89a5b529517bfdc4d538
+- subject: stage/5-3b
+  predicate: unlocks
+  object: stage/5-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/8acfc23fda5c00b828ea
+- subject: stage/4-1
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/8b796156a7763591e1c2
+- subject: stage/2-3b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/8c55ce4fd61a537cf2f7
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/accuracy-evasion
@@ -1331,6 +2207,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/8fd5905500217951954b
+- subject: stage/3-3b
+  predicate: unlocks
+  object: stage/3-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/901f0526119d02c8c44b
+- subject: stage/3-3a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/9066a442272686796056
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/long-needle
@@ -1340,6 +2235,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/90e9d80d204109fcd949
+- subject: stage/5-2
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/9148425950c2056d02fc
 - subject: enemy/rot-mage
   predicate: observed_in
   object: stage/3-4a
@@ -1373,6 +2278,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/9391570a08e052afb62e
+- subject: stage/6-5
+  predicate: related_reference
+  object: mechanic/critical-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/94133594b9f21090d8d0
 - subject: mechanic/broken-luck
   predicate: related_reference
   object: enemy/scorpion
@@ -1404,11 +2319,38 @@ relationships:
     scope: Charge drops when a crit lands Edged Iron Plate’s +20pp per incoming hit is distinct from the
       −20pp spend on player crit
   id: relationship/9537e0a1eaf4d350d05e
+- subject: stage/4-3a
+  predicate: unlocks
+  object: stage/4-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/9580d64ded720a8d8b53
+- subject: stage/1-3a
+  predicate: unlocks
+  object: stage/1-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/95f05391296c775b450b
 - subject: build/dagger-crit
   predicate: applies_to
   object: formula/single-strike-expectation
   evidence: *id009
   id: relationship/960d0f893fb142df4816
+- subject: stage/2-1
+  predicate: unlocks
+  object: stage/2-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/962f681283029a932052
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/best-dagger
@@ -1427,6 +2369,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/97dd68d11c54182cdb56
+- subject: stage/3-1
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/999151c138c6f06e3968
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: mechanic/elite-plus
@@ -1436,6 +2388,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/99960932c12ea9085243
+- subject: stage/3-5
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/99be3b227e0ac7a6526e
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-3a
@@ -1457,6 +2419,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
     scope: Deep+ unlock costs 10 Echoes per Normal stage.
   id: relationship/9a222920958ec89f9af6
+- subject: stage/2-4b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/9a8e8104e94316244113
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: enemy/imp
@@ -1492,6 +2464,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/a01278494684280ea189
+- subject: stage/2-2
+  predicate: unlocks
+  object: stage/2-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/a22505f67903d0ab1bc6
+- subject: stage/2-3b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/a2ad8aeb5cedadee7e8f
 - subject: mechanic/crit-charge
   predicate: related_reference
   object: mechanic/counterattack-armor
@@ -1501,6 +2492,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/a2ae270b07ba58e26c43
+- subject: stage/5-5
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/a35c6418a0d2cb3b8417
 - subject: formula/healing-break-even
   predicate: derived_from
   object: boon/vital-drain
@@ -1517,6 +2518,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: This is a comparison for the stated setup. Different encounters can change the choice.
   id: relationship/a565b587078a422a51a8
+- subject: stage/1-2
+  predicate: unlocks
+  object: stage/1-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/a62ca99bc5c62bd1b6bd
 - subject: enemy/vampire-lords-bats
   predicate: observed_in
   object: stage/3-5
@@ -1539,6 +2549,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/a6e8b08253c6d26a7892
+- subject: stage/4-1
+  predicate: unlocks
+  object: stage/4-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/a74874de7a9178101f2d
+- subject: stage/6-2
+  predicate: unlocks
+  object: stage/6-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/a7999a733461a7501441
 - subject: enemy/mummy
   predicate: listed_in
   object: stage/zone-3
@@ -1594,6 +2622,16 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/aba25588555dfefedb16
+- subject: stage/2-5
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/abb0dc382f6648513cb8
 - subject: weapon/golden-hunger
   predicate: synergizes_with
   object: armor-item/emperor-armor
@@ -1607,6 +2645,26 @@ relationships:
   object: term/accuracy
   evidence: *id010
   id: relationship/ac8dabb5035c91fde125
+- subject: stage/4-1
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/acc39bd20f58482838df
+- subject: stage/1-5
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/acd12b2feb8f17c1e425
 - subject: enemy/vampire-lord
   predicate: observed_in
   object: stage/3-5
@@ -1629,6 +2687,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/ad13a7b4e3e5ab0a4782
+- subject: stage/1-1
+  predicate: related_reference
+  object: weapon/plain-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/ada821bd740abdeaa11c
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-2
@@ -1652,6 +2720,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/ae5ffbb6e2e52ab7d83e
+- subject: stage/1-5
+  predicate: related_reference
+  object: enemy/goblin-king
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/aed9cfb941bdd5f1df52
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: mechanic/ring-activation
@@ -1661,6 +2739,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/b081c3c78ff90af8e5fe
+- subject: stage/1-3a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/b0fe37d24568c05758e8
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: boon/opening-smash
@@ -1679,6 +2767,26 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/b27fe83aa07eed282e42
+- subject: stage/5-3b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/b2c0c6e860789f3e208c
+- subject: stage/6-2
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/b2d04109a014d909d0c5
 - subject: boon/weak-spot
   predicate: scales_with
   object: term/accuracy
@@ -1714,6 +2822,16 @@ relationships:
   object: term/accuracy
   evidence: *id011
   id: relationship/b4fd0e6d537e35d4acb0
+- subject: stage/2-3a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/b75593d1e6e185ec8115
 - subject: enemy/orc-chieftain
   predicate: observed_in
   object: stage/boss-run
@@ -1726,6 +2844,24 @@ relationships:
     floors: null
     mode: boss-run
   id: relationship/b77c1aee066979101fba
+- subject: mechanic/relentless-mark
+  predicate: related_reference
+  object: stage/2-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/b887d4f73825d1bffb88
+- subject: stage/2-4b
+  predicate: unlocks
+  object: stage/2-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/b9f87717de743ea52dc3
 - subject: boon/relentless-mark
   predicate: requires
   object: term/same-target
@@ -1772,6 +2908,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/bb7a6377c514ae100635
+- subject: stage/5-2
+  predicate: unlocks
+  object: stage/5-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/bb99f5bedc08fcb819f7
 - subject: enemy/pixie
   predicate: observed_in
   object: stage/2-3a
@@ -1785,6 +2930,35 @@ relationships:
     - 3
     mode: standard
   id: relationship/bbd4bd73d788c3ecc3c3
+- subject: stage/4-3b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/bbe7e06b79902f5f1777
+- subject: stage/5-1
+  predicate: unlocks
+  object: stage/5-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/bc6ed3738972e805b0a1
+- subject: stage/2-5
+  predicate: related_reference
+  object: mechanic/ring-activation
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/bcceed41ec9f424cb379
 - subject: mechanic/vampire-lord-healing
   predicate: related_reference
   object: enemy/vampire-lord
@@ -1824,6 +2998,25 @@ relationships:
   object: boon/relentless-mark
   evidence: *id012
   id: relationship/c07b3e37dd5daaaf4058
+- subject: stage/4-4b
+  predicate: unlocks
+  object: stage/4-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/c0caf2060e0f1a6158d8
+- subject: stage/3-4a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/c1093790a9950085cab0
 - subject: mechanic/gear-recovery
   predicate: related_reference
   object: mechanic/deep-and-deep-plus
@@ -1833,6 +3026,25 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/c10946569bd1f5c0d821
+- subject: stage/2-2
+  predicate: unlocks
+  object: stage/2-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/c1c8732557f1047b96c1
+- subject: stage/6-2
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/c1ce22f6d16a23b8438a
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: weapon/graveyard-pact
@@ -1856,6 +3068,16 @@ relationships:
   object: weapon/golden-hunger
   evidence: *id006
   id: relationship/c3db80fd342ec25dd610
+- subject: stage/4-2
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/c408938050c7431faee5
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-1
@@ -1872,6 +3094,16 @@ relationships:
     - 10
     mode: standard
   id: relationship/c4c24a659c104ba708bf
+- subject: stage/2-1
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/c5685e2bae352d2bd200
 - subject: enemy/orc-chieftain
   predicate: listed_in
   object: stage/area-2
@@ -1893,6 +3125,54 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/c666687c4fe11211f7bc
+- subject: build-guide/mirror-counter
+  predicate: lists_in_loadout
+  object: armor-item/mirrors-grace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/c6e1583f6c2a33d0ae14
+- subject: stage/2-4a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/c80b68fe4b8a9550a139
+- subject: stage/1-2
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/c8906abf2967af3434f7
+- subject: stage/1-3b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/ca0be8fe82177af72446
+- subject: stage/1-4b
+  predicate: unlocks
+  object: stage/1-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/ca51983b26e64e8c5842
 - subject: mechanic/vampire-lord-healing
   predicate: related_reference
   object: enemy/vampire-lords-bats
@@ -1959,6 +3239,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: Applies under the conditions specified for this formula.
   id: relationship/ce506b71af177cdea526
+- subject: stage/4-4a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/cf4bb61bcfd9b96863e0
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: boon/chain-blast
@@ -1968,6 +3258,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/cf9c73cb30fb59d79b02
+- subject: stage/1-1
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d1326a46512e7a5e7cf6
 - subject: mechanic/critical-damage
   predicate: related_reference
   object: trait/quick-recovery
@@ -2000,6 +3300,16 @@ relationships:
   object: boon/crit-chain
   evidence: *id010
   id: relationship/d390d3f69e36045ebe53
+- subject: stage/3-5
+  predicate: related_reference
+  object: mechanic/damage-boons
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d3ae5fd4301970ba86ee
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: weapon/golden-hunger
@@ -2017,11 +3327,40 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
     scope: A surviving bat is a prerequisite for the merge heal, not for Life Siphon or Blood Drain.
   id: relationship/d4e0d612c5b23a5d15ee
+- subject: stage/3-5
+  predicate: related_reference
+  object: weapon/frost-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d530aef2db63f2ab06df
 - subject: synergy/broken-luck-crit-chain
   predicate: applies_to
   object: formula/crit-chain
   evidence: *id003
   id: relationship/d54eba41a5c90285f29a
+- subject: build-guide/first-clear
+  predicate: recommended_for
+  object: stage/1-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/d567a8b2f4e6a6cc98fa
+- subject: stage/3-4b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d5a6df30e9ced48d6dbc
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: formula/greed-eater
@@ -2032,16 +3371,55 @@ relationships:
   object: synergy/stacks-durable-target
   evidence: *id012
   id: relationship/d63e984e34d7698237da
+- subject: build-guide/long-needle-farming
+  predicate: lists_in_loadout
+  object: boon/opening-smash
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/d658cf156edcc4c84a03
 - subject: synergy/vital-drain-crit
   predicate: applies_to
   object: term/critical-hit
   evidence: *id005
   id: relationship/d66286297de943c5b1aa
+- subject: stage/3-2
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d6749763dc1437fb9c98
+- subject: stage/1-3b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d6c050b665bef6d6ca8a
 - subject: synergy/dagger-crit-charge
   predicate: applies_to
   object: term/critical-hit
   evidence: *id013
   id: relationship/d72ec31b28043fb9d874
+- subject: stage/6-4
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d731e16559329c308142
 - subject: boon/true-eye
   predicate: scales_with
   object: term/accuracy
@@ -2050,6 +3428,16 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye
     scope: Card lists HIT +12%; no direct one-to-one target hit gain assumed.
   id: relationship/d739ff0f82d0a387f22e
+- subject: stage/4-3b
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/d8e62b6c62d01f7685c1
 - subject: mechanic/weapon-classes
   predicate: related_reference
   object: trait/flowing-edge
@@ -2059,6 +3447,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/d98b03b63f7fc42bf0c7
+- subject: stage/3-2
+  predicate: unlocks
+  object: stage/3-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/d9c5f9d88af394a35208
 - subject: mechanic/broken-luck
   predicate: related_reference
   object: weapon/broken-luck
@@ -2068,6 +3465,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/da417d9dd367968e8a1a
+- subject: mechanic/relentless-mark
+  predicate: related_reference
+  object: boon/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/daf44a57a7f09b213361
+- subject: stage/3-3a
+  predicate: unlocks
+  object: stage/3-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/db8e4d47ab95463495f6
 - subject: mechanic/deep-and-deep-plus
   predicate: related_reference
   object: mechanic/endless-dungeon
@@ -2077,6 +3492,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/ddf1c0ff144418ee0430
+- subject: build-guide/long-needle-farming
+  predicate: recommended_for
+  object: stage/2-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/de5cc20e8dfa61549cf8
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: enemy/sticky-slime
@@ -2086,6 +3510,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/de65819ee83eeff21a9a
+- subject: build-guide/broken-luck-crit-chain
+  predicate: lists_in_loadout
+  object: weapon/broken-luck
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/de6d1f1b087893c3f92b
+- subject: build-guide/orc-magic-ring
+  predicate: recommended_for
+  object: stage/2-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/orc-magic-ring
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/decafed32306d0ed788d
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-2
@@ -2137,6 +3579,34 @@ relationships:
     - 1
     mode: standard
   id: relationship/df6f2116a71bd96a0a25
+- subject: stage/1-3b
+  predicate: unlocks
+  object: stage/1-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/e0431a4edca55c0b995f
+- subject: stage/6-5
+  predicate: related_reference
+  object: boon/weak-point-analysis
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/e0ef003354602ab6d94c
+- subject: stage/2-3b
+  predicate: unlocks
+  object: stage/2-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/e198d932af20b7603c0a
 - subject: boon/crit-chain
   predicate: requires
   object: term/critical-hit
@@ -2174,6 +3644,33 @@ relationships:
   object: term/dagger
   evidence: *id013
   id: relationship/e3c748f01eccc6329198
+- subject: stage/1-1
+  predicate: unlocks
+  object: stage/1-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/e46983f64105081eeb53
+- subject: mechanic/relentless-mark
+  predicate: related_reference
+  object: mechanic/best-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/e50fc13d0743f40110a3
+- subject: build-guide/first-clear
+  predicate: recommended_for
+  object: stage/1-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/e5a22665a6167e4901a9
 - subject: synergy/stacks-durable-target
   predicate: applies_to
   object: term/landed-hit
@@ -2215,6 +3712,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/e744e266281218d6646d
+- subject: stage/4-5
+  predicate: unlocks
+  object: stage/5-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/e8e15a6b39ee94c9f70b
 - subject: mechanic/critical-damage
   predicate: related_reference
   object: mechanic/crit-chain
@@ -2248,11 +3754,48 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/eab5d58ecef8494f8adc
+- subject: stage/2-3a
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/ead7d29574ad4f1fe7ec
+- subject: stage/5-2
+  predicate: unlocks
+  object: stage/5-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/eb21c502168120f8455d
+- subject: stage/2-5
+  predicate: unlocks
+  object: stage/3-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/eb484d74603535f13a54
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: term/luck
   evidence: *id004
   id: relationship/eb612ff882f538ea1537
+- subject: stage/1-4a
+  predicate: unlocks
+  object: stage/1-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/eb82a038432789e56da8
 - subject: mechanic/damage-boons
   predicate: implements
   object: formula/relentless-mark-expectation
@@ -2261,6 +3804,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: The guide compares fixed-horizon totals for a single target.
   id: relationship/ebfcbd79c454c5f9a95f
+- subject: stage/4-3b
+  predicate: unlocks
+  object: stage/4-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/ec08f2df35a6f650d0a8
 - subject: mechanic/damage-boons
   predicate: implements
   object: formula/relentless-mark-total
@@ -2269,6 +3821,34 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: The guide compares fixed-horizon totals for a single target.
   id: relationship/eddb8e22b684b9c157d8
+- subject: stage/5-4b
+  predicate: unlocks
+  object: stage/5-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/efe1f54b07e3a59b2d48
+- subject: stage/2-2
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/f0b9d331ae3464daaac2
+- subject: build-guide/first-clear
+  predicate: recommended_for
+  object: stage/1-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/f1cd28c99e259f613182
 - subject: mechanic/crit-charge
   predicate: related_reference
   object: armor-item/edged-iron-plate
@@ -2278,6 +3858,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/f2724ce0eb7e316a360c
+- subject: stage/4-5
+  predicate: related_reference
+  object: mechanic/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/f46786575deb933d06f3
 - subject: build/dagger-crit
   predicate: applies_to
   object: boon/crit-chain
@@ -2310,6 +3900,16 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/f605f2c89c7a2e8d8691
+- subject: stage/4-2
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/f614dabe5e66aa91bcad
 - subject: enemy/imp
   predicate: observed_in
   object: stage/1-3a
@@ -2371,11 +3971,40 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/f9eec7d5c7eb210c5fe9
+- subject: stage/2-4b
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/fb5b68d4c1d89d0f361e
+- subject: stage/6-1
+  predicate: unlocks
+  object: stage/6-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/fc61e01eeb60c5e1cd3e
 - subject: synergy/dagger-crit-chain
   predicate: applies_to
   object: formula/crit-chain
   evidence: *id010
   id: relationship/fc8ecd52580bb9a1200e
+- subject: stage/3-4a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/fd1771831a0a305cf0d1
 - subject: mechanic/damage-boons
   predicate: implements
   object: formula/opening-smash-total
@@ -2396,3 +4025,22 @@ relationships:
     floors: null
     mode: standard
   id: relationship/feabc3871f86cc034a83
+- subject: stage/5-4a
+  predicate: related_reference
+  object: mechanic/beginner-stats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a
+    scope: The stage guide links this mechanic or reference; this is navigation, not an unsupported combat
+      result.
+    upstream_class: reference_link
+  id: relationship/ff289c57b251ceb910ef
+- subject: stage/1-2
+  predicate: unlocks
+  object: stage/1-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2
+    scope: Main campaign unlock route listed in the Codex.
+    upstream_class: campaign_route
+  id: relationship/ff98eb81b0bc353544fb

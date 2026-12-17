@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -263,14 +263,15 @@ entries:
       k: 6
       B: 100
     expected: 900
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark#math
   evidence:
     classification: mathematical_inference
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark#math
     scope: A fixed 20% base increment and the listed +400% cap. No crits, target changes or damage clipping.
   related_entity_ids:
   - boon/relentless-mark
   - mechanic/damage-boons
+  - mechanic/relentless-mark
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: formula/single-strike-expectation

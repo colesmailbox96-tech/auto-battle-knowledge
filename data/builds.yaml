@@ -1,10 +1,174 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/broken-luck-crit-chain
+  kind: build
+  name: Broken Luck and Crit Chain for landed crits
+  description: 'Combine Broken Luck with Crit Chain when the target lets landed strikes crit. Fix Accuracy
+    first: a miss can stop the chain. Don’t bring the same expectation to Iron Shell or an enemy you struggle
+    to hit.'
+  scope: For an eligible target, not a claim that chain length is uncapped during play or that all strikes
+    are forced crits.
+  category: Scale single-target damage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain
+  aliases:
+  - Crit Chain duelist
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain
+    scope: For an eligible target, not a claim that chain length is uncapped during play or that all strikes
+      are forced crits.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - boon/crit-chain
+  - weapon/broken-luck
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/first-clear
+  kind: build
+  name: Starter build for your first clear
+  description: 'Start 1-1 with Plain Dagger and Worn Chain. Take one reliable damage upgrade, then cover
+    whichever problem the recap shows: dying in a burst, missing attacks, or losing HP between fights.'
+  scope: Stage 1-1. Uses fallback equipment and doesn’t require any particular drop or ring.
+  category: Start here
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+  aliases:
+  - Starter gear
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear
+    scope: Stage 1-1. Uses fallback equipment and doesn’t require any particular drop or ring.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/worn-chain
+  - stage/1-1
+  - stage/1-2
+  - stage/1-3a
+  - stage/1-3b
+  - weapon/plain-dagger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/golden-hunger-attrition
+  kind: build
+  name: Golden Hunger and Emperor Armor for long fights
+  description: Pair Golden Hunger with Emperor Armor when you can afford to spend Gold and the target
+    lives long enough for Attrition. If enemies die before the armor turns on, the pairing is solving
+    the wrong problem.
+  scope: The T2 Golden Hunger pairing with Emperor Armor appears multiplicative in the observed setup.
+    Tier, turn count and actual hit rate matter.
+  category: Sustain boss damage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition
+  aliases:
+  - Long-fight damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition
+    scope: The T2 Golden Hunger pairing with Emperor Armor appears multiplicative in the observed setup.
+      Tier, turn count and actual hit rate matter.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/emperor-armor
+  - boon/relentless-mark
+  - mechanic/golden-hunger
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/long-needle-farming
+  kind: build
+  name: Long Needle for clearing crowded rooms
+  description: Use Long Needle when enemies line up behind the first target. Keep a second weapon for
+    lonely bosses or bad terrain. If your goal is Gold, avoid paying for damage with Golden Hunger.
+  scope: A clear-speed setup for lined-up enemies. No exact farming stage, drop guarantee or universal
+    best dagger is claimed.
+  category: Farm gear or Gold
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming
+  aliases:
+  - Line-clear farming
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming
+    scope: A clear-speed setup for lined-up enemies. No exact farming stage, drop guarantee or universal
+      best dagger is claimed.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - boon/opening-smash
+  - stage/2-1
+  - stage/3-2
+  - weapon/long-needle
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/mirror-counter
+  kind: build
+  name: Mirror’s Grace for an evasion counterattack build
+  description: Use Mirror’s Grace when you can evade often enough that counters add real damage while
+    keeping you alive. Shadow Counter is a separate follow-up option when offered. Don’t build around
+    counters you aren’t actually seeing.
+  scope: A defensive option against eligible evasion events. Counter crit behavior and exact eligibility
+    for every attack type are not established.
+  category: Survive frequent attacks
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter
+  aliases:
+  - Evasion counter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter
+    scope: A defensive option against eligible evasion events. Counter crit behavior and exact eligibility
+      for every attack type are not established.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/mirrors-grace
+  - boon/shadow-counter
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/orc-magic-ring
+  kind: build
+  name: Magic ring loadout for Orc Chieftain
+  description: Use an owned source of magic damage against Orc Chieftain. A damaging Ring is the practical
+    route if you can meet its trigger, MP cost and cooldown. Keep enough HP or recovery for the smashes
+    and boulders.
+  scope: Standard campaign 2-5. The Compendium recommends Magic against the hide; the ring and activation
+    setup vary by gear owned.
+  category: Beat a boss
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/orc-magic-ring
+  aliases:
+  - Orc Chieftain loadout
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/orc-magic-ring
+    scope: Standard campaign 2-5. The Compendium recommends Magic against the hide; the ring and activation
+      setup vary by gear owned.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - stage/2-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build-guide/vampire-dagger
+  kind: build
+  name: Dagger loadout for Vampire Lord
+  description: Equip the Dagger you land reliably, clear the bats, and spend your best damage window on
+    Vampire Lord. Bring recovery that still works when you can’t consistently attack.
+  scope: Standard campaign 3-5. Dagger is the compendium’s weapon clue, not proof that one named setup
+    is universally optimal.
+  category: Beat a boss
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger
+  aliases:
+  - Vampire Lord loadout
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger
+    scope: Standard campaign 3-5. Dagger is the compendium’s weapon clue, not proof that one named setup
+      is universally optimal.
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - boon/breath-of-life
+  - mechanic/vampire-lord-healing
+  - stage/3-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: build/counter-armor

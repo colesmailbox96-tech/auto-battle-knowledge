@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -578,6 +578,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - build-guide/vampire-dagger
   - formula/healing-break-even
   - mechanic/vital-drain-breath-of-life
   - synergy/vital-drain-crit
@@ -818,6 +819,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - build-guide/broken-luck-crit-chain
   - build/dagger-crit
   - formula/crit-chain
   - mechanic/crit-chain
@@ -2863,6 +2865,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash
     scope: Card effect only. The timing of successive dagger strike rolls requires a separate test.
   related_entity_ids:
+  - build-guide/long-needle-farming
   - formula/opening-smash-total
   - mechanic/damage-boons
 - game_version: iOS v1.0.75
@@ -3366,12 +3369,15 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - build-guide/golden-hunger-attrition
   - build/single-target-attrition
   - enemy/goblin-king
   - enemy/orc-chieftain
   - formula/relentless-mark-expectation
   - formula/relentless-mark-total
+  - mechanic/best-dagger
   - mechanic/damage-boons
+  - mechanic/relentless-mark
   - synergy/stacks-durable-target
   - term/landed-hit
   - term/same-target
@@ -3759,7 +3765,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - build-guide/mirror-counter
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: boon/sharp-eye
@@ -4433,7 +4440,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - stage/6-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: boon/weak-point-lock-on

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "release_version": "0.2.0",
+  "release_version": "0.2.1",
   "codex_revision": 25,
   "game_version": "iOS v1.0.75",
   "last_verified": "2026-12-17",
@@ -16,11 +16,19 @@
     },
     "mechanics.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics.json",
-      "sha256": "9e3ee6b26f066e05e31fcb9c68f0791876e4bee5b7edcdfe21452b5ed1fcd52b"
+      "sha256": "209a1f0f50fc6a837aa7a8d35b1084a1732a1274837dcc9c67b1a5d48e24b1ac"
     },
     "knowledge.json": {
       "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge.json",
-      "sha256": "64976f9555f49eff63d8bebd4ddb27cd94592fc22a992b6ed483073d90af97b7"
+      "sha256": "cb2c2fb32f601196ba574c11d56728a7a7ec3347a166d8cf767a7559550b0b51"
+    },
+    "campaign.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/campaign.json",
+      "sha256": "ad825466dbd213f55d2be875092e8c944c3169ffd640ae4e1213e2ed38a836c1"
+    },
+    "build-guides.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/build-guides.json",
+      "sha256": "98d1d1e2c1440a72c7f2f40e82dbd531911155c9c93c0475d986147a0825d433"
     }
   }
 }

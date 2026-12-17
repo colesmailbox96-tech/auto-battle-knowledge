@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -8,159 +8,483 @@ entries:
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/1-1
-  name: 1-1 · Plains
+  name: '1-1: Plains'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 1-1
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Use the Plain Dagger and Worn Chain if you have no other gear. Clear ordinary fights first,
+    take one damage upgrade and one HP or recovery upgrade when offered, and make it out with better gear.
+    You do not need to farm a rare item before your first run.
   related_entity_ids:
+  - armor-item/worn-chain
+  - build-guide/first-clear
   - enemy/imp
   - enemy/skeleton-archer
   - enemy/sticky-slime
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-2
+  - weapon/plain-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/1-2
-  name: 1-2 · Valley
+  name: '1-2: Valley'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 1-2
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Upgrade from what you cleared Plains with, not from a theoretical endgame build. Check
+    whether longer fights or the approach are the first problem.
   related_entity_ids:
+  - build-guide/first-clear
   - enemy/imp
   - enemy/skeleton-archer
   - enemy/sticky-slime
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-1
+  - stage/1-3a
+  - stage/1-3b
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/1-3a
-  name: 1-3A · Trap Den
+  name: '1-3A: Trap Den'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 1-3a
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Budget HP for traps before chasing damage. If you die on the approach, change the route
+    or health buffer, not just your weapon.
   related_entity_ids:
+  - build-guide/first-clear
   - enemy/imp
   - enemy/sticky-slime
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-2
+  - stage/1-4a
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-3b
+  kind: stage
+  name: '1-3B: Dark Cave'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b
+  aliases:
+  - 1-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Use a reliable opener and avoid a build that cannot take a hit before its buffs start.
+  related_entity_ids:
+  - build-guide/first-clear
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-2
+  - stage/1-4b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-4a
+  kind: stage
+  name: '1-4A: Swamp Dark'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a
+  aliases:
+  - 1-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Prepare for short-notice fights after a slow approach. Keep recovery that works without
+    a perfect damage chain.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-3a
+  - stage/1-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-4b
+  kind: stage
+  name: '1-4B: Swamp Trap'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b
+  aliases:
+  - 1-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: 'Survive the approach first: a health buffer and short fights are worth more here than
+    another slow-ramping damage effect.'
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-3b
+  - stage/1-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/1-5
-  name: 1-5
+  name: '1-5: Zone 1 Boss'
   kind: stage
-  category: Stages and modes
+  category: Boss stage
   aliases:
   - 1-5
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Equip a Longsword you already own, thin out the Goblin King's minions, then focus the boss
+    when he's exposed. Bring enough recovery to survive trips around traps. You don't need a specific
+    named sword.
   related_entity_ids:
+  - enemy/goblin-king
   - enemy/imp
+  - mechanic/beginner-stats
+  - mechanic/relentless-mark
+  - mechanic/weapon-classes
+  - stage/1-4a
+  - stage/1-4b
+  - stage/2-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-1
+  kind: stage
+  name: '2-1: Flood Gate'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1
+  aliases:
+  - 2-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Check whether movement is costing more turns than combat. Make sure damage and recovery
+    still work after repositioning.
+  related_entity_ids:
+  - build-guide/long-needle-farming
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/1-5
+  - stage/2-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-2
+  kind: stage
+  name: '2-2: Fog Shore'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2
+  aliases:
+  - 2-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Prepare for enemies at short notice. If you lose HP before your first clean attack, favor
+    a safer opener over a multi-turn ramp.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/2-1
+  - stage/2-3a
+  - stage/2-3b
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/2-3a
-  name: 2-3A · Misty Flood
+  name: '2-3A: Misty Flood'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 2-3a
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Set up for short-warning fights after longer approaches. Keep affordable recovery and a
+    dependable first hit.
   related_entity_ids:
   - enemy/anaconda
   - enemy/leech
   - enemy/pixie
   - enemy/red-goblin
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/2-2
+  - stage/2-4a
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-3b
+  kind: stage
+  name: '2-3B: Fog Dark'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b
+  aliases:
+  - 2-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Use immediate damage and avoid relying on a long uninterrupted combo to get out of the
+    first fight.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/2-2
+  - stage/2-4b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-4a
+  kind: stage
+  name: '2-4A: Flood Fog'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a
+  aliases:
+  - 2-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Keep MP or healing for the full floor. A ring that runs dry before the toughest room isn't
+    giving you the damage you planned on.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/2-3a
+  - stage/2-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-4b
+  kind: stage
+  name: '2-4B: Sunken Passage'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b
+  aliases:
+  - 2-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Treat the fog/flood mix as a consistency check; choose the route you can reliably clear,
+    not the one whose best-case damage is highest.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/2-3b
+  - stage/2-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-5
+  kind: stage
+  name: '2-5: Zone 2 Boss'
+  category: Boss stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
+  aliases:
+  - 2-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Bring a ring or another source of magic damage. The Orc Chieftain's hide deflects blades;
+    evading his attacks opens a window. Build enough HP and recovery for heavy smashes and ranged boulders.
+  related_entity_ids:
+  - build-guide/orc-magic-ring
+  - enemy/orc-chieftain
+  - mechanic/accuracy-evasion
+  - mechanic/relentless-mark
+  - mechanic/ring-activation
+  - stage/2-4a
+  - stage/2-4b
+  - stage/3-1
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/3-1
-  name: 3-1 · Cursed Floor
+  name: '3-1: Cursed Floor'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 3-1
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Read the Curses as they appear. If your build depends on consistent hits or healing, protect
+    that strength instead of stacking more of the same penalty.
   related_entity_ids:
   - enemy/ancient-lizard
   - enemy/scorpion
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/2-5
+  - stage/3-2
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/3-2
-  name: 3-2 · Trap Ruins
+  name: '3-2: Trap Ruins'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 3-2
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: For Trap Ruins, bring enough HP and recovery to survive the approach, plus a weapon that
+    can end ordinary fights quickly. Route around hazards where the game offers a choice. If the log says
+    traps killed you, fix path and HP before upgrading damage.
   related_entity_ids:
+  - build-guide/long-needle-farming
   - enemy/ancient-lizard
   - enemy/scorpion
   - enemy/venomous-skeleton
+  - mechanic/accuracy-evasion
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/3-1
+  - stage/3-3a
+  - stage/3-3b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-3a
+  kind: stage
+  name: '3-3A: Curse Dark'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a
+  aliases:
+  - 3-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Build for an immediate encounter and keep a health margin when Curses weaken the stats
+    that normally keep you safe.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/3-2
+  - stage/3-4a
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-3b
+  kind: stage
+  name: '3-3B: Curse Trap'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b
+  aliases:
+  - 3-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Plan for hazard damage plus penalties. If healing is reduced, avoid trading hits through
+    repeated bad paths.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/3-2
+  - stage/3-4b
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/3-4a
-  name: 3-4A · Cursed Gauntlet
+  name: '3-4A: Cursed Gauntlet'
   kind: stage
-  category: Stages and modes
+  category: Campaign stage
   aliases:
   - 3-4a
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Tune the build to last across consecutive fights. Avoid piling accuracy or recovery penalties
+    onto a build that already struggles in that area.
   related_entity_ids:
   - enemy/rot-mage
   - enemy/scorpion
   - enemy/venomous-skeleton
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/3-3a
+  - stage/3-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-4b
+  kind: stage
+  name: '3-4B: Curse Depths'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b
+  aliases:
+  - 3-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: A build that clears a single room can still fail after its recovery erodes. Read each Curse
+    and keep enough health for another engagement.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/3-3b
+  - stage/3-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/3-5
-  name: 3-5 · Zone 3 Boss
+  name: '3-5: Zone 3 Boss'
   kind: stage
-  category: Stages and modes
+  category: Boss stage
   aliases:
   - 3-5
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
   evidence:
     classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5
-    scope: Zone roster, stage or mode identifier; not a claim about all floors.
-    upstream_class: stage_index
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Equip a Dagger you can land hits with, kill the bats, then spend burst damage on the exposed
+    Vampire Lord. The Dagger clue targets his healing from weapon hits; it does not mean the other drains
+    or bat healing disappear.
   related_entity_ids:
+  - build-guide/vampire-dagger
   - enemy/ancient-lizard
   - enemy/magic-imp
   - enemy/mummy
@@ -169,6 +493,437 @@ entries:
   - enemy/vampire-lord
   - enemy/vampire-lords-bats
   - enemy/venomous-skeleton
+  - mechanic/best-dagger
+  - mechanic/damage-boons
+  - mechanic/vampire-lord-healing
+  - stage/3-4a
+  - stage/3-4b
+  - stage/4-1
+  - weapon/frost-fang
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-1
+  kind: stage
+  name: '4-1: Ice Field'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1
+  aliases:
+  - 4-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Keep damage and recovery that don't require your next few actions to go perfectly.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/3-5
+  - stage/4-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-2
+  kind: stage
+  name: '4-2: Blizzard'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2
+  aliases:
+  - 4-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: If chip damage is accumulating across rooms, add sustainable recovery rather than upgrading
+    only peak damage.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/4-1
+  - stage/4-3a
+  - stage/4-3b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-3a
+  kind: stage
+  name: '4-3A: Ice Dark'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a
+  aliases:
+  - 4-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Keep a reliable first hit and enough HP to survive contact before the build's buffs start.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/4-2
+  - stage/4-4a
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-3b
+  kind: stage
+  name: '4-3B: Ice Trap'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b
+  aliases:
+  - 4-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Leave a health margin for places where movement and traps compete for your attention. Don't
+    fix trap deaths with more sheet ATK.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/4-2
+  - stage/4-4b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-4a
+  kind: stage
+  name: '4-4A: Ice Blizzard'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a
+  aliases:
+  - 4-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Plan to survive repeated damage over a floor, not just one bad hit. Favor reliable sustain
+    and short attack windows.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/4-3a
+  - stage/4-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-4b
+  kind: stage
+  name: '4-4B: Blizzard Fog'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b
+  aliases:
+  - 4-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Be ready for a quick first fight and keep some recovery for the approach to the next one.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/4-3b
+  - stage/4-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/4-5
+  kind: stage
+  name: '4-5: Zone 4 Boss'
+  category: Boss stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+  aliases:
+  - 4-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Use an Axe you can hit with. Break the Ice Fiend's Barrier, then use the opening to deal
+    damage. Build enough sustain to live through its icicles while the Barrier is up.
+  related_entity_ids:
+  - mechanic/accuracy-evasion
+  - mechanic/weapon-classes
+  - stage/4-4a
+  - stage/4-4b
+  - stage/5-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-1
+  kind: stage
+  name: '5-1: Lava Field'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1
+  aliases:
+  - 5-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Choose safer paths when offered and avoid pushing on with a tiny HP buffer for the sake
+    of one more item.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/4-5
+  - stage/5-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-2
+  kind: stage
+  name: '5-2: Heat Wave'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2
+  aliases:
+  - 5-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Upgrade recovery if damage is accumulating between fights. One strong hit won't cover a
+    gradual loss of HP.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/5-1
+  - stage/5-3a
+  - stage/5-3b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-3a
+  kind: stage
+  name: '5-3A: Lava Trap'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a
+  aliases:
+  - 5-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Keep enough HP for hazards before adding damage. Avoid extra fights that force a worse
+    route.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/5-2
+  - stage/5-4a
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-3b
+  kind: stage
+  name: '5-3B: Heat Wave'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b
+  aliases:
+  - 5-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Use a kit that recovers consistently between engagements; assess the clear over the whole
+    floor rather than one damage roll.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/5-2
+  - stage/5-4b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-4a
+  kind: stage
+  name: '5-4A: Lava Heat'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a
+  aliases:
+  - 5-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Bring enough sustain for both environmental pressure and fights. Keep a larger buffer than
+    you need on a clean route.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/5-3a
+  - stage/5-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-4b
+  kind: stage
+  name: '5-4B: Lava Dark'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b
+  aliases:
+  - 5-4b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Pair safe path choices with a reliable opening attack; avoid committing with low HP and
+    no immediate recovery.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/5-3b
+  - stage/5-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/5-5
+  kind: stage
+  name: '5-5: Zone 5 Boss'
+  category: Boss stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+  aliases:
+  - 5-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Bring a Greatsword with enough Accuracy to land hits. Red Dragon's scales resist magic;
+    a Greatsword is the compendium's answer. Keep health in reserve for charges and breath.
+  related_entity_ids:
+  - mechanic/accuracy-evasion
+  - mechanic/weapon-classes
+  - stage/5-4a
+  - stage/5-4b
+  - stage/6-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/6-1
+  kind: stage
+  name: '6-1: Void Gate'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1
+  aliases:
+  - 6-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Bring reliable single-target damage and one way to clear nearby adds. Check the recap before
+    deciding which slot to upgrade.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/5-5
+  - stage/6-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/6-2
+  kind: stage
+  name: '6-2: Shadow Realm'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2
+  aliases:
+  - 6-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Favor a first hit and a fallback damage option that still work when the encounter interrupts
+    your usual rotation.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/6-1
+  - stage/6-3a
+  - stage/6-3b
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/6-3a
+  kind: stage
+  name: '6-3A: Void Abyss'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a
+  aliases:
+  - 6-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Choose consistent damage and a way to clear extras so you can keep making progress on the
+    main target.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/6-2
+  - stage/6-4
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/6-3b
+  kind: stage
+  name: '6-3B: Shadow Curse'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b
+  aliases:
+  - 6-3b
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Read the Curse before committing to it. Protect the one part of your build you can't replace
+    mid-run.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/6-2
+  - stage/6-4
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/6-4
+  kind: stage
+  name: '6-4: Dark Void'
+  category: Campaign stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4
+  aliases:
+  - 6-4
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Bring immediate damage, a way to clear adds, and enough HP for a fight you can't fully
+    see coming. Check your penetration option before the next boss.
+  related_entity_ids:
+  - mechanic/beginner-stats
+  - mechanic/extraction
+  - stage/6-3a
+  - stage/6-3b
+  - stage/6-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/6-5
+  kind: stage
+  name: '6-5: Final Boss'
+  category: Boss stage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+  aliases:
+  - 6-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5
+    scope: Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.
+    upstream_class: campaign_stage_guide
+  description: Bring Defense Penetration before investing in more raw ATK. The final boss's compendium
+    calls out penetration, not precision critical strikes. Keep a way to clear its minions and enough
+    HP to survive attacks between damage windows.
+  related_entity_ids:
+  - boon/weak-point-analysis
+  - mechanic/critical-damage
+  - mechanic/weapon-damage
+  - stage/6-4
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: stage/area-1

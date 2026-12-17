@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 · 2026-12-17
+
+The graph now connects all 41 campaign routes, seven existing published loadouts, and the new Relentless Mark mechanics guide. Typed edges distinguish unlock routes, suggested stages, and gear actually listed in a build from tested combat claims. The game snapshot remains iOS v1.0.75. The previous release remains available in Git history.
+
 ## Guide refresh · 2026-12-17
 
 The canonical dagger guide now compares eight situations, including starter drops, clustered rooms, reliable boss damage, status/Break, ring cooldown and high-variance crits. Regenerated its structured references and manifest. The game snapshot and campaign/build-guide exports are unchanged.

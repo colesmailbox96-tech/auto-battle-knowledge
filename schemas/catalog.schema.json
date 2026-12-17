@@ -39,7 +39,9 @@
         "catalog.json",
         "bestiary.json",
         "mechanics.json",
-        "knowledge.json"
+        "knowledge.json",
+        "campaign.json",
+        "build-guides.json"
       ],
       "additionalProperties": {
         "type": "object",
@@ -224,7 +226,10 @@
             "listed_in",
             "derived_from",
             "implements",
-            "related_reference"
+            "related_reference",
+            "unlocks",
+            "recommended_for",
+            "lists_in_loadout"
           ]
         },
         "evidence": {

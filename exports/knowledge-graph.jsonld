@@ -24,7 +24,7 @@
       "@type": "schema:Dataset",
       "name": "Auto-Battle Codex knowledge graph",
       "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge/",
-      "schema:version": "0.2.0",
+      "schema:version": "0.2.1",
       "schema:dateModified": "2026-12-17",
       "schema:license": "https://creativecommons.org/licenses/by/4.0/"
     },
@@ -371,6 +371,7 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/golden-hunger-attrition",
         "urn:abt-codex:mechanic/golden-hunger",
         "urn:abt-codex:synergy/golden-hunger-emperor",
         "urn:abt-codex:term/attrition",
@@ -869,6 +870,7 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/mirror-counter",
         "urn:abt-codex:build/counter-armor",
         "urn:abt-codex:mechanic/counterattack-armor",
         "urn:abt-codex:synergy/evade-counter",
@@ -1443,7 +1445,10 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:build-guide/first-clear",
+        "urn:abt-codex:stage/1-1"
+      ]
     },
     {
       "@id": "urn:abt-codex:armor-item/worn-hide",
@@ -1938,6 +1943,7 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/vampire-dagger",
         "urn:abt-codex:formula/healing-break-even",
         "urn:abt-codex:mechanic/vital-drain-breath-of-life",
         "urn:abt-codex:synergy/vital-drain-crit"
@@ -2133,6 +2139,7 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/broken-luck-crit-chain",
         "urn:abt-codex:build/dagger-crit",
         "urn:abt-codex:formula/crit-chain",
         "urn:abt-codex:mechanic/crit-chain",
@@ -3758,6 +3765,7 @@
         "scope": "Card effect only. The timing of successive dagger strike rolls requires a separate test."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/long-needle-farming",
         "urn:abt-codex:formula/opening-smash-total",
         "urn:abt-codex:mechanic/damage-boons"
       ]
@@ -4158,6 +4166,7 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/golden-hunger-attrition",
         "urn:abt-codex:build/single-target-attrition",
         "urn:abt-codex:enemy/goblin-king",
         "urn:abt-codex:enemy/orc-chieftain",
@@ -4165,6 +4174,7 @@
         "urn:abt-codex:formula/relentless-mark-total",
         "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/damage-boons",
+        "urn:abt-codex:mechanic/relentless-mark",
         "urn:abt-codex:synergy/stacks-durable-target",
         "urn:abt-codex:term/landed-hit",
         "urn:abt-codex:term/same-target"
@@ -4476,7 +4486,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:build-guide/mirror-counter"
+      ]
     },
     {
       "@id": "urn:abt-codex:boon/sharp-eye",
@@ -5013,7 +5025,9 @@
         "scope": "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
         "upstream_class": "catalog_snapshot"
       },
-      "related_entity_ids": []
+      "related_entity_ids": [
+        "urn:abt-codex:stage/6-5"
+      ]
     },
     {
       "@id": "urn:abt-codex:boon/weak-point-lock-on",
@@ -5186,6 +5200,168 @@
         "upstream_class": "catalog_snapshot"
       },
       "related_entity_ids": []
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/broken-luck-crit-chain",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Broken Luck and Crit Chain for landed crits",
+      "description": "Combine Broken Luck with Crit Chain when the target lets landed strikes crit. Fix Accuracy first: a miss can stop the chain. Don’t bring the same expectation to Iron Shell or an enemy you struggle to hit.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain",
+        "scope": "For an eligible target, not a claim that chain length is uncapped during play or that all strikes are forced crits.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:boon/crit-chain",
+        "urn:abt-codex:weapon/broken-luck"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/first-clear",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Starter build for your first clear",
+      "description": "Start 1-1 with Plain Dagger and Worn Chain. Take one reliable damage upgrade, then cover whichever problem the recap shows: dying in a burst, missing attacks, or losing HP between fights.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "Stage 1-1. Uses fallback equipment and doesn’t require any particular drop or ring.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:armor-item/worn-chain",
+        "urn:abt-codex:stage/1-1",
+        "urn:abt-codex:stage/1-2",
+        "urn:abt-codex:stage/1-3a",
+        "urn:abt-codex:stage/1-3b",
+        "urn:abt-codex:weapon/plain-dagger"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/golden-hunger-attrition",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Golden Hunger and Emperor Armor for long fights",
+      "description": "Pair Golden Hunger with Emperor Armor when you can afford to spend Gold and the target lives long enough for Attrition. If enemies die before the armor turns on, the pairing is solving the wrong problem.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition",
+        "scope": "The T2 Golden Hunger pairing with Emperor Armor appears multiplicative in the observed setup. Tier, turn count and actual hit rate matter.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:armor-item/emperor-armor",
+        "urn:abt-codex:boon/relentless-mark",
+        "urn:abt-codex:mechanic/golden-hunger",
+        "urn:abt-codex:weapon/golden-hunger"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/long-needle-farming",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Long Needle for clearing crowded rooms",
+      "description": "Use Long Needle when enemies line up behind the first target. Keep a second weapon for lonely bosses or bad terrain. If your goal is Gold, avoid paying for damage with Golden Hunger.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming",
+        "scope": "A clear-speed setup for lined-up enemies. No exact farming stage, drop guarantee or universal best dagger is claimed.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:boon/opening-smash",
+        "urn:abt-codex:stage/2-1",
+        "urn:abt-codex:stage/3-2",
+        "urn:abt-codex:weapon/long-needle"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/mirror-counter",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Mirror’s Grace for an evasion counterattack build",
+      "description": "Use Mirror’s Grace when you can evade often enough that counters add real damage while keeping you alive. Shadow Counter is a separate follow-up option when offered. Don’t build around counters you aren’t actually seeing.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter",
+        "scope": "A defensive option against eligible evasion events. Counter crit behavior and exact eligibility for every attack type are not established.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:armor-item/mirrors-grace",
+        "urn:abt-codex:boon/shadow-counter"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/orc-magic-ring",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Magic ring loadout for Orc Chieftain",
+      "description": "Use an owned source of magic damage against Orc Chieftain. A damaging Ring is the practical route if you can meet its trigger, MP cost and cooldown. Keep enough HP or recovery for the smashes and boulders.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/orc-magic-ring",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/orc-magic-ring",
+        "scope": "Standard campaign 2-5. The Compendium recommends Magic against the hide; the ring and activation setup vary by gear owned.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:stage/2-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:build-guide/vampire-dagger",
+      "@type": [
+        "schema:Thing",
+        "Build"
+      ],
+      "name": "Dagger loadout for Vampire Lord",
+      "description": "Equip the Dagger you land reliably, clear the bats, and spend your best damage window on Vampire Lord. Bring recovery that still works when you can’t consistently attack.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger",
+        "scope": "Standard campaign 3-5. Dagger is the compendium’s weapon clue, not proof that one named setup is universally optimal.",
+        "upstream_class": "published_build_recommendation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:boon/breath-of-life",
+        "urn:abt-codex:mechanic/vampire-lord-healing",
+        "urn:abt-codex:stage/3-5"
+      ]
     },
     {
       "@id": "urn:abt-codex:build/counter-armor",
@@ -5424,6 +5600,7 @@
       },
       "related_entity_ids": [
         "urn:abt-codex:boon/relentless-mark",
+        "urn:abt-codex:stage/1-5",
         "urn:abt-codex:stage/area-1",
         "urn:abt-codex:stage/boss-run",
         "urn:abt-codex:stage/zone-1"
@@ -5535,6 +5712,7 @@
       },
       "related_entity_ids": [
         "urn:abt-codex:boon/relentless-mark",
+        "urn:abt-codex:stage/2-5",
         "urn:abt-codex:stage/area-2",
         "urn:abt-codex:stage/boss-run",
         "urn:abt-codex:stage/zone-2"
@@ -6002,17 +6180,18 @@
       ],
       "name": "Relentless Mark cumulative damage",
       "description": "D/B = m + 0.1m(m − 1) + 5(k − m), m = min(k, 21)",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark#math",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": "mathematical_inference",
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark#math",
         "scope": "A fixed 20% base increment and the listed +400% cap. No crits, target changes or damage clipping."
       },
       "related_entity_ids": [
         "urn:abt-codex:boon/relentless-mark",
-        "urn:abt-codex:mechanic/damage-boons"
+        "urn:abt-codex:mechanic/damage-boons",
+        "urn:abt-codex:mechanic/relentless-mark"
       ]
     },
     {
@@ -6082,7 +6261,11 @@
         "urn:abt-codex:mechanic/critical-damage",
         "urn:abt-codex:mechanic/endless-dungeon",
         "urn:abt-codex:mechanic/vital-drain-breath-of-life",
-        "urn:abt-codex:mechanic/weapon-classes"
+        "urn:abt-codex:mechanic/weapon-classes",
+        "urn:abt-codex:stage/2-5",
+        "urn:abt-codex:stage/3-2",
+        "urn:abt-codex:stage/4-5",
+        "urn:abt-codex:stage/5-5"
       ]
     },
     {
@@ -6112,6 +6295,42 @@
         "urn:abt-codex:mechanic/stat-reset",
         "urn:abt-codex:mechanic/weapon-classes",
         "urn:abt-codex:mechanic/weapon-damage",
+        "urn:abt-codex:stage/1-1",
+        "urn:abt-codex:stage/1-2",
+        "urn:abt-codex:stage/1-3a",
+        "urn:abt-codex:stage/1-3b",
+        "urn:abt-codex:stage/1-4a",
+        "urn:abt-codex:stage/1-4b",
+        "urn:abt-codex:stage/1-5",
+        "urn:abt-codex:stage/2-1",
+        "urn:abt-codex:stage/2-2",
+        "urn:abt-codex:stage/2-3a",
+        "urn:abt-codex:stage/2-3b",
+        "urn:abt-codex:stage/2-4a",
+        "urn:abt-codex:stage/2-4b",
+        "urn:abt-codex:stage/3-1",
+        "urn:abt-codex:stage/3-2",
+        "urn:abt-codex:stage/3-3a",
+        "urn:abt-codex:stage/3-3b",
+        "urn:abt-codex:stage/3-4a",
+        "urn:abt-codex:stage/3-4b",
+        "urn:abt-codex:stage/4-1",
+        "urn:abt-codex:stage/4-2",
+        "urn:abt-codex:stage/4-3a",
+        "urn:abt-codex:stage/4-3b",
+        "urn:abt-codex:stage/4-4a",
+        "urn:abt-codex:stage/4-4b",
+        "urn:abt-codex:stage/5-1",
+        "urn:abt-codex:stage/5-2",
+        "urn:abt-codex:stage/5-3a",
+        "urn:abt-codex:stage/5-3b",
+        "urn:abt-codex:stage/5-4a",
+        "urn:abt-codex:stage/5-4b",
+        "urn:abt-codex:stage/6-1",
+        "urn:abt-codex:stage/6-2",
+        "urn:abt-codex:stage/6-3a",
+        "urn:abt-codex:stage/6-3b",
+        "urn:abt-codex:stage/6-4",
         "urn:abt-codex:weapon/broken-luck",
         "urn:abt-codex:weapon/golden-hunger"
       ]
@@ -6142,8 +6361,10 @@
         "urn:abt-codex:mechanic/critical-damage",
         "urn:abt-codex:mechanic/damage-boons",
         "urn:abt-codex:mechanic/golden-hunger",
+        "urn:abt-codex:mechanic/relentless-mark",
         "urn:abt-codex:mechanic/ring-activation",
         "urn:abt-codex:mechanic/weapon-classes",
+        "urn:abt-codex:stage/3-5",
         "urn:abt-codex:weapon/charge-trace",
         "urn:abt-codex:weapon/frost-fang",
         "urn:abt-codex:weapon/gamblers-notch",
@@ -6324,6 +6545,7 @@
         "urn:abt-codex:mechanic/crit-lotto",
         "urn:abt-codex:mechanic/damage-boons",
         "urn:abt-codex:mechanic/weapon-damage",
+        "urn:abt-codex:stage/6-5",
         "urn:abt-codex:trait/flowing-edge",
         "urn:abt-codex:trait/quick-recovery"
       ]
@@ -6358,7 +6580,9 @@
         "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/crit-chain",
         "urn:abt-codex:mechanic/critical-damage",
-        "urn:abt-codex:mechanic/elite-plus"
+        "urn:abt-codex:mechanic/elite-plus",
+        "urn:abt-codex:mechanic/relentless-mark",
+        "urn:abt-codex:stage/3-5"
       ]
     },
     {
@@ -6476,7 +6700,42 @@
         "urn:abt-codex:mechanic/beginner-stats",
         "urn:abt-codex:mechanic/boss-run",
         "urn:abt-codex:mechanic/endless-dungeon",
-        "urn:abt-codex:mechanic/gear-recovery"
+        "urn:abt-codex:mechanic/gear-recovery",
+        "urn:abt-codex:stage/1-1",
+        "urn:abt-codex:stage/1-2",
+        "urn:abt-codex:stage/1-3a",
+        "urn:abt-codex:stage/1-3b",
+        "urn:abt-codex:stage/1-4a",
+        "urn:abt-codex:stage/1-4b",
+        "urn:abt-codex:stage/2-1",
+        "urn:abt-codex:stage/2-2",
+        "urn:abt-codex:stage/2-3a",
+        "urn:abt-codex:stage/2-3b",
+        "urn:abt-codex:stage/2-4a",
+        "urn:abt-codex:stage/2-4b",
+        "urn:abt-codex:stage/3-1",
+        "urn:abt-codex:stage/3-2",
+        "urn:abt-codex:stage/3-3a",
+        "urn:abt-codex:stage/3-3b",
+        "urn:abt-codex:stage/3-4a",
+        "urn:abt-codex:stage/3-4b",
+        "urn:abt-codex:stage/4-1",
+        "urn:abt-codex:stage/4-2",
+        "urn:abt-codex:stage/4-3a",
+        "urn:abt-codex:stage/4-3b",
+        "urn:abt-codex:stage/4-4a",
+        "urn:abt-codex:stage/4-4b",
+        "urn:abt-codex:stage/5-1",
+        "urn:abt-codex:stage/5-2",
+        "urn:abt-codex:stage/5-3a",
+        "urn:abt-codex:stage/5-3b",
+        "urn:abt-codex:stage/5-4a",
+        "urn:abt-codex:stage/5-4b",
+        "urn:abt-codex:stage/6-1",
+        "urn:abt-codex:stage/6-2",
+        "urn:abt-codex:stage/6-3a",
+        "urn:abt-codex:stage/6-3b",
+        "urn:abt-codex:stage/6-4"
       ]
     },
     {
@@ -6541,6 +6800,7 @@
       },
       "related_entity_ids": [
         "urn:abt-codex:armor-item/emperor-armor",
+        "urn:abt-codex:build-guide/golden-hunger-attrition",
         "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/weapon-damage",
         "urn:abt-codex:weapon/golden-hunger"
@@ -6572,6 +6832,33 @@
       ]
     },
     {
+      "@id": "urn:abt-codex:mechanic/relentless-mark",
+      "@type": [
+        "schema:Thing",
+        "Mechanic"
+      ],
+      "name": "Does Relentless Mark stack per dagger strike?",
+      "description": "Relentless Mark adds 20% of base damage for each previous landed hit on the same enemy, up to +400%. The first hit has no bonus. Whether both strikes within one dagger action each add a stack has not been isolated.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "The fixed increment is supported by normal hits against Goblin King and Orc Chieftain. The +400% cap is listed in-game. Neither verifies how the boon counts both strikes in one dagger action.",
+        "upstream_class": "codex_explanation"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:boon/relentless-mark",
+        "urn:abt-codex:formula/relentless-mark-total",
+        "urn:abt-codex:mechanic/best-dagger",
+        "urn:abt-codex:mechanic/damage-boons",
+        "urn:abt-codex:mechanic/weapon-classes",
+        "urn:abt-codex:stage/1-5",
+        "urn:abt-codex:stage/2-5"
+      ]
+    },
+    {
       "@id": "urn:abt-codex:mechanic/ring-activation",
       "@type": [
         "schema:Thing",
@@ -6593,7 +6880,8 @@
         "urn:abt-codex:boon/ring-feedback",
         "urn:abt-codex:mechanic/beginner-stats",
         "urn:abt-codex:mechanic/best-dagger",
-        "urn:abt-codex:mechanic/ice-vortex"
+        "urn:abt-codex:mechanic/ice-vortex",
+        "urn:abt-codex:stage/2-5"
       ]
     },
     {
@@ -6635,9 +6923,11 @@
         "upstream_class": "codex_explanation"
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/vampire-dagger",
         "urn:abt-codex:enemy/vampire-lord",
         "urn:abt-codex:enemy/vampire-lords-bats",
-        "urn:abt-codex:mechanic/ice-vortex"
+        "urn:abt-codex:mechanic/ice-vortex",
+        "urn:abt-codex:stage/3-5"
       ]
     },
     {
@@ -6685,6 +6975,10 @@
         "urn:abt-codex:mechanic/beginner-stats",
         "urn:abt-codex:mechanic/best-dagger",
         "urn:abt-codex:mechanic/crit-charge",
+        "urn:abt-codex:mechanic/relentless-mark",
+        "urn:abt-codex:stage/1-5",
+        "urn:abt-codex:stage/4-5",
+        "urn:abt-codex:stage/5-5",
         "urn:abt-codex:trait/flowing-edge",
         "urn:abt-codex:trait/quick-recovery"
       ]
@@ -6712,7 +7006,8 @@
         "urn:abt-codex:formula/dagger-weapon-atk",
         "urn:abt-codex:mechanic/beginner-stats",
         "urn:abt-codex:mechanic/critical-damage",
-        "urn:abt-codex:mechanic/golden-hunger"
+        "urn:abt-codex:mechanic/golden-hunger",
+        "urn:abt-codex:stage/6-5"
       ]
     },
     {
@@ -7462,20 +7757,27 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "1-1 · Plains",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1",
+      "name": "1-1: Plains",
+      "description": "Use the Plain Dagger and Worn Chain if you have no other gear. Clear ordinary fights first, take one damage upgrade and one HP or recovery upgrade when offered, and make it out with better gear. You do not need to farm a rare item before your first run.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:armor-item/worn-chain",
+        "urn:abt-codex:build-guide/first-clear",
         "urn:abt-codex:enemy/imp",
         "urn:abt-codex:enemy/skeleton-archer",
-        "urn:abt-codex:enemy/sticky-slime"
+        "urn:abt-codex:enemy/sticky-slime",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-2",
+        "urn:abt-codex:weapon/plain-dagger"
       ]
     },
     {
@@ -7484,20 +7786,27 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "1-2 · Valley",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2",
+      "name": "1-2: Valley",
+      "description": "Upgrade from what you cleared Plains with, not from a theoretical endgame build. Check whether longer fights or the approach are the first problem.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/first-clear",
         "urn:abt-codex:enemy/imp",
         "urn:abt-codex:enemy/skeleton-archer",
-        "urn:abt-codex:enemy/sticky-slime"
+        "urn:abt-codex:enemy/sticky-slime",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-1",
+        "urn:abt-codex:stage/1-3a",
+        "urn:abt-codex:stage/1-3b"
       ]
     },
     {
@@ -7506,19 +7815,98 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "1-3A · Trap Den",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a",
+      "name": "1-3A: Trap Den",
+      "description": "Budget HP for traps before chasing damage. If you die on the approach, change the route or health buffer, not just your weapon.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/first-clear",
         "urn:abt-codex:enemy/imp",
-        "urn:abt-codex:enemy/sticky-slime"
+        "urn:abt-codex:enemy/sticky-slime",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-2",
+        "urn:abt-codex:stage/1-4a"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/1-3b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "1-3B: Dark Cave",
+      "description": "Use a reliable opener and avoid a build that cannot take a hit before its buffs start.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:build-guide/first-clear",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-2",
+        "urn:abt-codex:stage/1-4b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/1-4a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "1-4A: Swamp Dark",
+      "description": "Prepare for short-notice fights after a slow approach. Keep recovery that works without a perfect damage chain.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-3a",
+        "urn:abt-codex:stage/1-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/1-4b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "1-4B: Swamp Trap",
+      "description": "Survive the approach first: a health buffer and short fights are worth more here than another slow-ramping damage effect.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-3b",
+        "urn:abt-codex:stage/1-5"
       ]
     },
     {
@@ -7527,18 +7915,76 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "1-5",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5",
+      "name": "1-5: Zone 1 Boss",
+      "description": "Equip a Longsword you already own, thin out the Goblin King's minions, then focus the boss when he's exposed. Bring enough recovery to survive trips around traps. You don't need a specific named sword.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
-        "urn:abt-codex:enemy/imp"
+        "urn:abt-codex:enemy/goblin-king",
+        "urn:abt-codex:enemy/imp",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/relentless-mark",
+        "urn:abt-codex:mechanic/weapon-classes",
+        "urn:abt-codex:stage/1-4a",
+        "urn:abt-codex:stage/1-4b",
+        "urn:abt-codex:stage/2-1"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/2-1",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "2-1: Flood Gate",
+      "description": "Check whether movement is costing more turns than combat. Make sure damage and recovery still work after repositioning.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:build-guide/long-needle-farming",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/1-5",
+        "urn:abt-codex:stage/2-2"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/2-2",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "2-2: Fog Shore",
+      "description": "Prepare for enemies at short notice. If you lose HP before your first clean attack, favor a safer opener over a multi-turn ramp.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/2-1",
+        "urn:abt-codex:stage/2-3a",
+        "urn:abt-codex:stage/2-3b"
       ]
     },
     {
@@ -7547,21 +7993,126 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "2-3A · Misty Flood",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a",
+      "name": "2-3A: Misty Flood",
+      "description": "Set up for short-warning fights after longer approaches. Keep affordable recovery and a dependable first hit.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
         "urn:abt-codex:enemy/anaconda",
         "urn:abt-codex:enemy/leech",
         "urn:abt-codex:enemy/pixie",
-        "urn:abt-codex:enemy/red-goblin"
+        "urn:abt-codex:enemy/red-goblin",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/2-2",
+        "urn:abt-codex:stage/2-4a"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/2-3b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "2-3B: Fog Dark",
+      "description": "Use immediate damage and avoid relying on a long uninterrupted combo to get out of the first fight.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/2-2",
+        "urn:abt-codex:stage/2-4b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/2-4a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "2-4A: Flood Fog",
+      "description": "Keep MP or healing for the full floor. A ring that runs dry before the toughest room isn't giving you the damage you planned on.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/2-3a",
+        "urn:abt-codex:stage/2-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/2-4b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "2-4B: Sunken Passage",
+      "description": "Treat the fog/flood mix as a consistency check; choose the route you can reliably clear, not the one whose best-case damage is highest.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/2-3b",
+        "urn:abt-codex:stage/2-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/2-5",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "2-5: Zone 2 Boss",
+      "description": "Bring a ring or another source of magic damage. The Orc Chieftain's hide deflects blades; evading his attacks opens a window. Build enough HP and recovery for heavy smashes and ranged boulders.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:build-guide/orc-magic-ring",
+        "urn:abt-codex:enemy/orc-chieftain",
+        "urn:abt-codex:mechanic/accuracy-evasion",
+        "urn:abt-codex:mechanic/relentless-mark",
+        "urn:abt-codex:mechanic/ring-activation",
+        "urn:abt-codex:stage/2-4a",
+        "urn:abt-codex:stage/2-4b",
+        "urn:abt-codex:stage/3-1"
       ]
     },
     {
@@ -7570,19 +8121,24 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "3-1 · Cursed Floor",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1",
+      "name": "3-1: Cursed Floor",
+      "description": "Read the Curses as they appear. If your build depends on consistent hits or healing, protect that strength instead of stacking more of the same penalty.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
         "urn:abt-codex:enemy/ancient-lizard",
-        "urn:abt-codex:enemy/scorpion"
+        "urn:abt-codex:enemy/scorpion",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/2-5",
+        "urn:abt-codex:stage/3-2"
       ]
     },
     {
@@ -7591,20 +8147,76 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "3-2 · Trap Ruins",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2",
+      "name": "3-2: Trap Ruins",
+      "description": "For Trap Ruins, bring enough HP and recovery to survive the approach, plus a weapon that can end ordinary fights quickly. Route around hazards where the game offers a choice. If the log says traps killed you, fix path and HP before upgrading damage.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/long-needle-farming",
         "urn:abt-codex:enemy/ancient-lizard",
         "urn:abt-codex:enemy/scorpion",
-        "urn:abt-codex:enemy/venomous-skeleton"
+        "urn:abt-codex:enemy/venomous-skeleton",
+        "urn:abt-codex:mechanic/accuracy-evasion",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/3-1",
+        "urn:abt-codex:stage/3-3a",
+        "urn:abt-codex:stage/3-3b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/3-3a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "3-3A: Curse Dark",
+      "description": "Build for an immediate encounter and keep a health margin when Curses weaken the stats that normally keep you safe.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/3-2",
+        "urn:abt-codex:stage/3-4a"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/3-3b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "3-3B: Curse Trap",
+      "description": "Plan for hazard damage plus penalties. If healing is reduced, avoid trading hits through repeated bad paths.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/3-2",
+        "urn:abt-codex:stage/3-4b"
       ]
     },
     {
@@ -7613,20 +8225,49 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "3-4A · Cursed Gauntlet",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a",
+      "name": "3-4A: Cursed Gauntlet",
+      "description": "Tune the build to last across consecutive fights. Avoid piling accuracy or recovery penalties onto a build that already struggles in that area.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
         "urn:abt-codex:enemy/rot-mage",
         "urn:abt-codex:enemy/scorpion",
-        "urn:abt-codex:enemy/venomous-skeleton"
+        "urn:abt-codex:enemy/venomous-skeleton",
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/3-3a",
+        "urn:abt-codex:stage/3-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/3-4b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "3-4B: Curse Depths",
+      "description": "A build that clears a single room can still fail after its recovery erodes. Read each Curse and keep enough health for another engagement.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/3-3b",
+        "urn:abt-codex:stage/3-5"
       ]
     },
     {
@@ -7635,17 +8276,19 @@
         "schema:Thing",
         "Stage"
       ],
-      "name": "3-5 · Zone 3 Boss",
-      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5",
+      "name": "3-5: Zone 3 Boss",
+      "description": "Equip a Dagger you can land hits with, kill the bats, then spend burst damage on the exposed Vampire Lord. The Dagger clue targets his healing from weapon hits; it does not mean the other drains or bat healing disappear.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
       "game_version": "iOS v1.0.75",
       "last_verified": "2026-12-17",
       "evidence": {
         "classification": null,
-        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5",
-        "scope": "Zone roster, stage or mode identifier; not a claim about all floors.",
-        "upstream_class": "stage_index"
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/vampire-dagger",
         "urn:abt-codex:enemy/ancient-lizard",
         "urn:abt-codex:enemy/magic-imp",
         "urn:abt-codex:enemy/mummy",
@@ -7653,7 +8296,500 @@
         "urn:abt-codex:enemy/scorpion",
         "urn:abt-codex:enemy/vampire-lord",
         "urn:abt-codex:enemy/vampire-lords-bats",
-        "urn:abt-codex:enemy/venomous-skeleton"
+        "urn:abt-codex:enemy/venomous-skeleton",
+        "urn:abt-codex:mechanic/best-dagger",
+        "urn:abt-codex:mechanic/damage-boons",
+        "urn:abt-codex:mechanic/vampire-lord-healing",
+        "urn:abt-codex:stage/3-4a",
+        "urn:abt-codex:stage/3-4b",
+        "urn:abt-codex:stage/4-1",
+        "urn:abt-codex:weapon/frost-fang"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-1",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-1: Ice Field",
+      "description": "Keep damage and recovery that don't require your next few actions to go perfectly.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/3-5",
+        "urn:abt-codex:stage/4-2"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-2",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-2: Blizzard",
+      "description": "If chip damage is accumulating across rooms, add sustainable recovery rather than upgrading only peak damage.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/4-1",
+        "urn:abt-codex:stage/4-3a",
+        "urn:abt-codex:stage/4-3b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-3a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-3A: Ice Dark",
+      "description": "Keep a reliable first hit and enough HP to survive contact before the build's buffs start.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/4-2",
+        "urn:abt-codex:stage/4-4a"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-3b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-3B: Ice Trap",
+      "description": "Leave a health margin for places where movement and traps compete for your attention. Don't fix trap deaths with more sheet ATK.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/4-2",
+        "urn:abt-codex:stage/4-4b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-4a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-4A: Ice Blizzard",
+      "description": "Plan to survive repeated damage over a floor, not just one bad hit. Favor reliable sustain and short attack windows.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/4-3a",
+        "urn:abt-codex:stage/4-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-4b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-4B: Blizzard Fog",
+      "description": "Be ready for a quick first fight and keep some recovery for the approach to the next one.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/4-3b",
+        "urn:abt-codex:stage/4-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/4-5",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "4-5: Zone 4 Boss",
+      "description": "Use an Axe you can hit with. Break the Ice Fiend's Barrier, then use the opening to deal damage. Build enough sustain to live through its icicles while the Barrier is up.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/accuracy-evasion",
+        "urn:abt-codex:mechanic/weapon-classes",
+        "urn:abt-codex:stage/4-4a",
+        "urn:abt-codex:stage/4-4b",
+        "urn:abt-codex:stage/5-1"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-1",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-1: Lava Field",
+      "description": "Choose safer paths when offered and avoid pushing on with a tiny HP buffer for the sake of one more item.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/4-5",
+        "urn:abt-codex:stage/5-2"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-2",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-2: Heat Wave",
+      "description": "Upgrade recovery if damage is accumulating between fights. One strong hit won't cover a gradual loss of HP.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/5-1",
+        "urn:abt-codex:stage/5-3a",
+        "urn:abt-codex:stage/5-3b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-3a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-3A: Lava Trap",
+      "description": "Keep enough HP for hazards before adding damage. Avoid extra fights that force a worse route.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/5-2",
+        "urn:abt-codex:stage/5-4a"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-3b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-3B: Heat Wave",
+      "description": "Use a kit that recovers consistently between engagements; assess the clear over the whole floor rather than one damage roll.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/5-2",
+        "urn:abt-codex:stage/5-4b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-4a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-4A: Lava Heat",
+      "description": "Bring enough sustain for both environmental pressure and fights. Keep a larger buffer than you need on a clean route.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/5-3a",
+        "urn:abt-codex:stage/5-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-4b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-4B: Lava Dark",
+      "description": "Pair safe path choices with a reliable opening attack; avoid committing with low HP and no immediate recovery.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/5-3b",
+        "urn:abt-codex:stage/5-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/5-5",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "5-5: Zone 5 Boss",
+      "description": "Bring a Greatsword with enough Accuracy to land hits. Red Dragon's scales resist magic; a Greatsword is the compendium's answer. Keep health in reserve for charges and breath.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/accuracy-evasion",
+        "urn:abt-codex:mechanic/weapon-classes",
+        "urn:abt-codex:stage/5-4a",
+        "urn:abt-codex:stage/5-4b",
+        "urn:abt-codex:stage/6-1"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/6-1",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "6-1: Void Gate",
+      "description": "Bring reliable single-target damage and one way to clear nearby adds. Check the recap before deciding which slot to upgrade.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/5-5",
+        "urn:abt-codex:stage/6-2"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/6-2",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "6-2: Shadow Realm",
+      "description": "Favor a first hit and a fallback damage option that still work when the encounter interrupts your usual rotation.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/6-1",
+        "urn:abt-codex:stage/6-3a",
+        "urn:abt-codex:stage/6-3b"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/6-3a",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "6-3A: Void Abyss",
+      "description": "Choose consistent damage and a way to clear extras so you can keep making progress on the main target.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/6-2",
+        "urn:abt-codex:stage/6-4"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/6-3b",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "6-3B: Shadow Curse",
+      "description": "Read the Curse before committing to it. Protect the one part of your build you can't replace mid-run.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/6-2",
+        "urn:abt-codex:stage/6-4"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/6-4",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "6-4: Dark Void",
+      "description": "Bring immediate damage, a way to clear adds, and enough HP for a fight you can't fully see coming. Check your penetration option before the next boss.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:mechanic/beginner-stats",
+        "urn:abt-codex:mechanic/extraction",
+        "urn:abt-codex:stage/6-3a",
+        "urn:abt-codex:stage/6-3b",
+        "urn:abt-codex:stage/6-5"
+      ]
+    },
+    {
+      "@id": "urn:abt-codex:stage/6-5",
+      "@type": [
+        "schema:Thing",
+        "Stage"
+      ],
+      "name": "6-5: Final Boss",
+      "description": "Bring Defense Penetration before investing in more raw ATK. The final boss's compendium calls out penetration, not precision critical strikes. Keep a way to clear its minions and enough HP to survive attacks between damage windows.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+      "game_version": "iOS v1.0.75",
+      "last_verified": "2026-12-17",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+        "scope": "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation.",
+        "upstream_class": "campaign_stage_guide"
+      },
+      "related_entity_ids": [
+        "urn:abt-codex:boon/weak-point-analysis",
+        "urn:abt-codex:mechanic/critical-damage",
+        "urn:abt-codex:mechanic/weapon-damage",
+        "urn:abt-codex:stage/6-4"
       ]
     },
     {
@@ -8909,6 +10045,7 @@
         "scope": "Listed roll and in-game scope apply; see the cited entry."
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/broken-luck-crit-chain",
         "urn:abt-codex:formula/broken-luck-panel-atk",
         "urn:abt-codex:mechanic/beginner-stats",
         "urn:abt-codex:mechanic/broken-luck",
@@ -9108,7 +10245,8 @@
         "upstream_class": "catalog_snapshot"
       },
       "related_entity_ids": [
-        "urn:abt-codex:mechanic/best-dagger"
+        "urn:abt-codex:mechanic/best-dagger",
+        "urn:abt-codex:stage/3-5"
       ]
     },
     {
@@ -9207,6 +10345,7 @@
       },
       "related_entity_ids": [
         "urn:abt-codex:armor-item/emperor-armor",
+        "urn:abt-codex:build-guide/golden-hunger-attrition",
         "urn:abt-codex:build/long-fight-gold",
         "urn:abt-codex:formula/greed-eater",
         "urn:abt-codex:mechanic/beginner-stats",
@@ -9548,6 +10687,7 @@
         "upstream_class": "catalog_snapshot"
       },
       "related_entity_ids": [
+        "urn:abt-codex:build-guide/long-needle-farming",
         "urn:abt-codex:mechanic/best-dagger"
       ]
     },
@@ -9645,7 +10785,9 @@
         "upstream_class": "catalog_snapshot"
       },
       "related_entity_ids": [
-        "urn:abt-codex:mechanic/best-dagger"
+        "urn:abt-codex:build-guide/first-clear",
+        "urn:abt-codex:mechanic/best-dagger",
+        "urn:abt-codex:stage/1-1"
       ]
     },
     {
@@ -10113,6 +11255,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/04c775bf8c987d847128",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-5",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/058c51975667e6fc5ff3",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/vital-drain-crit",
@@ -10197,6 +11352,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/082bf31681b7bbe1150c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-4",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/08494d53d9e85f6e82de",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/beginner-stats",
@@ -10252,6 +11420,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/0a0a3cf938c9656fa0a3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-3a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-4",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/0a6afeb756d3243a3636",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/golden-hunger",
@@ -10262,6 +11443,18 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/0aeff654ae43ce4617c3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:synergy/golden-hunger-emperor",
+      "predicate": "multiplies",
+      "object": "urn:abt-codex:armor-item/emperor-armor",
+      "evidence": {
+        "classification": "experimental_support",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger#emperor-armor",
+        "scope": "Observed T2 Greed Eater and Attrition pairing is consistent with multiplicative Final Damage factors; unrelated stacking is not established."
       }
     },
     {
@@ -10278,6 +11471,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/0c2aad8f22a6a24a5988",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/first-clear",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/1-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/0c9e22a699285968abe1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/0d0cf0ae99d8edb0822f",
       "@type": "Relationship",
       "subject": "urn:abt-codex:term/attrition",
@@ -10287,6 +11506,19 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6",
         "scope": "Named Final Damage factor; does not declare stack order across other named effects."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/0d4ea6525226dc6be3f2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -10346,6 +11578,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/0f614abf78f57e2dfdd3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/0f7f7b9121d41d99d6aa",
       "@type": "Relationship",
       "subject": "urn:abt-codex:boon/relentless-mark",
@@ -10355,6 +11600,32 @@
         "classification": "experimental_support",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Historical same-target normal hits fit fixed increments within one damage point after fitting the first three normal hits. Test build unknown."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/10713504a88dfc6706f6",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/weapon-classes",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/111b11a50ebb6d7c1ba3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -10401,6 +11672,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/13918ac49d52a610f760",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-4a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/14afee7d8dbd0c536efb",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/best-dagger",
@@ -10409,6 +11693,19 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/14b55a263da0586332e4",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/golden-hunger",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:build-guide/golden-hunger-attrition",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
       }
@@ -10427,6 +11724,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/1674d617b39f336a3a63",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/178ce5701f0becd1f067",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/weapon-classes",
@@ -10437,6 +11747,32 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/18970fdb20b2ded2c8df",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/194d081de95543e74c16",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-4",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -10502,6 +11838,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/1d1e82759e17261dda51",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/1deaf996df8c6f1f5f79",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/vampire-dagger",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:boon/breath-of-life",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/1e2af16bd67c836ab4c9",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/counterattack-armor",
@@ -10512,6 +11874,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/1e9afba131c41b2546bc",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-4b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -10529,6 +11904,19 @@
       "qualifiers": {
         "floors": null,
         "mode": "zone-roster"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/1fbe10c2891e95844605",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -10589,6 +11977,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/216e1ea50b98bf009fb5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/21f7d0d19ccdd83e4535",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-3a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-4a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/230a8c266cf28f0f7d9c",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/ice-vortex",
@@ -10616,6 +12030,32 @@
       "qualifiers": {
         "floors": null,
         "mode": "zone-roster"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/247ead6ef84f4549e5b7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/golden-hunger-attrition",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:armor-item/emperor-armor",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/24ec43797a891d685489",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/long-needle-farming",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/3-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
       }
     },
     {
@@ -10651,6 +12091,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/26a97480d1208a940963",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:stage/1-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/26ba75ea23a9c3f092fc",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/best-dagger",
@@ -10673,6 +12126,32 @@
         "classification": "direct_observation",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex",
         "scope": "−15 from the studied Vampire Lord gauge instead of ordinary Freeze."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/2787a9d09205a51cf099",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/27b2abf2014c654db928",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/damage-boons",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -10729,6 +12208,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/2921d9f9dfd2cdcffcff",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/2a2494f7a6a42eda8128",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/evade-counter",
@@ -10738,6 +12230,19 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor",
         "scope": "Roll must list Counterattack Armor Counter eligibility on some specials and counter crit behavior remain unknown"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/2ba86d8a4f686632aaed",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -10779,6 +12284,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/2ccfb4b8ea40d7771921",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/2e2d8ed7bc79bfd4ee01",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/damage-boons",
@@ -10788,6 +12306,45 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/2fdcc56b45defc9346ad",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/long-needle-farming",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:weapon/long-needle",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/3098fd8e40d9cd417d59",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/broken-luck-crit-chain",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:boon/crit-chain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/30d8dee229d13ee9f66f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -10816,6 +12373,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/31f98e30402c39ac2491",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/321701333880c6d7fa96",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/322cacb515d71b96f220",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/damage-boons",
@@ -10825,6 +12408,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/32de639492e281009ba7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -10841,6 +12437,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/3538c44185457d4d42a2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/35d6238d48d981530315",
       "@type": "Relationship",
       "subject": "urn:abt-codex:formula/crit-chain",
@@ -10850,6 +12459,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain",
         "scope": "Model assumes independent identical attempts and uncapped recursion."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/3673088ac5e8c45b7061",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -10892,6 +12514,32 @@
       "qualifiers": {
         "floors": null,
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/3b16cd66a0317f01f33b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-3b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-4",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/3b3de9ce2299a8cac4b4",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/weapon-classes",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -10946,6 +12594,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/3d8dadb68f89dd1608ff",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/first-clear",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:armor-item/worn-chain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/3efc0a3df2c980e57802",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/golden-hunger",
@@ -10984,6 +12645,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/400ccc28c6c93503f379",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/417a8c7ffb089767dfd6",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/dark-mage",
@@ -11014,6 +12688,45 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/4386888853a5af22742e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/45e7afc63811b3d20888",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/mirror-counter",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:boon/shadow-counter",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/4693e8272caad3507091",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/first-clear",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:weapon/plain-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/477e455db345ff25ac7b",
       "@type": "Relationship",
       "subject": "urn:abt-codex:armor-item/edged-iron-plate",
@@ -11023,6 +12736,19 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge",
         "scope": "A landed crit spends 20pp of stored Crit Charge."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/48715facba0e3df339b3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11094,6 +12820,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/4c19c543ef0e657154c2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-3a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-4a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/4c2e3f72a52a0a3061a8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/4d3c51118874586834b4",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/crit-charge",
@@ -11133,6 +12885,32 @@
       "qualifiers": {
         "floors": null,
         "mode": "boss-run"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/4e46f6a5c5b574fd06cf",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/4ecf33e86ce644182469",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/orc-chieftain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11194,6 +12972,44 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/51f7f06be43f285da6e5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-4a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/52463532b22ae6ffb69c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "implements",
+      "object": "urn:abt-codex:formula/relentless-mark-total",
+      "evidence": {
+        "classification": "mathematical_inference",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark#math",
+        "scope": "The cap and fixed-increment equation describe the ordinary same-target model, not an independent double-strike verification."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/52af8517c3b8ccfeaee3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/54164986faced74c4e59",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/weapon-classes",
@@ -11243,6 +13059,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/56c2012523bfc31ae0ae",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/vampire-lord",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/5834be5cf9b9a103cfa9",
       "@type": "Relationship",
       "subject": "urn:abt-codex:term/dagger",
@@ -11272,6 +13101,31 @@
           10
         ],
         "mode": "deep-plus"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/5913a1ad82106df53bda",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/weapon-classes",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/598310b77f8b9c718008",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "derived_from",
+      "object": "urn:abt-codex:boon/relentless-mark",
+      "evidence": {
+        "classification": "developer_documented",
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark",
+        "scope": "Listed same-target hit bonus and cap only; the dagger action’s two strikes were not isolated."
       }
     },
     {
@@ -11312,6 +13166,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/5d2cb381aef996caf0f3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/5d66e8742b78a86b7729",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/damage-boons",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/relentless-mark",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/5e3fdac609a58e26227b",
       "@type": "Relationship",
       "subject": "urn:abt-codex:build/early-game-balanced",
@@ -11321,6 +13201,32 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
         "scope": "General strategy archetype, not a verified universal ranking."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/5e5e5033f75e474568ee",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/5ecb8c19b3bf012b1192",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/golden-hunger-attrition",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:boon/relentless-mark",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
       }
     },
     {
@@ -11366,6 +13272,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/60a771d017a1b62ba6f8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:armor-item/worn-chain",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/60d2c5f7a8b504b0000d",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/goblin-king",
@@ -11380,6 +13299,19 @@
       "qualifiers": {
         "floors": null,
         "mode": "boss"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/610ae639d63bf06aab61",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11422,6 +13354,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/62a2d3d22eeedcf55abf",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/62d98c3fb13f64269d9e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/weapon-classes",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/relentless-mark",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/62efecfb5cb7b703ca1b",
       "@type": "Relationship",
       "subject": "urn:abt-codex:formula/greed-eater",
@@ -11431,6 +13389,45 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger",
         "scope": "Formula is computed from the listed two tier rates and fixed Luck cap."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/6406f41cefa717b1cbd7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-4a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/6459184e12d3cc921803",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/648988ac8a572b4ba3dd",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11476,6 +13473,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/6905c2d3720b952d70b5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/69cb07b8d801af57b6b8",
       "@type": "Relationship",
       "subject": "urn:abt-codex:build/counter-armor",
@@ -11488,6 +13498,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/6a8930fad75fb9f341d4",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-4a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/6a99539014a0284235c0",
       "@type": "Relationship",
       "subject": "urn:abt-codex:formula/healing-break-even",
@@ -11497,6 +13520,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life",
         "scope": "Uses 2% max HP nominal regeneration per turn."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/6adfbc9a53c03fd43392",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/golden-hunger-attrition",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:weapon/golden-hunger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
       }
     },
     {
@@ -11522,6 +13558,19 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation",
         "scope": "An eligible weapon hit removes one turn of Ring cooldown."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/6d18632256cd166a6360",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11560,6 +13609,19 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/6dccef95fb4523aa8190",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/vampire-dagger",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/3-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
       }
     },
     {
@@ -11630,6 +13692,32 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life",
         "scope": "Restore 5% of eligible crit damage as HP, before overhealing."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/71c37d610892dc31eaf3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/sticky-slime",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/7291d3f6c2e844325d73",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/weapon-damage",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -11709,6 +13797,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/76e2a75de2c613bc0805",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-5",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/772b7419cca97e71b0f0",
       "@type": "Relationship",
       "subject": "urn:abt-codex:boon/relentless-mark",
@@ -11718,6 +13819,32 @@
         "classification": "experimental_support",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Historical same-target normal hits fit fixed increments within one damage point after fitting the first three normal hits. Test build unknown."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/7783c13941c8f6b6bbc3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/accuracy-evasion",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:stage/3-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/78e0a240f2372edf2e22",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-5",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -11763,6 +13890,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/7a2e4ed8f04966714217",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/7a536c622f28f556d893",
       "@type": "Relationship",
       "subject": "urn:abt-codex:build/dagger-crit",
@@ -11775,6 +13915,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/7ad77d6e478855c27980",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/7af515072b1049bda2a6",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/vampire-lord-healing",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:build-guide/vampire-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/7b90af18b87d9b98050c",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/beginner-stats",
@@ -11784,6 +13950,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/7c00a374f0e86fd387ef",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/weapon-classes",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -11814,6 +13993,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/7d238da4790d05d314d4",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/7eaf9bbc3fc72952e462",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/stacks-durable-target",
@@ -11826,6 +14018,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/7f9fe0ea1860a1b4ef94",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/809e8332eb3c98b74068",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/81c1c6e9f342ffbb8d07",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/ice-vortex",
@@ -11834,6 +14052,19 @@
       "evidence": {
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/82c08b2d39cdd7bd8126",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/vampire-lord-healing",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:stage/3-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
       }
@@ -11885,6 +14116,45 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/846b0bad6a8cd245fca0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/8498e6e20394c30abf44",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/858b3a29df754f60d195",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-1",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/8664a2c927dfcef0810a",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/broken-luck",
@@ -11894,6 +14164,71 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/877e4586f93e142d01b0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/vampire-lord-healing",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/89a5b529517bfdc4d538",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/8acfc23fda5c00b828ea",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-3b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-4b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/8b796156a7763591e1c2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/8c55ce4fd61a537cf2f7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -11924,6 +14259,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/901f0526119d02c8c44b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-3b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-4b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/9066a442272686796056",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/90e9d80d204109fcd949",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/best-dagger",
@@ -11933,6 +14294,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/9148425950c2056d02fc",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -11984,6 +14358,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/94133594b9f21090d8d0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/critical-damage",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/94d28c078853c1c9a6bf",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/broken-luck",
@@ -12028,6 +14415,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/9580d64ded720a8d8b53",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-3a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-4a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/95f05391296c775b450b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-3a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-4a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/960d0f893fb142df4816",
       "@type": "Relationship",
       "subject": "urn:abt-codex:build/dagger-crit",
@@ -12037,6 +14450,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "General strategy archetype, not a verified universal ranking."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/962f681283029a932052",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-1",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -12066,6 +14492,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/999151c138c6f06e3968",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/99960932c12ea9085243",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/enemy-hp-scaling",
@@ -12075,6 +14514,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/99be3b227e0ac7a6526e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/best-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12107,6 +14559,19 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus",
         "scope": "Deep+ unlock costs 10 Echoes per Normal stage."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/9a8e8104e94316244113",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12161,6 +14626,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/a22505f67903d0ab1bc6",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/a2ad8aeb5cedadee7e8f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/a2ae270b07ba58e26c43",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/crit-charge",
@@ -12170,6 +14661,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/a35c6418a0d2cb3b8417",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/accuracy-evasion",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12195,6 +14699,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "This is a comparison for the stated setup. Different encounters can change the choice."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/a62ca99bc5c62bd1b6bd",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -12227,6 +14744,32 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/a74874de7a9178101f2d",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-1",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/a7999a733461a7501441",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -12309,6 +14852,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/abb0dc382f6648513cb8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/accuracy-evasion",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/abebfc299a765b4b2f4b",
       "@type": "Relationship",
       "subject": "urn:abt-codex:weapon/golden-hunger",
@@ -12330,6 +14886,32 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain",
         "scope": "Standard Dagger with per-strike hit checks Identical follow-ups and any cap are model assumptions"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/acc39bd20f58482838df",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/acd12b2feb8f17c1e425",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12361,6 +14943,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ada821bd740abdeaa11c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/plain-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12398,6 +14993,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/aed9cfb941bdd5f1df52",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:enemy/goblin-king",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/b081c3c78ff90af8e5fe",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/best-dagger",
@@ -12407,6 +15015,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/b0fe37d24568c05758e8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12433,6 +15054,32 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/b2c0c6e860789f3e208c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/b2d04109a014d909d0c5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12498,6 +15145,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/b75593d1e6e185ec8115",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/b77c1aee066979101fba",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/orc-chieftain",
@@ -12512,6 +15172,32 @@
       "qualifiers": {
         "floors": null,
         "mode": "boss-run"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/b887d4f73825d1bffb88",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:stage/2-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/b9f87717de743ea52dc3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-4b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -12583,6 +15269,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/bb99f5bedc08fcb819f7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/bbd4bd73d788c3ecc3c3",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/pixie",
@@ -12599,6 +15298,45 @@
           3
         ],
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/bbe7e06b79902f5f1777",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/bc6ed3738972e805b0a1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-1",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-1",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/bcceed41ec9f424cb379",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/ring-activation",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12668,6 +15406,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/c0caf2060e0f1a6158d8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-4b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c1093790a9950085cab0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/c10946569bd1f5c0d821",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/gear-recovery",
@@ -12677,6 +15441,32 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c1c8732557f1047b96c1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c1ce22f6d16a23b8438a",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12719,6 +15509,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/c408938050c7431faee5",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/c4c24a659c104ba708bf",
       "@type": "Relationship",
       "subject": "urn:abt-codex:enemy/sticky-slime",
@@ -12738,6 +15541,19 @@
           10
         ],
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c5685e2bae352d2bd200",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -12768,6 +15584,71 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c6e1583f6c2a33d0ae14",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/mirror-counter",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:armor-item/mirrors-grace",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/mirror-counter",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c80b68fe4b8a9550a139",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/c8906abf2967af3434f7",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ca0be8fe82177af72446",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ca51983b26e64e8c5842",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-4b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -12881,6 +15762,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/cf4bb61bcfd9b96863e0",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/cf9c73cb30fb59d79b02",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/damage-boons",
@@ -12890,6 +15784,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/d1326a46512e7a5e7cf6",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-1",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -12950,6 +15857,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/d3ae5fd4301970ba86ee",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/damage-boons",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/d4bedf9783efc05520cd",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/beginner-stats",
@@ -12975,6 +15895,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/d530aef2db63f2ab06df",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:weapon/frost-fang",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/d54eba41a5c90285f29a",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/broken-luck-crit-chain",
@@ -12984,6 +15917,32 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck",
         "scope": "Requires a landed, eligible crit Iron Shell can suppress the crit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/d567a8b2f4e6a6cc98fa",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/first-clear",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/1-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/d5a6df30e9ced48d6dbc",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -13011,6 +15970,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/d658cf156edcc4c84a03",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/long-needle-farming",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:boon/opening-smash",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/d66286297de943c5b1aa",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/vital-drain-crit",
@@ -13020,6 +15992,32 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life",
         "scope": "Misses or noncrits provide no Vital Drain healing 2% max HP per turn from Breath of Life gives a comparison baseline"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/d6749763dc1437fb9c98",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/accuracy-evasion",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/d6c050b665bef6d6ca8a",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -13035,6 +16033,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/d731e16559329c308142",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-4",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-4",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/d739ff0f82d0a387f22e",
       "@type": "Relationship",
       "subject": "urn:abt-codex:boon/true-eye",
@@ -13044,6 +16055,19 @@
         "classification": "developer_documented",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye",
         "scope": "Card lists HIT +12%; no direct one-to-one target hit gain assumed."
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/d8e62b6c62d01f7685c1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-3b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -13060,6 +16084,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/d9c5f9d88af394a35208",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/da417d9dd367968e8a1a",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/broken-luck",
@@ -13070,6 +16107,32 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/daf44a57a7f09b213361",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:boon/relentless-mark",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/db8e4d47ab95463495f6",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-3a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-4a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-3a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -13086,6 +16149,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/de5cc20e8dfa61549cf8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/long-needle-farming",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/2-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/long-needle-farming",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/de65819ee83eeff21a9a",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/enemy-hp-scaling",
@@ -13096,6 +16172,32 @@
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling",
         "scope": "Document navigation only, not a mechanical causal claim.",
         "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/de6d1f1b087893c3f92b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/broken-luck-crit-chain",
+      "predicate": "lists_in_loadout",
+      "object": "urn:abt-codex:weapon/broken-luck",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/broken-luck-crit-chain",
+        "scope": "The guide lists this item or effect; availability and alternatives are described in the loadout.",
+        "upstream_class": "published_build_kit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/decafed32306d0ed788d",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/orc-magic-ring",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/2-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/orc-magic-ring",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
       }
     },
     {
@@ -13173,6 +16275,45 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/e0431a4edca55c0b995f",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-3b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-4b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-3b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e0ef003354602ab6d94c",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:boon/weak-point-analysis",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e198d932af20b7603c0a",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-3b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/2-4b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/e28ea59e8602b4df5240",
       "@type": "Relationship",
       "subject": "urn:abt-codex:boon/crit-chain",
@@ -13228,6 +16369,45 @@
         "classification": "direct_observation",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge",
         "scope": "Charge drops when a crit lands Edged Iron Plate’s +20pp per incoming hit is distinct from the −20pp spend on player crit"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e46983f64105081eeb53",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-1",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-1",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e50fc13d0743f40110a3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:mechanic/relentless-mark",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/best-dagger",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+        "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/e5a22665a6167e4901a9",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/first-clear",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/1-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
       }
     },
     {
@@ -13294,6 +16474,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/e8e15a6b39ee94c9f70b",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-5",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/e91e7d73a0b3701866b1",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/critical-damage",
@@ -13341,6 +16534,45 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/ead7d29574ad4f1fe7ec",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-3a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-3a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/eb21c502168120f8455d",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/eb484d74603535f13a54",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-5",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/3-1",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/eb612ff882f538ea1537",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/golden-hunger-emperor",
@@ -13350,6 +16582,19 @@
         "classification": "experimental_support",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger",
         "scope": "T2 Golden Hunger with Emperor Armor Attrition requires a long enough combat This does not establish universal modifier order"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/eb82a038432789e56da8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-4a",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-4a",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     },
     {
@@ -13365,6 +16610,19 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/ec08f2df35a6f650d0a8",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-3b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/4-4b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-3b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/eddb8e22b684b9c157d8",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/damage-boons",
@@ -13377,6 +16635,45 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/efe1f54b07e3a59b2d48",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-4b",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/5-5",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4b",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/f0b9d331ae3464daaac2",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/f1cd28c99e259f613182",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:build-guide/first-clear",
+      "predicate": "recommended_for",
+      "object": "urn:abt-codex:stage/1-3a",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/first-clear",
+        "scope": "The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.",
+        "upstream_class": "build_recommendation"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/f2724ce0eb7e316a360c",
       "@type": "Relationship",
       "subject": "urn:abt-codex:mechanic/crit-charge",
@@ -13386,6 +16683,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/f46786575deb933d06f3",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-5",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/accuracy-evasion",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-5",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -13437,6 +16747,19 @@
         "classification": null,
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction",
         "scope": "Document navigation only, not a mechanical causal claim.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/f614dabe5e66aa91bcad",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/4-2",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/4-2",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
         "upstream_class": "reference_link"
       }
     },
@@ -13529,6 +16852,32 @@
       }
     },
     {
+      "@id": "urn:abt-codex:relationship/fb5b68d4c1d89d0f361e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/2-4b",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/extraction",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-4b",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/fc61e01eeb60c5e1cd3e",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/6-1",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/6-2",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/6-1",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
+      }
+    },
+    {
       "@id": "urn:abt-codex:relationship/fc8ecd52580bb9a1200e",
       "@type": "Relationship",
       "subject": "urn:abt-codex:synergy/dagger-crit-chain",
@@ -13538,6 +16887,19 @@
         "classification": "mathematical_inference",
         "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain",
         "scope": "Standard Dagger with per-strike hit checks Identical follow-ups and any cap are model assumptions"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/fd1771831a0a305cf0d1",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/3-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
       }
     },
     {
@@ -13567,6 +16929,32 @@
       "qualifiers": {
         "floors": null,
         "mode": "standard"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ff289c57b251ceb910ef",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/5-4a",
+      "predicate": "related_reference",
+      "object": "urn:abt-codex:mechanic/beginner-stats",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/5-4a",
+        "scope": "The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.",
+        "upstream_class": "reference_link"
+      }
+    },
+    {
+      "@id": "urn:abt-codex:relationship/ff98eb81b0bc353544fb",
+      "@type": "Relationship",
+      "subject": "urn:abt-codex:stage/1-2",
+      "predicate": "unlocks",
+      "object": "urn:abt-codex:stage/1-3b",
+      "evidence": {
+        "classification": null,
+        "citation_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-2",
+        "scope": "Main campaign unlock route listed in the Codex.",
+        "upstream_class": "campaign_route"
       }
     }
   ]

@@ -13,6 +13,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://auto-battle-codex.beautifulend535.chatgpt.site"
 INPUTS = ("catalog.json", "bestiary.json", "mechanics.json", "knowledge.json")
+SUPPLEMENTS = ("campaign.json", "build-guides.json")
 EVIDENCE = {
     "developer_documented", "direct_observation", "experimental_support",
     "mathematical_inference", "unverified_hypothesis",
@@ -38,7 +39,7 @@ def safe_cite(url):
 
 def load_snapshots(directory=None):
     blobs = {}
-    for name in INPUTS:
+    for name in INPUTS + SUPPLEMENTS:
         if directory:
             raw = (directory / name).read_bytes()
         else:
@@ -130,6 +131,29 @@ def make(snap, manifest):
         push({"id": keyed, "name": st["label"], "kind": "stage", "category": st["group"],
               "aliases": [st["id"]], "canonical_url": st["browse_url"],
               "evidence": fact(None, st["browse_url"], stage_scope, "stage_index")})
+    campaign, guides = (snap[name] for name in SUPPLEMENTS)
+    assert campaign["game_version"] in version and guides["game_version"] in version, "Campaign and build versions must match"
+    routes = {st["id"]:st for st in campaign["stages"]}
+    assert len(routes) == len(campaign["stages"])
+    for key,st in routes.items():
+        ident = "stage/" + key
+        url = st["canonical_url"]
+        guide = st.get("guide") or {}
+        title = key.upper() + ": " + st["name"]
+        is_boss = key.endswith("-5")
+        scope = "Main campaign stage. The route is distinct from Boss Run; the clear plan is a recommendation."
+        evidence = fact(None, url, scope, "campaign_stage_guide")
+        fields_ = {"name":title,"category":"Boss stage" if is_boss else "Campaign stage",
+                  "canonical_url":url,"aliases":[key],"evidence":evidence,"description":guide.get("answer")}
+        if ident in out:
+            prior = out[ident]
+            prior.update(fields_)
+        else:
+            push({"id":ident,"kind":"stage",**fields_})
+        for next_stage in st.get("opens", ()):
+            assert next_stage in routes, (key,next_stage)
+            all_edges.append({"subject":ident,"predicate":"unlocks","object":"stage/"+next_stage,
+                              "evidence":fact(None,url,"Main campaign unlock route listed in the Codex.","campaign_route")})
     for e in best["entries"]:
         eid = "enemy/" + e["id"]
         citation = ORIGIN + "/bestiary-reference#" + e["id"]
@@ -171,12 +195,44 @@ def make(snap, manifest):
         ref_by_url.setdefault(v["canonical_url"], v["id"])
         if v["kind"] in ("mechanic","weapon","armor","ring","trait","boon"):
             ref_by_url[v["canonical_url"]] = v["id"]
+    def reference_id(url):
+        if url in ref_by_url:
+            return ref_by_url[url]
+        u = urlsplit(url)
+        if u.fragment and u.path.startswith("/mechanics/"):
+            return ref_by_url.get(url.split("#")[0])
+        return None
+    for b in guides["entries"]:
+        ident, url = b["id"], b["canonical_url"]
+        scope = b["scope"]
+        push({"id":ident,"kind":"build","name":b["title"],"description":b["answer"],"scope":scope,
+              "category":b["intent"],"canonical_url":url,"aliases":[b["short_name"]],
+              "evidence":fact(None,url,scope,"published_build_recommendation")})
+        ref_by_url[url] = ident
+        for st in b.get("stages", ()):
+            dest = reference_id(st if isinstance(st, str) else st["url"])
+            if dest and dest != ident:
+                all_edges.append({"subject":ident,"predicate":"recommended_for","object":dest,
+                                  "evidence":fact(None,url,"The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.","build_recommendation")})
+        for item in b.get("kit", ()):
+            dest = reference_id(item.get("url") or "")
+            if dest and out[dest]["kind"] in ("weapon","armor","ring","boon","trait"):
+                all_edges.append({"subject":ident,"predicate":"lists_in_loadout","object":dest,
+                                  "evidence":fact(None,url,"The guide lists this item or effect; availability and alternatives are described in the loadout.","published_build_kit")})
+    for st in campaign["stages"]:
+        ident = "stage/"+st["id"]
+        for x in (st.get("guide") or {}).get("references", ()):
+            to = reference_id(x["url"])
+            if to and to != ident:
+                all_edges.append({"subject":ident,"predicate":"related_reference","object":to,
+                                  "evidence":fact(None,st["canonical_url"],"The stage guide links this mechanic or reference; this is navigation, not an unsupported combat result.","reference_link")})
     assert not set(anns) - set(out), "Unknown content annotation IDs"
     for x in mechanics["entries"]:
         key = "mechanic/" + x["id"]
         for r in x["references"]:
-            if r["url"] in ref_by_url:
-                all_edges.append({"subject": key, "predicate": "related_reference", "object": ref_by_url[r["url"]],
+            dest = reference_id(r["url"])
+            if dest and dest != key:
+                all_edges.append({"subject": key, "predicate": "related_reference", "object": dest,
                                   "evidence": fact(None, x["url"], "Document navigation only, not a mechanical causal claim.", "reference_link")})
     keyset, edges = set(), []
     for edge in all_edges:

@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -52,6 +52,10 @@ entries:
   - mechanic/endless-dungeon
   - mechanic/vital-drain-breath-of-life
   - mechanic/weapon-classes
+  - stage/2-5
+  - stage/3-2
+  - stage/4-5
+  - stage/5-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/beginner-stats
@@ -100,6 +104,42 @@ entries:
   - mechanic/stat-reset
   - mechanic/weapon-classes
   - mechanic/weapon-damage
+  - stage/1-1
+  - stage/1-2
+  - stage/1-3a
+  - stage/1-3b
+  - stage/1-4a
+  - stage/1-4b
+  - stage/1-5
+  - stage/2-1
+  - stage/2-2
+  - stage/2-3a
+  - stage/2-3b
+  - stage/2-4a
+  - stage/2-4b
+  - stage/3-1
+  - stage/3-2
+  - stage/3-3a
+  - stage/3-3b
+  - stage/3-4a
+  - stage/3-4b
+  - stage/4-1
+  - stage/4-2
+  - stage/4-3a
+  - stage/4-3b
+  - stage/4-4a
+  - stage/4-4b
+  - stage/5-1
+  - stage/5-2
+  - stage/5-3a
+  - stage/5-3b
+  - stage/5-4a
+  - stage/5-4b
+  - stage/6-1
+  - stage/6-2
+  - stage/6-3a
+  - stage/6-3b
+  - stage/6-4
   - weapon/broken-luck
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
@@ -168,8 +208,10 @@ entries:
   - mechanic/critical-damage
   - mechanic/damage-boons
   - mechanic/golden-hunger
+  - mechanic/relentless-mark
   - mechanic/ring-activation
   - mechanic/weapon-classes
+  - stage/3-5
   - weapon/charge-trace
   - weapon/frost-fang
   - weapon/gamblers-notch
@@ -384,6 +426,7 @@ entries:
   - mechanic/crit-lotto
   - mechanic/damage-boons
   - mechanic/weapon-damage
+  - stage/6-5
   - trait/flowing-edge
   - trait/quick-recovery
 - game_version: iOS v1.0.75
@@ -440,6 +483,8 @@ entries:
   - mechanic/crit-chain
   - mechanic/critical-damage
   - mechanic/elite-plus
+  - mechanic/relentless-mark
+  - stage/3-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/deep-and-deep-plus
@@ -616,6 +661,41 @@ entries:
   - mechanic/boss-run
   - mechanic/endless-dungeon
   - mechanic/gear-recovery
+  - stage/1-1
+  - stage/1-2
+  - stage/1-3a
+  - stage/1-3b
+  - stage/1-4a
+  - stage/1-4b
+  - stage/2-1
+  - stage/2-2
+  - stage/2-3a
+  - stage/2-3b
+  - stage/2-4a
+  - stage/2-4b
+  - stage/3-1
+  - stage/3-2
+  - stage/3-3a
+  - stage/3-3b
+  - stage/3-4a
+  - stage/3-4b
+  - stage/4-1
+  - stage/4-2
+  - stage/4-3a
+  - stage/4-3b
+  - stage/4-4a
+  - stage/4-4b
+  - stage/5-1
+  - stage/5-2
+  - stage/5-3a
+  - stage/5-3b
+  - stage/5-4a
+  - stage/5-4b
+  - stage/6-1
+  - stage/6-2
+  - stage/6-3a
+  - stage/6-3b
+  - stage/6-4
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/gear-recovery
@@ -701,6 +781,7 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - armor-item/emperor-armor
+  - build-guide/golden-hunger-attrition
   - mechanic/best-dagger
   - mechanic/weapon-damage
   - weapon/golden-hunger
@@ -731,6 +812,54 @@ entries:
   - term/break
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
+  id: mechanic/relentless-mark
+  name: Does Relentless Mark stack per dagger strike?
+  kind: mechanic
+  category: Combat
+  description: Relentless Mark adds 20% of base damage for each previous landed hit on the same enemy,
+    up to +400%. The first hit has no bonus. Whether both strikes within one dagger action each add a
+    stack has not been isolated.
+  scope: The fixed increment is supported by normal hits against Goblin King and Orc Chieftain. The +400%
+    cap is listed in-game. Neither verifies how the boon counts both strikes in one dagger action.
+  table:
+    heading: Damage by landed hit
+    cols:
+    - Landed hit
+    - Mark bonus
+    - Damage if base is 100
+    rows:
+    - - '1'
+      - +0%
+      - '100'
+    - - '2'
+      - +20%
+      - '120'
+    - - '3'
+      - +40%
+      - '140'
+    - - '6'
+      - +100%
+      - '200'
+    - - 21 and later
+      - +400% (listed cap)
+      - '500'
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark
+    scope: The fixed increment is supported by normal hits against Goblin King and Orc Chieftain. The
+      +400% cap is listed in-game. Neither verifies how the boon counts both strikes in one dagger action.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/relentless-mark
+  - formula/relentless-mark-total
+  - mechanic/best-dagger
+  - mechanic/damage-boons
+  - mechanic/weapon-classes
+  - stage/1-5
+  - stage/2-5
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
   id: mechanic/ring-activation
   name: What determines when Ring skills activate?
   kind: mechanic
@@ -753,6 +882,7 @@ entries:
   - mechanic/beginner-stats
   - mechanic/best-dagger
   - mechanic/ice-vortex
+  - stage/2-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/stat-reset
@@ -824,9 +954,11 @@ entries:
       and Boss Run can differ.
     upstream_class: codex_explanation
   related_entity_ids:
+  - build-guide/vampire-dagger
   - enemy/vampire-lord
   - enemy/vampire-lords-bats
   - mechanic/ice-vortex
+  - stage/3-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: mechanic/vital-drain-breath-of-life
@@ -890,6 +1022,10 @@ entries:
   - mechanic/beginner-stats
   - mechanic/best-dagger
   - mechanic/crit-charge
+  - mechanic/relentless-mark
+  - stage/1-5
+  - stage/4-5
+  - stage/5-5
   - trait/flowing-edge
   - trait/quick-recovery
 - game_version: iOS v1.0.75
@@ -918,3 +1054,4 @@ entries:
   - mechanic/beginner-stats
   - mechanic/critical-damage
   - mechanic/golden-hunger
+  - stage/6-5

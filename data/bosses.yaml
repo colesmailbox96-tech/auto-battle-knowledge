@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -75,6 +75,7 @@ entries:
     upstream_class: bestiary_record
   related_entity_ids:
   - boon/relentless-mark
+  - stage/1-5
   - stage/area-1
   - stage/boss-run
   - stage/zone-1
@@ -164,6 +165,7 @@ entries:
     upstream_class: bestiary_record
   related_entity_ids:
   - boon/relentless-mark
+  - stage/2-5
   - stage/area-2
   - stage/boss-run
   - stage/zone-2

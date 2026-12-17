@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -1722,7 +1722,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
-  - mechanic/best-dagger
+  - build-guide/golden-hunger-attrition
   - mechanic/golden-hunger
   - synergy/golden-hunger-emperor
   - term/attrition
@@ -4495,6 +4495,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - build-guide/mirror-counter
   - build/counter-armor
   - mechanic/counterattack-armor
   - synergy/evade-counter
@@ -7366,7 +7367,9 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - build-guide/first-clear
+  - stage/1-1
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: armor-item/worn-hide

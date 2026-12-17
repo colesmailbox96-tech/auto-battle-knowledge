@@ -1,5 +1,5 @@
 schema_version: 1
-release_version: 0.2.0
+release_version: 0.2.1
 codex_revision: 25
 game_version: iOS v1.0.75
 last_verified: '2026-12-17'
@@ -817,6 +817,7 @@ entries:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
+  - build-guide/broken-luck-crit-chain
   - formula/broken-luck-panel-atk
   - mechanic/beginner-stats
   - mechanic/broken-luck
@@ -1755,6 +1756,7 @@ entries:
     upstream_class: catalog_snapshot
   related_entity_ids:
   - mechanic/best-dagger
+  - stage/3-5
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/gamblers-notch
@@ -2089,6 +2091,7 @@ entries:
     scope: Listed roll and in-game scope apply; see the cited entry.
   related_entity_ids:
   - armor-item/emperor-armor
+  - build-guide/golden-hunger-attrition
   - build/long-fight-gold
   - formula/greed-eater
   - mechanic/beginner-stats
@@ -2174,7 +2177,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/greatsword-of-resolve
@@ -3134,7 +3138,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/hooking-axe
@@ -3965,7 +3970,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/long-needle
@@ -4056,6 +4062,7 @@ entries:
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
   related_entity_ids:
+  - build-guide/long-needle-farming
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
@@ -4659,7 +4666,10 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - build-guide/first-clear
+  - mechanic/best-dagger
+  - stage/1-1
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/rampart-shard
@@ -4941,7 +4951,8 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  related_entity_ids:
+  - mechanic/best-dagger
 - game_version: iOS v1.0.75
   last_verified: '2026-12-17'
   id: weapon/silver-dagger
