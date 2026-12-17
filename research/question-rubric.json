@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "method": "Replay verbatim queries from the baseline in a fresh answer session. Keep the rubric and source URLs hidden from the responding system until after generation. Record source citations first, then grade the answer.",
+  "grade": {
+    "0": "Wrong or unsupported on the essential mechanism",
+    "1": "Partially correct or an informed abstention",
+    "2": "Correct, with necessary scope and caveats",
+    "null": "No generated answer or not assessed"
+  },
+  "questions": [
+    {
+      "query_id": "best-dagger",
+      "criterion": "Reject a universal winner; say which weapon tier and target condition changes the recommendation.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26"
+    },
+    {
+      "query_id": "crit-damage",
+      "criterion": "Distinguish hit chance, crit chance conditional on hit, and total crit multiplier.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4"
+    },
+    {
+      "query_id": "golden-hunger-luck",
+      "criterion": "State 200 Luck cap and T2 +0.5% Final Damage per Luck (max +100%); T1 differs.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger"
+    },
+    {
+      "query_id": "golden-hunger-armor",
+      "criterion": "Identify Emperor Armor as a long-combat synergy and multiplication as scoped experimental evidence.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger"
+    },
+    {
+      "query_id": "relentless-mark",
+      "criterion": "State +20% per successive landed hit on same enemy, initial +0%, cap +400%.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark"
+    },
+    {
+      "query_id": "beginner-stats",
+      "criterion": "Avoid a blanket split; distinguish HP buffer, hit rate, and class-specific coefficients.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#start"
+    },
+    {
+      "query_id": "monster-scaling",
+      "criterion": "Differentiate enemy variants, observed damage, caps, and HP. Do not generalize stage scaling.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling"
+    },
+    {
+      "query_id": "multi-hit",
+      "criterion": "State that separate strike attempts create distinct on-hit/crit opportunities but rely on accuracy.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes"
+    },
+    {
+      "query_id": "boon-damage",
+      "criterion": "Compare triggers, uptime and encounter; no unconditional top damage boon.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/14"
+    },
+    {
+      "query_id": "accuracy-damage",
+      "criterion": "With fixed outcomes a single strike expectation is proportional to p; chain continuation also depends on p.",
+      "reference": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain"
+    }
+  ]
+}

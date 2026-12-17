@@ -1,0 +1,6251 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/acid-mark
+  name: Acid Mark
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1kkm5q6
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Acid Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/acid-mark#roll-1kkm5q6
+  - id: 1r17taf
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Acid Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +51% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/acid-mark#roll-1r17taf
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/acid-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/acid-mark
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/azure-longsword
+  name: Azure Longsword
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1mguc2r
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 69
+      unit: points
+    listed_stats: ATK +621% · STR +69
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-1mguc2r
+  - id: lry7ep
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 62
+      unit: points
+    listed_stats: ATK +562% · STR +62
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-lry7ep
+  - id: ea1oeb
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 56
+      unit: points
+    listed_stats: ATK +503% · STR +56
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-ea1oeb
+  - id: 1vglho7
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 43
+      unit: points
+    listed_stats: ATK +385% · STR +43
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-1vglho7
+  - id: tvggo9
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 36
+      unit: points
+    listed_stats: ATK +326% · STR +36
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-tvggo9
+  - id: 16ulxo6
+    tier: T5
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 267
+      unit: percent
+    - stat: STR
+      amount: 30
+      unit: points
+    listed_stats: ATK +267% · STR +30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-16ulxo6
+  - id: o8g6hs
+    tier: T3
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 149
+      unit: percent
+    - stat: STR
+      amount: 17
+      unit: points
+    listed_stats: ATK +149% · STR +17
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-o8g6hs
+  - id: dclc7r
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +90% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-dclc7r
+  - id: zlkjpe
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +45% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword#roll-zlkjpe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-longsword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/azure-wave
+  name: Azure Wave
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: tcx6uy
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: MP Slash
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-wave#roll-tcx6uy
+  - id: 1vodvm7
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: MP Slash
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-wave#roll-1vodvm7
+  - id: 7alf1l
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: MP Slash
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: INT
+      amount: 2
+      unit: points
+    listed_stats: ATK +51% · STR +4 · INT +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-wave#roll-7alf1l
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-wave
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/azure-wave
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/battering-ram
+  name: Battering Ram
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1w6cbzm
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Knockback
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 66
+      unit: points
+    listed_stats: ATK +649% · STR +66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battering-ram#roll-1w6cbzm
+  - id: 73ntis
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Knockback
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battering-ram#roll-73ntis
+  - id: z0vf4s
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Knockback
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +59% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battering-ram#roll-z0vf4s
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battering-ram
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battering-ram
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/battle-axe
+  name: Battle Axe
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1mguc2r
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 69
+      unit: points
+    listed_stats: ATK +621% · STR +69
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-1mguc2r
+  - id: lry7ep
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 62
+      unit: points
+    listed_stats: ATK +562% · STR +62
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-lry7ep
+  - id: ea1oeb
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 56
+      unit: points
+    listed_stats: ATK +503% · STR +56
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-ea1oeb
+  - id: 1vglho7
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 43
+      unit: points
+    listed_stats: ATK +385% · STR +43
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-1vglho7
+  - id: tvggo9
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 36
+      unit: points
+    listed_stats: ATK +326% · STR +36
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-tvggo9
+  - id: 16ulxo6
+    tier: T5
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 267
+      unit: percent
+    - stat: STR
+      amount: 30
+      unit: points
+    listed_stats: ATK +267% · STR +30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-16ulxo6
+  - id: o8g6hs
+    tier: T3
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 149
+      unit: percent
+    - stat: STR
+      amount: 17
+      unit: points
+    listed_stats: ATK +149% · STR +17
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-o8g6hs
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK+90%, STR+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-3hd0af
+  - id: dclc7r
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +90% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-dclc7r
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK+45%, STR+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-gvjfai
+  - id: zlkjpe
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +45% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe#roll-zlkjpe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-axe
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/battle-longsword
+  name: Battle Longsword
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 12vd7d8
+    tier: T11 +1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 605
+      unit: percent
+    - stat: STR
+      amount: 82
+      unit: points
+    listed_stats: ATK +605% · STR +82
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-12vd7d8
+  - id: 1ykq3d6
+    tier: T10
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 546
+      unit: percent
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +546% · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-1ykq3d6
+  - id: 1c3hfnk
+    tier: T8
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 428
+      unit: percent
+    - stat: STR
+      amount: 58
+      unit: points
+    listed_stats: ATK +428% · STR +58
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-1c3hfnk
+  - id: l3ku8z
+    tier: T6
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 310
+      unit: percent
+    - stat: STR
+      amount: 42
+      unit: points
+    listed_stats: ATK +310% · STR +42
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-l3ku8z
+  - id: 1k07d1v
+    tier: T4
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 192
+      unit: percent
+    - stat: STR
+      amount: 26
+      unit: points
+    listed_stats: ATK +192% · STR +26
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-1k07d1v
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 133
+      unit: percent
+    - stat: STR
+      amount: 18
+      unit: points
+    listed_stats: ATK+133%, STR+18
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-1may7kw
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK+74%, STR+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-3hd0af
+  - id: 1ujxk63
+    tier: T2
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +74% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-1ujxk63
+  - id: 16fs1kt
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +37% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword#roll-16fs1kt
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/battle-longsword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/blood-craving
+  name: Blood Craving
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 8ggark
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Rampage Blade
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/blood-craving#roll-8ggark
+  - id: 1uf7cfa
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Rampage Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/blood-craving#roll-1uf7cfa
+  - id: 99uokk
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Rampage Blade
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/blood-craving#roll-99uokk
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/blood-craving
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/blood-craving
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/bloodstain-sword
+  name: Bloodstain Sword
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: l9kr0c
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Bloodblade
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 77
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +77 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/bloodstain-sword#roll-l9kr0c
+  - id: fadrbj
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Bloodblade
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/bloodstain-sword#roll-fadrbj
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/bloodstain-sword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/bloodstain-sword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/broken-luck
+  name: Broken Luck
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: No-Crit Blade normally makes a landed strike critical, starting at 75% base critical damage,
+    or 86.25% for starred T3. Further crit bonuses still apply; Iron Shell can suppress the crit.
+  base_stats: null
+  variants:
+  - id: 18v6cw3
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: No-Crit Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck#roll-18v6cw3
+  - id: 1klyn1g
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: No-Crit Blade★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck#roll-1klyn1g
+  - id: 1sf88i5
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: No-Crit Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck#roll-1sf88i5
+  - id: 1n5vxfq
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: No-Crit Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +51% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck#roll-1n5vxfq
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - formula/broken-luck-panel-atk
+  - mechanic/broken-luck
+  - synergy/broken-luck-crit-chain
+  - term/critical-hit
+  - term/iron-shell
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/charge-trace
+  name: Charge Trace
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 15o7r3f
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Dash Strike
+    stats:
+    - stat: ATK
+      amount: 616
+      unit: percent
+    - stat: STR
+      amount: 55
+      unit: points
+    listed_stats: ATK +616% · STR +55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace#roll-15o7r3f
+  - id: 1n4kpjd
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Dash Strike
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace#roll-1n4kpjd
+  - id: 1xgqgsn
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Dash Strike
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace#roll-1xgqgsn
+  - id: 6tow1b
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Dash Strike
+    stats:
+    - stat: ATK
+      amount: 56
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +56% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace#roll-6tow1b
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/consecrated-fang
+  name: Consecrated Fang
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1bn0rd7
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Ring Absorption
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    - stat: DEX
+      amount: 77
+      unit: points
+    listed_stats: ATK +649% · STR +44 · DEX +77
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/consecrated-fang#roll-1bn0rd7
+  - id: edcpo2
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Ring Absorption
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/consecrated-fang#roll-edcpo2
+  - id: nl6qmc
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Ring Absorption
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/consecrated-fang#roll-nl6qmc
+  - id: 109u3qk
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Ring Absorption
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK +59% · STR +4 · DEX +7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/consecrated-fang#roll-109u3qk
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/consecrated-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/consecrated-fang
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/crescent-axe
+  name: Crescent Axe
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1mguc2r
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 69
+      unit: points
+    listed_stats: ATK +621% · STR +69
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-1mguc2r
+  - id: lry7ep
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 62
+      unit: points
+    listed_stats: ATK +562% · STR +62
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-lry7ep
+  - id: ea1oeb
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 56
+      unit: points
+    listed_stats: ATK +503% · STR +56
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-ea1oeb
+  - id: 1vglho7
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 43
+      unit: points
+    listed_stats: ATK +385% · STR +43
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-1vglho7
+  - id: tvggo9
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 36
+      unit: points
+    listed_stats: ATK +326% · STR +36
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-tvggo9
+  - id: 16ulxo6
+    tier: T5
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 267
+      unit: percent
+    - stat: STR
+      amount: 30
+      unit: points
+    listed_stats: ATK +267% · STR +30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-16ulxo6
+  - id: o8g6hs
+    tier: T3
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 149
+      unit: percent
+    - stat: STR
+      amount: 17
+      unit: points
+    listed_stats: ATK +149% · STR +17
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-o8g6hs
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK+90%, STR+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-3hd0af
+  - id: dclc7r
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +90% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-dclc7r
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK+45%, STR+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-gvjfai
+  - id: zlkjpe
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +45% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe#roll-zlkjpe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crescent-axe
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/crimson-thirst
+  name: Crimson Thirst
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 150h4i4
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Lifesteal
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crimson-thirst#roll-150h4i4
+  - id: y4l67p
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Lifesteal
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crimson-thirst#roll-y4l67p
+  - id: 18o8d22
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Lifesteal
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crimson-thirst#roll-18o8d22
+  - id: x3rnx5
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Lifesteal
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crimson-thirst#roll-x3rnx5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crimson-thirst
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crimson-thirst
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/dagger-of-fortune-and-misfortune
+  name: Dagger of Fortune and Misfortune
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: a7ldoq
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Fortune and Misfortune
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    - stat: DEX
+      amount: 77
+      unit: points
+    listed_stats: ATK +649% · STR +44 · DEX +77
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dagger-of-fortune-and-misfortune#roll-a7ldoq
+  - id: 6hwddi
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Fortune and Misfortune
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dagger-of-fortune-and-misfortune#roll-6hwddi
+  - id: 1npti6v
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Fortune and Misfortune
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK +59% · STR +4 · DEX +7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dagger-of-fortune-and-misfortune#roll-1npti6v
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dagger-of-fortune-and-misfortune
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dagger-of-fortune-and-misfortune
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/delayed-echo
+  name: Delayed Echo
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: cdfoe1
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Aftershock
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/delayed-echo#roll-cdfoe1
+  - id: yguur
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Aftershock★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/delayed-echo#roll-yguur
+  - id: 1fbc9qe
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Aftershock
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/delayed-echo#roll-1fbc9qe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/delayed-echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/delayed-echo
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/dull-greatsword
+  name: Dull Greatsword
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1xllt6g
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 591
+      unit: percent
+    - stat: STR
+      amount: 39
+      unit: points
+    listed_stats: ATK +591% · STR +39
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-1xllt6g
+  - id: 1ecwkpy
+    tier: T10
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 532
+      unit: percent
+    - stat: STR
+      amount: 35
+      unit: points
+    listed_stats: ATK +532% · STR +35
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-1ecwkpy
+  - id: 2x49j5
+    tier: T9
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 473
+      unit: percent
+    - stat: STR
+      amount: 32
+      unit: points
+    listed_stats: ATK +473% · STR +32
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-2x49j5
+  - id: 1kcsf0g
+    tier: T8
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 414
+      unit: percent
+    - stat: STR
+      amount: 28
+      unit: points
+    listed_stats: ATK +414% · STR +28
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-1kcsf0g
+  - id: qxcm0n
+    tier: T7
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 355
+      unit: percent
+    - stat: STR
+      amount: 24
+      unit: points
+    listed_stats: ATK +355% · STR +24
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-qxcm0n
+  - id: 11wc5tq
+    tier: T6
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 296
+      unit: percent
+    - stat: STR
+      amount: 20
+      unit: points
+    listed_stats: ATK +296% · STR +20
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-11wc5tq
+  - id: vkzzrd
+    tier: T5
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 237
+      unit: percent
+    - stat: STR
+      amount: 16
+      unit: points
+    listed_stats: ATK +237% · STR +16
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-vkzzrd
+  - id: pmu5ny
+    tier: T4
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 178
+      unit: percent
+    - stat: STR
+      amount: 12
+      unit: points
+    listed_stats: ATK +178% · STR +12
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-pmu5ny
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: STR
+      amount: 8
+      unit: points
+    listed_stats: ATK+119%, STR+8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-1may7kw
+  - id: 1wpciad
+    tier: T3
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: STR
+      amount: 8
+      unit: points
+    listed_stats: ATK +119% · STR +8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-1wpciad
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK+60%, STR+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-3hd0af
+  - id: 15dfn2h
+    tier: T2
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +60% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-15dfn2h
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: STR
+      amount: 2
+      unit: points
+    listed_stats: ATK+30%, STR+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-gvjfai
+  - id: 9spwen
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: STR
+      amount: 2
+      unit: points
+    listed_stats: ATK +30% · STR +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword#roll-9spwen
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dull-greatsword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/empty-vow
+  name: Empty Vow
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1pzq3ak
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Boon Absorption
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 55
+      unit: points
+    listed_stats: ATK +649% · STR +55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/empty-vow#roll-1pzq3ak
+  - id: msaihw
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Absorption
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/empty-vow#roll-msaihw
+  - id: 1qafbiv
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Absorption
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +59% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/empty-vow#roll-1qafbiv
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/empty-vow
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/empty-vow
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/feast-trace
+  name: Feast Trace
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1h6lgz
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Food Drop Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/feast-trace#roll-1h6lgz
+  - id: 1jbqr24
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Food Drop Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/feast-trace#roll-1jbqr24
+  - id: 1yyq4g1
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Food Drop Blade★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/feast-trace#roll-1yyq4g1
+  - id: 1ymggud
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Food Drop Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +51% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/feast-trace#roll-1ymggud
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/feast-trace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/feast-trace
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/frost-fang
+  name: Frost Fang
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 10bjbcb
+    tier: T9
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Freeze
+    stats:
+    - stat: ATK
+      amount: 515
+      unit: percent
+    - stat: STR
+      amount: 61
+      unit: points
+    listed_stats: ATK +515% · STR +61
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang#roll-10bjbcb
+  - id: 1qta5iq
+    tier: T4
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Freeze
+    stats:
+    - stat: ATK
+      amount: 220
+      unit: percent
+    - stat: STR
+      amount: 26
+      unit: points
+    listed_stats: ATK +220% · STR +26
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang#roll-1qta5iq
+  - id: n3omjo
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Freeze
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang#roll-n3omjo
+  - id: c76sgf
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Freeze
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang#roll-c76sgf
+  - id: lkt33e
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Freeze
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang#roll-lkt33e
+  - id: kl4iqp
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Freeze
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang#roll-kl4iqp
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/gamblers-notch
+  name: Gambler's Notch
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: Crit Lotto can vary weapon damage on landed crits. T3 reported adjustment endpoints range
+    from −53.9% to +388.5%; distribution not known.
+  base_stats: null
+  variants:
+  - id: e15xjn
+    tier: T9
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Crit Lotto
+    stats:
+    - stat: ATK
+      amount: 515
+      unit: percent
+    - stat: STR
+      amount: 40
+      unit: points
+    listed_stats: ATK +515% · STR +40
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch#roll-e15xjn
+  - id: 15f6673
+    tier: T4
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Lotto
+    stats:
+    - stat: ATK
+      amount: 220
+      unit: percent
+    - stat: STR
+      amount: 17
+      unit: points
+    listed_stats: ATK +220% · STR +17
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch#roll-15f6673
+  - id: 1muiqqf
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Lotto
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch#roll-1muiqqf
+  - id: f4m8ic
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Lotto
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch#roll-f4m8ic
+  - id: tzjmyh
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Lotto
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch#roll-tzjmyh
+  - id: cszdua
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Lotto
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +51% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch#roll-cszdua
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - mechanic/crit-lotto
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/gathered-shards
+  name: Gathered Shards
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: nkrr13
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Arsenal
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 33
+      unit: points
+    listed_stats: ATK +649% · STR +33
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gathered-shards#roll-nkrr13
+  - id: 17ng3vi
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Arsenal
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    listed_stats: ATK +59% · STR +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gathered-shards#roll-17ng3vi
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gathered-shards
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gathered-shards
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/giants-bloodaxe
+  name: Giant's Bloodaxe
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1t6obkf
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Giant's Blood Axe
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 77
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +77 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/giants-bloodaxe#roll-1t6obkf
+  - id: c705dw
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant's Blood Axe
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/giants-bloodaxe#roll-c705dw
+  - id: 1parwah
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant's Blood Axe★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/giants-bloodaxe#roll-1parwah
+  - id: o7aj6q
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant's Blood Axe
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/giants-bloodaxe#roll-o7aj6q
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/giants-bloodaxe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/giants-bloodaxe
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/golden-fang
+  name: Golden Fang
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: qj8tdy
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Boon Amplification
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 77
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +77 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-fang#roll-qj8tdy
+  - id: 1igede
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Amplification
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-fang#roll-1igede
+  - id: 1seovyv
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Amplification
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-fang#roll-1seovyv
+  - id: 1967bu1
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Amplification
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-fang#roll-1967bu1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-fang
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/golden-hunger
+  name: Golden Hunger
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: Greed Eater spends Gold to build Luck, up to 200. T1 adds 0.36% and T2 adds 0.5% Final
+    Damage per Luck. Gold can still be consumed at the cap.
+  base_stats: null
+  variants:
+  - id: pmqini
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Greed Eater
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger#roll-pmqini
+  - id: 1i79sq5
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Greed Eater
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger#roll-1i79sq5
+  - id: 1qrgj5t
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Greed Eater
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    listed_stats: ATK +51% · STR +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger#roll-1qrgj5t
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - armor-item/emperor-armor
+  - build/long-fight-gold
+  - formula/greed-eater
+  - mechanic/golden-hunger
+  - synergy/golden-hunger-emperor
+  - term/dagger
+  - term/dexterity
+  - term/final-damage
+  - term/luck
+  - term/strength
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/graveyard-pact
+  name: Graveyard Pact
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 3wg5j4
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Necromancy
+    stats:
+    - stat: ATK
+      amount: 616
+      unit: percent
+    - stat: STR
+      amount: 66
+      unit: points
+    listed_stats: ATK +616% · STR +66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact#roll-3wg5j4
+  - id: 1wd36qg
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Necromancy
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact#roll-1wd36qg
+  - id: 1r5ppg3
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Necromancy
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact#roll-1r5ppg3
+  - id: 31zqze
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Necromancy
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact#roll-31zqze
+  - id: 1yjd94r
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Necromancy
+    stats:
+    - stat: ATK
+      amount: 56
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +56% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact#roll-1yjd94r
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/greatsword-of-resolve
+  name: Greatsword of Resolve
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: rdjnza
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Resolve
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +633% · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve#roll-rdjnza
+  - id: bt6hrn
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Resolve
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve#roll-bt6hrn
+  - id: n8u7b2
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Resolve
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve#roll-n8u7b2
+  - id: 1ym696h
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Resolve
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve#roll-1ym696h
+  - id: 1vkuye0
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Resolve
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve#roll-1vkuye0
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/greatsword-of-resolve
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/hand-axe
+  name: Hand Axe
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: xud7gi
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 591
+      unit: percent
+    - stat: DEX
+      amount: 39
+      unit: points
+    listed_stats: ATK +591% · DEX +39
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-xud7gi
+  - id: anziw8
+    tier: T10
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 532
+      unit: percent
+    - stat: DEX
+      amount: 35
+      unit: points
+    listed_stats: ATK +532% · DEX +35
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-anziw8
+  - id: 1ce74kn
+    tier: T9
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 473
+      unit: percent
+    - stat: DEX
+      amount: 32
+      unit: points
+    listed_stats: ATK +473% · DEX +32
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-1ce74kn
+  - id: ve30ua
+    tier: T8
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 414
+      unit: percent
+    - stat: DEX
+      amount: 28
+      unit: points
+    listed_stats: ATK +414% · DEX +28
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-ve30ua
+  - id: 1v6jldh
+    tier: T7
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 355
+      unit: percent
+    - stat: DEX
+      amount: 24
+      unit: points
+    listed_stats: ATK +355% · DEX +24
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-1v6jldh
+  - id: 1uc6mhc
+    tier: T6
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 296
+      unit: percent
+    - stat: DEX
+      amount: 20
+      unit: points
+    listed_stats: ATK +296% · DEX +20
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-1uc6mhc
+  - id: hscd2b
+    tier: T5
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 237
+      unit: percent
+    - stat: DEX
+      amount: 16
+      unit: points
+    listed_stats: ATK +237% · DEX +16
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-hscd2b
+  - id: 17vkv50
+    tier: T4
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 178
+      unit: percent
+    - stat: DEX
+      amount: 12
+      unit: points
+    listed_stats: ATK +178% · DEX +12
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-17vkv50
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: DEX
+      amount: 8
+      unit: points
+    listed_stats: ATK+119%, DEX+8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-1may7kw
+  - id: 1sbauvf
+    tier: T3
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: DEX
+      amount: 8
+      unit: points
+    listed_stats: ATK +119% · DEX +8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-1sbauvf
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK+60%, DEX+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-3hd0af
+  - id: 1h2253j
+    tier: T2
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +60% · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-1h2253j
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: DEX
+      amount: 2
+      unit: points
+    listed_stats: ATK+30%, DEX+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-gvjfai
+  - id: 277rdd
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: DEX
+      amount: 2
+      unit: points
+    listed_stats: ATK +30% · DEX +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe#roll-277rdd
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hand-axe
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/heart-cleaver
+  name: Heart Cleaver
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1h5ykcb
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Summon Enemy
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +633% · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heart-cleaver#roll-1h5ykcb
+  - id: eygo5a
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Summon Enemy
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heart-cleaver#roll-eygo5a
+  - id: js59e1
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Summon Enemy
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heart-cleaver#roll-js59e1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heart-cleaver
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heart-cleaver
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/heavy-axe
+  name: Heavy Axe
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: jwr4km
+    tier: T11 +1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 605
+      unit: percent
+    - stat: DEX
+      amount: 82
+      unit: points
+    listed_stats: ATK +605% · DEX +82
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-jwr4km
+  - id: wf57y8
+    tier: T10
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 546
+      unit: percent
+    - stat: DEX
+      amount: 74
+      unit: points
+    listed_stats: ATK +546% · DEX +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-wf57y8
+  - id: mr18ve
+    tier: T8
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 428
+      unit: percent
+    - stat: DEX
+      amount: 58
+      unit: points
+    listed_stats: ATK +428% · DEX +58
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-mr18ve
+  - id: 1tcsny1
+    tier: T6
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 310
+      unit: percent
+    - stat: DEX
+      amount: 42
+      unit: points
+    listed_stats: ATK +310% · DEX +42
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-1tcsny1
+  - id: rkdq9h
+    tier: T4
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 192
+      unit: percent
+    - stat: DEX
+      amount: 26
+      unit: points
+    listed_stats: ATK +192% · DEX +26
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-rkdq9h
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 133
+      unit: percent
+    - stat: DEX
+      amount: 18
+      unit: points
+    listed_stats: ATK+133%, DEX+18
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-1may7kw
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: DEX
+      amount: 10
+      unit: points
+    listed_stats: ATK+74%, DEX+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-3hd0af
+  - id: 1eoj5ft
+    tier: T2
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: DEX
+      amount: 10
+      unit: points
+    listed_stats: ATK +74% · DEX +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-1eoj5ft
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK+37%, DEX+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-gvjfai
+  - id: 1jqu293
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK +37% · DEX +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe#roll-1jqu293
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-axe
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/heavy-greatsword
+  name: Heavy Greatsword
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 12vd7d8
+    tier: T11 +1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 605
+      unit: percent
+    - stat: STR
+      amount: 82
+      unit: points
+    listed_stats: ATK +605% · STR +82
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-12vd7d8
+  - id: 1ykq3d6
+    tier: T10
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 546
+      unit: percent
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +546% · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-1ykq3d6
+  - id: 1c3hfnk
+    tier: T8
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 428
+      unit: percent
+    - stat: STR
+      amount: 58
+      unit: points
+    listed_stats: ATK +428% · STR +58
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-1c3hfnk
+  - id: l3ku8z
+    tier: T6
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 310
+      unit: percent
+    - stat: STR
+      amount: 42
+      unit: points
+    listed_stats: ATK +310% · STR +42
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-l3ku8z
+  - id: 1k07d1v
+    tier: T4
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 192
+      unit: percent
+    - stat: STR
+      amount: 26
+      unit: points
+    listed_stats: ATK +192% · STR +26
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-1k07d1v
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 133
+      unit: percent
+    - stat: STR
+      amount: 18
+      unit: points
+    listed_stats: ATK+133%, STR+18
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-1may7kw
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK+74%, STR+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-3hd0af
+  - id: 1ujxk63
+    tier: T2
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +74% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-1ujxk63
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK+37%, STR+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-gvjfai
+  - id: 16fs1kt
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +37% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword#roll-16fs1kt
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heavy-greatsword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/heros-oath
+  name: Hero's Oath
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: t7a06d
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Onslaught
+    stats:
+    - stat: ATK
+      amount: 943
+      unit: percent
+    - stat: STR
+      amount: 124
+      unit: points
+    listed_stats: ATK +943% · STR +124
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heros-oath#roll-t7a06d
+  - id: s6qq6h
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Onslaught
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heros-oath#roll-s6qq6h
+  - id: 1c3zg5m
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Onslaught
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heros-oath#roll-1c3zg5m
+  - id: gwqyrb
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Onslaught
+    stats:
+    - stat: ATK
+      amount: 76
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +76% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heros-oath#roll-gwqyrb
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heros-oath
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/heros-oath
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/hook-dagger
+  name: Hook Dagger
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: d1mr41
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 41
+      unit: points
+    - stat: DEX
+      amount: 69
+      unit: points
+    listed_stats: ATK +621% · STR +41 · DEX +69
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-d1mr41
+  - id: 11k7a02
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 37
+      unit: points
+    - stat: DEX
+      amount: 62
+      unit: points
+    listed_stats: ATK +562% · STR +37 · DEX +62
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-11k7a02
+  - id: wcxyt
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 34
+      unit: points
+    - stat: DEX
+      amount: 56
+      unit: points
+    listed_stats: ATK +503% · STR +34 · DEX +56
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-wcxyt
+  - id: paxxju
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 26
+      unit: points
+    - stat: DEX
+      amount: 43
+      unit: points
+    listed_stats: ATK +385% · STR +26 · DEX +43
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-paxxju
+  - id: 1kkov9o
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 22
+      unit: points
+    - stat: DEX
+      amount: 36
+      unit: points
+    listed_stats: ATK +326% · STR +22 · DEX +36
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-1kkov9o
+  - id: 3u52nu
+    tier: T5
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 267
+      unit: percent
+    - stat: STR
+      amount: 18
+      unit: points
+    - stat: DEX
+      amount: 30
+      unit: points
+    listed_stats: ATK +267% · STR +18 · DEX +30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-3u52nu
+  - id: 1t51h3w
+    tier: T3
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 149
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    - stat: DEX
+      amount: 17
+      unit: points
+    listed_stats: ATK +149% · STR +10 · DEX +17
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-1t51h3w
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    - stat: DEX
+      amount: 10
+      unit: points
+    listed_stats: ATK+90%, STR+6, DEX+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-3hd0af
+  - id: 1whjl7o
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    - stat: DEX
+      amount: 10
+      unit: points
+    listed_stats: ATK +90% · STR +6 · DEX +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-1whjl7o
+  - id: 1egm40
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK +45% · STR +3 · DEX +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger#roll-1egm40
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/hooking-axe
+  name: Hooking Axe
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1inaih4
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Hook Pull
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 77
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +77 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hooking-axe#roll-1inaih4
+  - id: 6clgvn
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Hook Pull
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hooking-axe#roll-6clgvn
+  - id: 1p7blc5
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Hook Pull
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hooking-axe#roll-1p7blc5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hooking-axe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hooking-axe
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/hourglass
+  name: Hourglass
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1ldk50t
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Waning Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hourglass#roll-1ldk50t
+  - id: ptpqpu
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Waning Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hourglass#roll-ptpqpu
+  - id: ibdaf7
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Waning Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hourglass#roll-ibdaf7
+  - id: mboz7d
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Waning Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    listed_stats: ATK +51% · STR +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hourglass#roll-mboz7d
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hourglass
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hourglass
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/hunger-fang
+  name: Hunger Fang
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 15nrxzb
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Glutton Weapon★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hunger-fang#roll-15nrxzb
+  - id: 4ennfx
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Glutton Weapon
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hunger-fang#roll-4ennfx
+  - id: 1be917c
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Glutton Weapon
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hunger-fang#roll-1be917c
+  - id: ay3u2o
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Glutton Weapon
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    listed_stats: ATK +51% · STR +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hunger-fang#roll-ay3u2o
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hunger-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hunger-fang
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/iron-sword
+  name: Iron Sword
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1xllt6g
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 591
+      unit: percent
+    - stat: STR
+      amount: 39
+      unit: points
+    listed_stats: ATK +591% · STR +39
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-1xllt6g
+  - id: 1ecwkpy
+    tier: T10
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 532
+      unit: percent
+    - stat: STR
+      amount: 35
+      unit: points
+    listed_stats: ATK +532% · STR +35
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-1ecwkpy
+  - id: 2x49j5
+    tier: T9
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 473
+      unit: percent
+    - stat: STR
+      amount: 32
+      unit: points
+    listed_stats: ATK +473% · STR +32
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-2x49j5
+  - id: 1kcsf0g
+    tier: T8
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 414
+      unit: percent
+    - stat: STR
+      amount: 28
+      unit: points
+    listed_stats: ATK +414% · STR +28
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-1kcsf0g
+  - id: qxcm0n
+    tier: T7
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 355
+      unit: percent
+    - stat: STR
+      amount: 24
+      unit: points
+    listed_stats: ATK +355% · STR +24
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-qxcm0n
+  - id: 11wc5tq
+    tier: T6
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 296
+      unit: percent
+    - stat: STR
+      amount: 20
+      unit: points
+    listed_stats: ATK +296% · STR +20
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-11wc5tq
+  - id: vkzzrd
+    tier: T5
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 237
+      unit: percent
+    - stat: STR
+      amount: 16
+      unit: points
+    listed_stats: ATK +237% · STR +16
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-vkzzrd
+  - id: pmu5ny
+    tier: T4
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 178
+      unit: percent
+    - stat: STR
+      amount: 12
+      unit: points
+    listed_stats: ATK +178% · STR +12
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-pmu5ny
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: STR
+      amount: 8
+      unit: points
+    listed_stats: ATK+119%, STR+8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-1may7kw
+  - id: 1wpciad
+    tier: T3
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: STR
+      amount: 8
+      unit: points
+    listed_stats: ATK +119% · STR +8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-1wpciad
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK+60%, STR+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-3hd0af
+  - id: 15dfn2h
+    tier: T2
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +60% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-15dfn2h
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: STR
+      amount: 2
+      unit: points
+    listed_stats: ATK+30%, STR+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-gvjfai
+  - id: 9spwen
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: STR
+      amount: 2
+      unit: points
+    listed_stats: ATK +30% · STR +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword#roll-9spwen
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/iron-sword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/last-wick
+  name: Last Wick
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: b7reck
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Low-HP Power
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +633% · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-b7reck
+  - id: 66gh1i
+    tier: T10
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Low-HP Power
+    stats:
+    - stat: ATK
+      amount: 574
+      unit: percent
+    - stat: STR
+      amount: 68
+      unit: points
+    listed_stats: ATK +574% · STR +68
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-66gh1i
+  - id: vlr8fd
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Low-HP Power
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-vlr8fd
+  - id: 139kaq
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Low-HP Power
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-139kaq
+  - id: gs7fqb
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Low-HP Power★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-gs7fqb
+  - id: 1535run
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Low-HP Power
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-1535run
+  - id: 1aaifxy
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Low-HP Power
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick#roll-1aaifxy
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-wick
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/legendary-shard
+  name: Legendary Shard
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: ysy2q1
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Skybreaker
+    stats:
+    - stat: ATK
+      amount: 968
+      unit: percent
+    - stat: STR
+      amount: 121
+      unit: points
+    - stat: DEX
+      amount: 55
+      unit: points
+    listed_stats: ATK +968% · STR +121 · DEX +55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard#roll-ysy2q1
+  - id: 1ecw5xv
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Skybreaker
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard#roll-1ecw5xv
+  - id: 1d2uaoi
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Skybreaker
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard#roll-1d2uaoi
+  - id: 1huww0j
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Skybreaker★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard#roll-1huww0j
+  - id: 2c723g
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Skybreaker
+    stats:
+    - stat: ATK
+      amount: 88
+      unit: percent
+    - stat: STR
+      amount: 11
+      unit: points
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK +88% · STR +11 · DEX +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard#roll-2c723g
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/legendary-shard
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/life-fang
+  name: Life Fang
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1bd8lil
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: HP Scaling
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    - stat: DEX
+      amount: 77
+      unit: points
+    listed_stats: ATK +649% · STR +44 · DEX +77
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/life-fang#roll-1bd8lil
+  - id: 14mr3th
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: HP Scaling
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/life-fang#roll-14mr3th
+  - id: b2mwls
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: HP Scaling
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/life-fang#roll-b2mwls
+  - id: ihn3m0
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: HP Scaling
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK +59% · STR +4 · DEX +7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/life-fang#roll-ihn3m0
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/life-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/life-fang
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/light-dagger
+  name: Light Dagger
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: jwr4km
+    tier: T11 +1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 605
+      unit: percent
+    - stat: DEX
+      amount: 82
+      unit: points
+    listed_stats: ATK +605% · DEX +82
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-jwr4km
+  - id: wf57y8
+    tier: T10
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 546
+      unit: percent
+    - stat: DEX
+      amount: 74
+      unit: points
+    listed_stats: ATK +546% · DEX +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-wf57y8
+  - id: mr18ve
+    tier: T8
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 428
+      unit: percent
+    - stat: DEX
+      amount: 58
+      unit: points
+    listed_stats: ATK +428% · DEX +58
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-mr18ve
+  - id: 1tcsny1
+    tier: T6
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 310
+      unit: percent
+    - stat: DEX
+      amount: 42
+      unit: points
+    listed_stats: ATK +310% · DEX +42
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-1tcsny1
+  - id: rkdq9h
+    tier: T4
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 192
+      unit: percent
+    - stat: DEX
+      amount: 26
+      unit: points
+    listed_stats: ATK +192% · DEX +26
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-rkdq9h
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 133
+      unit: percent
+    - stat: DEX
+      amount: 18
+      unit: points
+    listed_stats: ATK+133%, DEX+18
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-1may7kw
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: DEX
+      amount: 10
+      unit: points
+    listed_stats: ATK+74%, DEX+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-3hd0af
+  - id: 1eoj5ft
+    tier: T2
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 74
+      unit: percent
+    - stat: DEX
+      amount: 10
+      unit: points
+    listed_stats: ATK +74% · DEX +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-1eoj5ft
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK+37%, DEX+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-gvjfai
+  - id: 1jqu293
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 37
+      unit: percent
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK +37% · DEX +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger#roll-1jqu293
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/long-needle
+  name: Long Needle
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1w0lfu4
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Pierce Blade
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 50
+      unit: points
+    listed_stats: ATK +633% · STR +50
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle#roll-1w0lfu4
+  - id: 1dwb2pv
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Pierce Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle#roll-1dwb2pv
+  - id: 1r1ra88
+    tier: T3
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Pierce Blade
+    stats:
+    - stat: ATK
+      amount: 161
+      unit: percent
+    - stat: STR
+      amount: 13
+      unit: points
+    listed_stats: ATK +161% · STR +13
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle#roll-1r1ra88
+  - id: gdxcdt
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Pierce Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle#roll-gdxcdt
+  - id: iw0lri
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Pierce Blade★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle#roll-iw0lri
+  - id: 1dildxu
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Pierce Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: ATK +51% · STR +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle#roll-1dildxu
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/mana-erosion
+  name: Mana Erosion
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1qcmtfy
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: INT Scaling
+    stats:
+    - stat: ATK
+      amount: 745
+      unit: percent
+    - stat: STR
+      amount: 87
+      unit: points
+    - stat: DEX
+      amount: 50
+      unit: points
+    listed_stats: ATK +745% · STR +87 · DEX +50
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion#roll-1qcmtfy
+  - id: vtqxt7
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: INT Scaling
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion#roll-vtqxt7
+  - id: 1ad7slx
+    tier: T3
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: INT Scaling
+    stats:
+    - stat: ATK
+      amount: 189
+      unit: percent
+    - stat: STR
+      amount: 22
+      unit: points
+    - stat: DEX
+      amount: 13
+      unit: points
+    listed_stats: ATK +189% · STR +22 · DEX +13
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion#roll-1ad7slx
+  - id: 1uwhs71
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: INT Scaling
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion#roll-1uwhs71
+  - id: 1rssdiy
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: INT Scaling★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion#roll-1rssdiy
+  - id: 1hock82
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: INT Scaling
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +60% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion#roll-1hock82
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mana-erosion
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/mind-erosion
+  name: Mind Erosion
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: bv4jas
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Mana-Absorbing Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mind-erosion#roll-bv4jas
+  - id: 3fycy
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Mana-Absorbing Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mind-erosion#roll-3fycy
+  - id: 6d0njc
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Mana-Absorbing Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK +51% · DEX +7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mind-erosion#roll-6d0njc
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mind-erosion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/mind-erosion
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/north-warblade
+  name: North Warblade
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1mguc2r
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 69
+      unit: points
+    listed_stats: ATK +621% · STR +69
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-1mguc2r
+  - id: lry7ep
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 62
+      unit: points
+    listed_stats: ATK +562% · STR +62
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-lry7ep
+  - id: ea1oeb
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 56
+      unit: points
+    listed_stats: ATK +503% · STR +56
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-ea1oeb
+  - id: 1vglho7
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 43
+      unit: points
+    listed_stats: ATK +385% · STR +43
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-1vglho7
+  - id: tvggo9
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 36
+      unit: points
+    listed_stats: ATK +326% · STR +36
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-tvggo9
+  - id: 1f5fpfs
+    tier: T4
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 208
+      unit: percent
+    - stat: STR
+      amount: 23
+      unit: points
+    listed_stats: ATK +208% · STR +23
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-1f5fpfs
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK+90%, STR+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-3hd0af
+  - id: dclc7r
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +90% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-dclc7r
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK+45%, STR+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-gvjfai
+  - id: zlkjpe
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +45% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade#roll-zlkjpe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/north-warblade
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/obsessive-blade
+  name: Obsessive Blade
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 66sed6
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Extra Attack on Evade
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 50
+      unit: points
+    - stat: DEX
+      amount: 25
+      unit: points
+    listed_stats: ATK +633% · STR +50 · DEX +25
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/obsessive-blade#roll-66sed6
+  - id: 1j1ki6w
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Extra Attack on Evade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/obsessive-blade#roll-1j1ki6w
+  - id: xp5yfj
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Extra Attack on Evade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/obsessive-blade#roll-xp5yfj
+  - id: 1oanffv
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Extra Attack on Evade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 2
+      unit: points
+    listed_stats: ATK +51% · STR +4 · DEX +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/obsessive-blade#roll-1oanffv
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/obsessive-blade
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/obsessive-blade
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/plain-dagger
+  name: Plain Dagger
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: xud7gi
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 591
+      unit: percent
+    - stat: DEX
+      amount: 39
+      unit: points
+    listed_stats: ATK +591% · DEX +39
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-xud7gi
+  - id: anziw8
+    tier: T10
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 532
+      unit: percent
+    - stat: DEX
+      amount: 35
+      unit: points
+    listed_stats: ATK +532% · DEX +35
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-anziw8
+  - id: 1ce74kn
+    tier: T9
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 473
+      unit: percent
+    - stat: DEX
+      amount: 32
+      unit: points
+    listed_stats: ATK +473% · DEX +32
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-1ce74kn
+  - id: ve30ua
+    tier: T8
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 414
+      unit: percent
+    - stat: DEX
+      amount: 28
+      unit: points
+    listed_stats: ATK +414% · DEX +28
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-ve30ua
+  - id: 1v6jldh
+    tier: T7
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 355
+      unit: percent
+    - stat: DEX
+      amount: 24
+      unit: points
+    listed_stats: ATK +355% · DEX +24
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-1v6jldh
+  - id: 1uc6mhc
+    tier: T6
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 296
+      unit: percent
+    - stat: DEX
+      amount: 20
+      unit: points
+    listed_stats: ATK +296% · DEX +20
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-1uc6mhc
+  - id: hscd2b
+    tier: T5
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 237
+      unit: percent
+    - stat: DEX
+      amount: 16
+      unit: points
+    listed_stats: ATK +237% · DEX +16
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-hscd2b
+  - id: 17vkv50
+    tier: T4
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 178
+      unit: percent
+    - stat: DEX
+      amount: 12
+      unit: points
+    listed_stats: ATK +178% · DEX +12
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-17vkv50
+  - id: 1may7kw
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: DEX
+      amount: 8
+      unit: points
+    listed_stats: ATK+119%, DEX+8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-1may7kw
+  - id: 1sbauvf
+    tier: T3
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 119
+      unit: percent
+    - stat: DEX
+      amount: 8
+      unit: points
+    listed_stats: ATK +119% · DEX +8
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-1sbauvf
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK+60%, DEX+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-3hd0af
+  - id: 1h2253j
+    tier: T2
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 60
+      unit: percent
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +60% · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-1h2253j
+  - id: 277rdd
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 30
+      unit: percent
+    - stat: DEX
+      amount: 2
+      unit: points
+    listed_stats: ATK +30% · DEX +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger#roll-277rdd
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/rampart-shard
+  name: Rampart Shard
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1xpsrgr
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Defense Scaling
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: DEF
+      amount: 124
+      unit: points
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +633% · DEF +124 · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard#roll-1xpsrgr
+  - id: nku8eh
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Defense Scaling
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard#roll-nku8eh
+  - id: 1qbhzlm
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Defense Scaling
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard#roll-1qbhzlm
+  - id: 1ty5qbv
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Defense Scaling★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard#roll-1ty5qbv
+  - id: 1rn3217
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Defense Scaling
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: DEF
+      amount: 10
+      unit: points
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · DEF +10 · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard#roll-1rn3217
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/rampart-shard
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/resurgent-sword
+  name: Resurgent Sword
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: bc1zz6
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Rallyblade
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 74
+      unit: points
+    listed_stats: ATK +633% · STR +74
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/resurgent-sword#roll-bc1zz6
+  - id: 12lg8fv
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Rallyblade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/resurgent-sword#roll-12lg8fv
+  - id: cf6vv9
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Rallyblade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/resurgent-sword#roll-cf6vv9
+  - id: 1q3imk0
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Rallyblade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    listed_stats: ATK +51% · STR +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/resurgent-sword#roll-1q3imk0
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/resurgent-sword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/resurgent-sword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/returning-loop
+  name: Returning Loop
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1uwm8xx
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Boomerang
+    stats:
+    - stat: ATK
+      amount: 550
+      unit: percent
+    - stat: STR
+      amount: 33
+      unit: points
+    - stat: DEX
+      amount: 22
+      unit: points
+    listed_stats: ATK +550% · STR +33 · DEX +22
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-loop#roll-1uwm8xx
+  - id: 14xj9i9
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boomerang
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-loop#roll-14xj9i9
+  - id: 1d5pzou
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boomerang
+    stats:
+    - stat: ATK
+      amount: 50
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 2
+      unit: points
+    listed_stats: ATK +50% · STR +3 · DEX +2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-loop#roll-1d5pzou
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-loop
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-loop
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/returning-mark
+  name: Returning Mark
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1wmhy0v
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Shuriken
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    - stat: DEX
+      amount: 77
+      unit: points
+    listed_stats: ATK +649% · STR +44 · DEX +77
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark#roll-1wmhy0v
+  - id: 1eacevr
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Shuriken
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark#roll-1eacevr
+  - id: 13w1yhm
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Shuriken
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark#roll-13w1yhm
+  - id: 939kgi
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Shuriken
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK +59% · STR +4 · DEX +7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark#roll-939kgi
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/silver-dagger
+  name: Silver Dagger
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1fdt8kg
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: DEX
+      amount: 97
+      unit: points
+    listed_stats: ATK +621% · DEX +97
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-1fdt8kg
+  - id: faf2b6
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: DEX
+      amount: 87
+      unit: points
+    listed_stats: ATK +562% · DEX +87
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-faf2b6
+  - id: s1mr2h
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: DEX
+      amount: 78
+      unit: points
+    listed_stats: ATK +503% · DEX +78
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-s1mr2h
+  - id: dutikq
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: DEX
+      amount: 60
+      unit: points
+    listed_stats: ATK +385% · DEX +60
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-dutikq
+  - id: ezj6lo
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: DEX
+      amount: 51
+      unit: points
+    listed_stats: ATK +326% · DEX +51
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-ezj6lo
+  - id: l9zxo8
+    tier: T4
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 208
+      unit: percent
+    - stat: DEX
+      amount: 32
+      unit: points
+    listed_stats: ATK +208% · DEX +32
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-l9zxo8
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: DEX
+      amount: 14
+      unit: points
+    listed_stats: ATK+90%, DEX+14
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-3hd0af
+  - id: qak6nd
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: DEX
+      amount: 14
+      unit: points
+    listed_stats: ATK +90% · DEX +14
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-qak6nd
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK+45%, DEX+7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-gvjfai
+  - id: z3n6ya
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: DEX
+      amount: 7
+      unit: points
+    listed_stats: ATK +45% · DEX +7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger#roll-z3n6ya
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/silver-dagger
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/sleeping-giant
+  name: Sleeping Giant
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: xvald9
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Charged Greatsword
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 55
+      unit: points
+    listed_stats: ATK +649% · STR +55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sleeping-giant#roll-xvald9
+  - id: ql6zdo
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Charged Greatsword
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sleeping-giant#roll-ql6zdo
+  - id: 1bp043d
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Charged Greatsword
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sleeping-giant#roll-1bp043d
+  - id: 1sw89dc
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Charged Greatsword
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +59% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sleeping-giant#roll-1sw89dc
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sleeping-giant
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sleeping-giant
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/song-of-resonance
+  name: Song of Resonance
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1md8boa
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Crit Resonance
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 77
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +77 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/song-of-resonance#roll-1md8boa
+  - id: s1bygj
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Resonance
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/song-of-resonance#roll-s1bygj
+  - id: 1n2jt5h
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Crit Resonance
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/song-of-resonance#roll-1n2jt5h
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/song-of-resonance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/song-of-resonance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/soulpiercer
+  name: Soulpiercer
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: zw4uje
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Mana Seal
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 77
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +77 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/soulpiercer#roll-zw4uje
+  - id: 8t59pl
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Mana Seal
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/soulpiercer#roll-8t59pl
+  - id: 1mz6qaz
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Mana Seal
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +7 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/soulpiercer#roll-1mz6qaz
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/soulpiercer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/soulpiercer
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/sprint-trace
+  name: Sprint Trace
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1twwhlg
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Move Speed Strike
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 37
+      unit: points
+    - stat: DEX
+      amount: 37
+      unit: points
+    listed_stats: ATK +633% · STR +37 · DEX +37
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace#roll-1twwhlg
+  - id: dxstia
+    tier: T9
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Strike
+    stats:
+    - stat: ATK
+      amount: 515
+      unit: percent
+    - stat: STR
+      amount: 30
+      unit: points
+    - stat: DEX
+      amount: 30
+      unit: points
+    listed_stats: ATK +515% · STR +30 · DEX +30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace#roll-dxstia
+  - id: dq6nxq
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Strike
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace#roll-dq6nxq
+  - id: t43xwd
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Strike
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace#roll-t43xwd
+  - id: 1qv04sp
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Strike
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 3
+      unit: points
+    listed_stats: ATK +51% · STR +3 · DEX +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace#roll-1qv04sp
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sprint-trace
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/steel-longsword
+  name: Steel Longsword
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1mguc2r
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 69
+      unit: points
+    listed_stats: ATK +621% · STR +69
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-1mguc2r
+  - id: lry7ep
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 62
+      unit: points
+    listed_stats: ATK +562% · STR +62
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-lry7ep
+  - id: ea1oeb
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 56
+      unit: points
+    listed_stats: ATK +503% · STR +56
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-ea1oeb
+  - id: 1vglho7
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 43
+      unit: points
+    listed_stats: ATK +385% · STR +43
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-1vglho7
+  - id: tvggo9
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 36
+      unit: points
+    listed_stats: ATK +326% · STR +36
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-tvggo9
+  - id: 1f5fpfs
+    tier: T4
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 208
+      unit: percent
+    - stat: STR
+      amount: 23
+      unit: points
+    listed_stats: ATK +208% · STR +23
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-1f5fpfs
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK+90%, STR+10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-3hd0af
+  - id: dclc7r
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 10
+      unit: points
+    listed_stats: ATK +90% · STR +10
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-dclc7r
+  - id: zlkjpe
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +45% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword#roll-zlkjpe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/steel-longsword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/summoning-mark
+  name: Summoning Mark
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1540tb5
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Call of the Spirits
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 55
+      unit: points
+    listed_stats: ATK +649% · STR +55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/summoning-mark#roll-1540tb5
+  - id: 1ehau9b
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Call of the Spirits
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/summoning-mark#roll-1ehau9b
+  - id: pvjydx
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Call of the Spirits
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/summoning-mark#roll-pvjydx
+  - id: ms8ieu
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Call of the Spirits
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 5
+      unit: points
+    listed_stats: ATK +59% · STR +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/summoning-mark#roll-ms8ieu
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/summoning-mark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/summoning-mark
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/sun-fang
+  name: Sun Fang
+  kind: weapon
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1kdrcaa
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Boon Blade
+    stats:
+    - stat: ATK
+      amount: 633
+      unit: percent
+    - stat: STR
+      amount: 37
+      unit: points
+    - stat: DEX
+      amount: 37
+      unit: points
+    listed_stats: ATK +633% · STR +37 · DEX +37
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-1kdrcaa
+  - id: 14dw5i0
+    tier: T9
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Blade
+    stats:
+    - stat: ATK
+      amount: 515
+      unit: percent
+    - stat: STR
+      amount: 30
+      unit: points
+    - stat: DEX
+      amount: 30
+      unit: points
+    listed_stats: ATK +515% · STR +30 · DEX +30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-14dw5i0
+  - id: 1m3upel
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-1m3upel
+  - id: toxq9a
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-toxq9a
+  - id: ip0tqj
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Blade
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-ip0tqj
+  - id: 1nyadvg
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Blade★
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-1nyadvg
+  - id: 17kn5a1
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Boon Blade
+    stats:
+    - stat: ATK
+      amount: 51
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 3
+      unit: points
+    listed_stats: ATK +51% · STR +3 · DEX +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang#roll-17kn5a1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/sun-fang
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/threefold-light
+  name: Threefold Light
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 11ckshi
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Trinity
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    - stat: INT
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +44 · DEX +44 · INT +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/threefold-light#roll-11ckshi
+  - id: wpgh34
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Trinity
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/threefold-light#roll-wpgh34
+  - id: 1tiitec
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Trinity
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    - stat: INT
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +4 · DEX +4 · INT +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/threefold-light#roll-1tiitec
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/threefold-light
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/threefold-light
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/tidal-tempo
+  name: Tidal Tempo
+  kind: weapon
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 519cg1
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Move Speed Multi-hit
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 44
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    listed_stats: ATK +649% · STR +44 · DEX +44
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-519cg1
+  - id: syop1j
+    tier: T10
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Multi-hit
+    stats:
+    - stat: ATK
+      amount: 590
+      unit: percent
+    - stat: STR
+      amount: 40
+      unit: points
+    - stat: DEX
+      amount: 40
+      unit: points
+    listed_stats: ATK +590% · STR +40 · DEX +40
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-syop1j
+  - id: 1pogord
+    tier: T7
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Multi-hit
+    stats:
+    - stat: ATK
+      amount: 413
+      unit: percent
+    - stat: STR
+      amount: 28
+      unit: points
+    - stat: DEX
+      amount: 28
+      unit: points
+    listed_stats: ATK +413% · STR +28 · DEX +28
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-1pogord
+  - id: 10q1ngz
+    tier: T5
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Multi-hit
+    stats:
+    - stat: ATK
+      amount: 295
+      unit: percent
+    - stat: STR
+      amount: 20
+      unit: points
+    - stat: DEX
+      amount: 20
+      unit: points
+    listed_stats: ATK +295% · STR +20 · DEX +20
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-10q1ngz
+  - id: zhh4c6
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Multi-hit
+    stats:
+    - stat: ATK
+      amount: 177
+      unit: percent
+    - stat: STR
+      amount: 12
+      unit: points
+    - stat: DEX
+      amount: 12
+      unit: points
+    listed_stats: ATK +177% · STR +12 · DEX +12
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-zhh4c6
+  - id: eb5e2y
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Multi-hit
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-eb5e2y
+  - id: 1c0t3jb
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Move Speed Multi-hit
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 4
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: ATK +59% · STR +4 · DEX +4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo#roll-1c0t3jb
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/tidal-tempo
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/void-splitter
+  name: Void Splitter
+  kind: weapon
+  category: Axe
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: vdyjc7
+    tier: T11 +1
+    rarity: null
+    starred: false
+    highest_listed_card: true
+    effect_name: Giant Slayer
+    stats:
+    - stat: ATK
+      amount: 649
+      unit: percent
+    - stat: STR
+      amount: 99
+      unit: points
+    - stat: DEX
+      amount: 55
+      unit: points
+    listed_stats: ATK +649% · STR +99 · DEX +55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-vdyjc7
+  - id: 299d8t
+    tier: T10
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant Slayer
+    stats:
+    - stat: ATK
+      amount: 590
+      unit: percent
+    - stat: STR
+      amount: 90
+      unit: points
+    - stat: DEX
+      amount: 50
+      unit: points
+    listed_stats: ATK +590% · STR +90 · DEX +50
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-299d8t
+  - id: 1yp15jg
+    tier: T7
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant Slayer
+    stats:
+    - stat: ATK
+      amount: 413
+      unit: percent
+    - stat: STR
+      amount: 63
+      unit: points
+    - stat: DEX
+      amount: 35
+      unit: points
+    listed_stats: ATK +413% · STR +63 · DEX +35
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-1yp15jg
+  - id: q1ysmn
+    tier: T5
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant Slayer
+    stats:
+    - stat: ATK
+      amount: 295
+      unit: percent
+    - stat: STR
+      amount: 45
+      unit: points
+    - stat: DEX
+      amount: 25
+      unit: points
+    listed_stats: ATK +295% · STR +45 · DEX +25
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-q1ysmn
+  - id: 1gcpou1
+    tier: T3
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant Slayer
+    stats:
+    - stat: ATK
+      amount: 177
+      unit: percent
+    - stat: STR
+      amount: 27
+      unit: points
+    - stat: DEX
+      amount: 15
+      unit: points
+    listed_stats: ATK +177% · STR +27 · DEX +15
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-1gcpou1
+  - id: 1tkh0t8
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant Slayer
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-1tkh0t8
+  - id: 1vv5vlr
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: Giant Slayer
+    stats:
+    - stat: ATK
+      amount: 59
+      unit: percent
+    - stat: STR
+      amount: 9
+      unit: points
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: ATK +59% · STR +9 · DEX +5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter#roll-1vv5vlr
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-splitter
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: weapon/ward-greatsword
+  name: Ward Greatsword
+  kind: weapon
+  category: Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: xom28j
+    tier: T11 +1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 621
+      unit: percent
+    - stat: STR
+      amount: 41
+      unit: points
+    - stat: DEX
+      amount: 41
+      unit: points
+    listed_stats: ATK +621% · STR +41 · DEX +41
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-xom28j
+  - id: yjkiz0
+    tier: T10
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 562
+      unit: percent
+    - stat: STR
+      amount: 37
+      unit: points
+    - stat: DEX
+      amount: 37
+      unit: points
+    listed_stats: ATK +562% · STR +37 · DEX +37
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-yjkiz0
+  - id: 2fn5jd
+    tier: T9
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 503
+      unit: percent
+    - stat: STR
+      amount: 34
+      unit: points
+    - stat: DEX
+      amount: 34
+      unit: points
+    listed_stats: ATK +503% · STR +34 · DEX +34
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-2fn5jd
+  - id: 1pv55sr
+    tier: T7
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 385
+      unit: percent
+    - stat: STR
+      amount: 26
+      unit: points
+    - stat: DEX
+      amount: 26
+      unit: points
+    listed_stats: ATK +385% · STR +26 · DEX +26
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-1pv55sr
+  - id: g695vp
+    tier: T6
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 326
+      unit: percent
+    - stat: STR
+      amount: 22
+      unit: points
+    - stat: DEX
+      amount: 22
+      unit: points
+    listed_stats: ATK +326% · STR +22 · DEX +22
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-g695vp
+  - id: 1wuezem
+    tier: T4
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 208
+      unit: percent
+    - stat: STR
+      amount: 14
+      unit: points
+    - stat: DEX
+      amount: 14
+      unit: points
+    listed_stats: ATK +208% · STR +14 · DEX +14
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-1wuezem
+  - id: 3hd0af
+    tier: T2
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    - stat: DEX
+      amount: 6
+      unit: points
+    listed_stats: ATK+90%, STR+6, DEX+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-3hd0af
+  - id: 1u84e5d
+    tier: T2
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 90
+      unit: percent
+    - stat: STR
+      amount: 6
+      unit: points
+    - stat: DEX
+      amount: 6
+      unit: points
+    listed_stats: ATK +90% · STR +6 · DEX +6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-1u84e5d
+  - id: gvjfai
+    tier: T1
+    rarity: null
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 3
+      unit: points
+    listed_stats: ATK+45%, STR+3, DEX+3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-gvjfai
+  - id: pva3cu
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: false
+    effect_name: null
+    stats:
+    - stat: ATK
+      amount: 45
+      unit: percent
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 3
+      unit: points
+    listed_stats: ATK +45% · STR +3 · DEX +3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword#roll-pva3cu
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ward-greatsword
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []

@@ -1,0 +1,4645 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/absolute-strike
+  name: Absolute Strike
+  kind: boon
+  category: Legend
+  aliases: []
+  description: The card lists +70% Critical Damage.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/absolute-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/absolute-strike
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/absolute-strike
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/afterimage
+  name: Afterimage
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/afterimage#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/afterimage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/afterimage
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/agile-movement
+  name: Agile Movement
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/agile-movement#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/agile-movement
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/agile-movement
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/aoe-recovery
+  name: AoE Recovery
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/aoe-recovery#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/aoe-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/aoe-recovery
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/arcane-alchemy
+  name: Arcane Alchemy
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-alchemy#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-alchemy
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-alchemy
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/arcane-concentration
+  name: Arcane Concentration
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-concentration#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-concentration
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-concentration
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/arcane-source
+  name: Arcane Source
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-source#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-source
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-source
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/arcane-wellspring
+  name: Arcane Wellspring
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-wellspring#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-wellspring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/arcane-wellspring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/assault-stack
+  name: Assault Stack
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/assault-stack#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/assault-stack
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/assault-stack
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/attack-instinct
+  name: Attack Instinct
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/attack-instinct#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/attack-instinct
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/attack-instinct
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/barriers-rage
+  name: Barrier's Rage
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/barriers-rage#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/barriers-rage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/barriers-rage
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/battle-center
+  name: Battle Center
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battle-center#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battle-center
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battle-center
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/battle-shroud
+  name: Battle Shroud
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battle-shroud#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battle-shroud
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battle-shroud
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/battlefield-shatter
+  name: Battlefield Shatter
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battlefield-shatter#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battlefield-shatter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battlefield-shatter
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/battlefield-vampire
+  name: Battlefield Vampire
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battlefield-vampire#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battlefield-vampire
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/battlefield-vampire
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/blood-echo
+  name: Blood Echo
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-echo#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-echo
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/blood-pact
+  name: Blood Pact
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-pact#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-pact
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-pact
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/blood-resonance
+  name: Blood Resonance
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-resonance#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-resonance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blood-resonance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/bloodied-blade
+  name: Bloodied Blade
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/bloodied-blade#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/bloodied-blade
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/bloodied-blade
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/bloodtide-feast
+  name: Bloodtide Feast
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/bloodtide-feast#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/bloodtide-feast
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/bloodtide-feast
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/blue-barrier
+  name: Blue Barrier
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blue-barrier#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blue-barrier
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/blue-barrier
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/boiling-knuckles
+  name: Boiling Knuckles
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/boiling-knuckles#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/boiling-knuckles
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/boiling-knuckles
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/breakthrough
+  name: Breakthrough
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breakthrough#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breakthrough
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breakthrough
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/breath-of-life
+  name: Breath of Life
+  kind: boon
+  category: Epic
+  aliases: []
+  description: Regenerate 2% of max HP per turn before recovery limits.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breath-of-life#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breath-of-life
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - formula/healing-break-even
+  - mechanic/vital-drain-breath-of-life
+  - synergy/vital-drain-crit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/breathing-room
+  name: Breathing Room
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breathing-room#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breathing-room
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breathing-room
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/brief-courage
+  name: Brief Courage
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/brief-courage#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/brief-courage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/brief-courage
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/brief-valor
+  name: Brief Valor
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/brief-valor#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/brief-valor
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/brief-valor
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/burning-hand
+  name: Burning Hand
+  kind: boon
+  category: Epic
+  aliases: []
+  description: After using a Ring, +210% damage for the next weapon attack.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/burning-hand#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/burning-hand
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/burning-hand
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - mechanic/ring-activation
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/chain-blast
+  name: Chain Blast
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/clairvoyance
+  name: Clairvoyance
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/clairvoyance#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/clairvoyance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/clairvoyance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/cleverness
+  name: Cleverness
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/cleverness#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/cleverness
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/cleverness
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/consecutive-strike
+  name: Consecutive Strike
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/consecutive-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/consecutive-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/consecutive-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/crimson-wave
+  name: Crimson Wave
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crimson-wave#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crimson-wave
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crimson-wave
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/crit-chain
+  name: Crit Chain
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: On an eligible critical hit, 75% chance to attempt another attack. Follow-ups can trigger;
+    an in-game universal cap is unknown.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crit-chain#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crit-chain
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - build/dagger-crit
+  - formula/crit-chain
+  - mechanic/crit-chain
+  - synergy/broken-luck-crit-chain
+  - synergy/dagger-crit-chain
+  - term/critical-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/critical-strike
+  name: Critical Strike
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/critical-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/critical-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/critical-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/crushing-blow
+  name: Crushing Blow
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crushing-blow#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crushing-blow
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crushing-blow
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/dash-strike
+  name: Dash Strike
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/dash-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/dash-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/dash-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/deaths-wake
+  name: Death's Wake
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/deaths-wake#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/deaths-wake
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/deaths-wake
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/dense-slash
+  name: Dense Slash
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/dense-slash#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/dense-slash
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/dense-slash
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/destructive-instinct
+  name: Destructive Instinct
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/destructive-instinct#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/destructive-instinct
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/destructive-instinct
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids:
+  - mechanic/weapon-damage
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/devour-strike
+  name: Devour Strike
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/devour-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/devour-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/devour-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/divine-knowledge
+  name: Divine Knowledge
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/divine-knowledge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/divine-knowledge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/divine-knowledge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/doom-muscle
+  name: Doom Muscle
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/doom-muscle#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/doom-muscle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/doom-muscle
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/echo
+  name: Echo
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/echo-reclaim
+  name: Echo Reclaim
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo-reclaim#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo-reclaim
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo-reclaim
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/echo-thrust
+  name: Echo Thrust
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo-thrust#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo-thrust
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/echo-thrust
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/elite-hunt
+  name: Elite+ Hunt
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-hunt#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-hunt
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-hunt
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/elite-prep
+  name: Elite+ Prep
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-prep#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-prep
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-prep
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/elite-shield
+  name: Elite+ Shield
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-shield#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-shield
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/elite-shield
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/evasion-instinct
+  name: Evasion Instinct
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/evasion-instinct#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/evasion-instinct
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/evasion-instinct
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/exp-focus
+  name: EXP Focus
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/exp-focus#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/exp-focus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/exp-focus
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/exp-specialist
+  name: EXP Specialist
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/exp-specialist#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/exp-specialist
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/exp-specialist
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/explosive-strike
+  name: Explosive Strike
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/explosive-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/explosive-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/explosive-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/finisher-drain
+  name: Finisher Drain
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/finisher-drain#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/finisher-drain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/finisher-drain
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/finishing-transfer
+  name: Finishing Transfer
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/finishing-transfer#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/finishing-transfer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/finishing-transfer
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/first-strike
+  name: First Strike
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/first-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/first-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/first-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/flames-of-slaughter
+  name: Flames of Slaughter
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flames-of-slaughter#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flames-of-slaughter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flames-of-slaughter
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/flash-strike
+  name: Flash Strike
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flash-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flash-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flash-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/flowing-form
+  name: Flowing Form
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flowing-form#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flowing-form
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/flowing-form
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/footwork-sense
+  name: Footwork Sense
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/footwork-sense#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/footwork-sense
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/footwork-sense
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/fortified-dose
+  name: Fortified Dose
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/fortified-dose#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/fortified-dose
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/fortified-dose
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/fortify
+  name: Fortify
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/fortify#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/fortify
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/fortify
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/frontline-reset
+  name: Frontline Reset
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/frontline-reset#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/frontline-reset
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/frontline-reset
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/full-hands
+  name: Full Hands
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/full-hands#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/full-hands
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/full-hands
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/full-moon-vial
+  name: Full Moon Vial
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/full-moon-vial#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/full-moon-vial
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/full-moon-vial
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/gale
+  name: Gale
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/gale-dance
+  name: Gale Dance
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-dance#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-dance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-dance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/gale-footwork
+  name: Gale Footwork
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-footwork#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-footwork
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-footwork
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/gale-strike
+  name: Gale Strike
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gale-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/gear-collector
+  name: Gear Collector
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gear-collector#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gear-collector
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gear-collector
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/giant-slayer
+  name: Giant Slayer
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/giants-bulwark
+  name: Giant's Bulwark
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giants-bulwark#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giants-bulwark
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giants-bulwark
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/giants-vitality
+  name: Giant's Vitality
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giants-vitality#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giants-vitality
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giants-vitality
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/gold-mine-discovery
+  name: Gold Mine Discovery
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gold-mine-discovery#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gold-mine-discovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/gold-mine-discovery
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/golden-judgment
+  name: Golden Judgment
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/golden-judgment#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/golden-judgment
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/golden-judgment
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/golden-regen
+  name: Golden Regen
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/golden-regen#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/golden-regen
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/golden-regen
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/greed-footwork
+  name: Greed Footwork
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/greed-footwork#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/greed-footwork
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/greed-footwork
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/greeds-cure
+  name: Greed's Cure
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/greeds-cure#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/greeds-cure
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/greeds-cure
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/guardian-echo
+  name: Guardian Echo
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/guardian-echo#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/guardian-echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/guardian-echo
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/hawk-eye
+  name: Hawk Eye
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/hawk-eye#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/hawk-eye
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/hawk-eye
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/heated-fingertips
+  name: Heated Fingertips
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/heated-fingertips#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/heated-fingertips
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/heated-fingertips
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/heavy-strike
+  name: Heavy Strike
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/heavy-strike#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/heavy-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/heavy-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/high-tide-mana
+  name: High Tide Mana
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/high-tide-mana#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/high-tide-mana
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/high-tide-mana
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/horde-cleave
+  name: Horde Cleave
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/horde-cleave#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/horde-cleave
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/horde-cleave
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/illusion-arts
+  name: Illusion Arts
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/illusion-arts#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/illusion-arts
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/illusion-arts
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/immortal-body
+  name: Immortal Body
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/immortal-body#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/immortal-body
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/immortal-body
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/iron-constitution
+  name: Iron Constitution
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/iron-constitution#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/iron-constitution
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/iron-constitution
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/iron-will
+  name: Iron Will
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/iron-will#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/iron-will
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/iron-will
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/keen-breath
+  name: Keen Breath
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keen-breath#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keen-breath
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keen-breath
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/keen-sight
+  name: Keen Sight
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keen-sight#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keen-sight
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keen-sight
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/keep-momentum
+  name: Keep Momentum
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keep-momentum#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keep-momentum
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/keep-momentum
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/kill-rush
+  name: Kill Rush
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/kill-rush#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/kill-rush
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/kill-rush
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/kill-streak
+  name: Kill Streak
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/kill-streak#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/kill-streak
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/kill-streak
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/lady-luck
+  name: Lady Luck
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lady-luck#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lady-luck
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lady-luck
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/last-sip
+  name: Last Sip
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-sip#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-sip
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-sip
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/last-stand
+  name: Last Stand
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-stand#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-stand
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-stand
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/last-stand-fury
+  name: Last Stand Fury
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-stand-fury#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-stand-fury
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/last-stand-fury
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/life-exchange
+  name: Life Exchange
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/life-exchange#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/life-exchange
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/life-exchange
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/light-feet
+  name: Light Feet
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/light-feet#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/light-feet
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/light-feet
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/lightning-trail
+  name: Lightning Trail
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lightning-trail#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lightning-trail
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lightning-trail
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/loot-hunger
+  name: Loot Hunger
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/loot-hunger#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/loot-hunger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/loot-hunger
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/lucky-touch
+  name: Lucky Touch
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lucky-touch#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lucky-touch
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/lucky-touch
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-awakening
+  name: Mana Awakening
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-awakening#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-awakening
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-awakening
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-burst
+  name: Mana Burst
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-burst#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-burst
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-burst
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-circulation
+  name: Mana Circulation
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-circulation#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-circulation
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-circulation
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-devour
+  name: Mana Devour
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-devour#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-devour
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-devour
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-focus
+  name: Mana Focus
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-focus#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-focus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-focus
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-fullness
+  name: Mana Fullness
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-fullness#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-fullness
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-fullness
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-overload
+  name: Mana Overload
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-overload#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-overload
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-overload
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-resonance
+  name: Mana Resonance
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-resonance#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-resonance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-resonance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-shield
+  name: Mana Shield
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-shield#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-shield
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-shield
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-siphon
+  name: Mana Siphon
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-siphon#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-siphon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-siphon
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/mana-threshold
+  name: Mana Threshold
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-threshold#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-threshold
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/mana-threshold
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/minor-absorb
+  name: Minor Absorb
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/minor-absorb#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/minor-absorb
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/minor-absorb
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/named-weapon
+  name: Named Weapon
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/named-weapon#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/named-weapon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/named-weapon
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/nimble-feet
+  name: Nimble Feet
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/nimble-feet#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/nimble-feet
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/nimble-feet
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/one-shot-kill
+  name: One-Shot Kill
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/one-shot-kill#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/one-shot-kill
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/one-shot-kill
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/onslaught
+  name: Onslaught
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/onslaught#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/onslaught
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/onslaught
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/opening-smash
+  name: Opening Smash
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/overload-vent
+  name: Overload Vent
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/overload-vent#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/overload-vent
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/overload-vent
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/perfect-dose
+  name: Perfect Dose
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/perfect-dose#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/perfect-dose
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/perfect-dose
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/perfect-mana-ward
+  name: Perfect Mana Ward
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/perfect-mana-ward#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/perfect-mana-ward
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/perfect-mana-ward
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/petty-collection
+  name: Petty Collection
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/petty-collection#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/petty-collection
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/petty-collection
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/phantom-dance
+  name: Phantom Dance
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/phantom-dance#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/phantom-dance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/phantom-dance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/pickup-sprint
+  name: Pickup Sprint
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/pickup-sprint#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/pickup-sprint
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/pickup-sprint
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/potion-overcharge
+  name: Potion Overcharge
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/potion-overcharge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/potion-overcharge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/potion-overcharge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/precise-aim
+  name: Precise Aim
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/precise-aim#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/precise-aim
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/precise-aim
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/predatory-instinct
+  name: Predatory Instinct
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/predatory-instinct#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/predatory-instinct
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/predatory-instinct
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/prepared-feast
+  name: Prepared Feast
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/prepared-feast#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/prepared-feast
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/prepared-feast
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/prophets-wisdom
+  name: Prophet's Wisdom
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/prophets-wisdom#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/prophets-wisdom
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/prophets-wisdom
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/quick-collect
+  name: Quick Collect
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-collect#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-collect
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-collect
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/quick-feet
+  name: Quick Feet
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-feet#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-feet
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-feet
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/quick-learner
+  name: Quick Learner
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-learner#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-learner
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/quick-learner
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/reapers-eye
+  name: Reaper's Eye
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-eye#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-eye
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-eye
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/reapers-pulse
+  name: Reaper's Pulse
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-pulse#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-pulse
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-pulse
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/reapers-stack
+  name: Reaper's Stack
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: The card lists +2% Critical Damage for each kill.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-stack#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-stack
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reapers-stack
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/recovery-conversion
+  name: Recovery Conversion
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/recovery-conversion#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/recovery-conversion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/recovery-conversion
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/reflex-boost
+  name: Reflex Boost
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reflex-boost#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reflex-boost
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reflex-boost
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/relentless-edge
+  name: Relentless Edge
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-edge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-edge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-edge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/relentless-mark
+  name: Relentless Mark
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: A landed hit after the first against the same enemy adds +20% damage, up to +400%. Opening
+    hit starts at +0%.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - build/single-target-attrition
+  - synergy/stacks-durable-target
+  - term/landed-hit
+  - term/same-target
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/relentless-pressure
+  name: Relentless Pressure
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pressure#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pressure
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pressure
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/relentless-pursuit
+  name: Relentless Pursuit
+  kind: boon
+  category: Epic
+  aliases: []
+  description: Each landed weapon hit adds +3% Weapon Damage and +0.5 percentage points of crit chance,
+    up to 20 stacks, resetting after three turns out of combat.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pursuit#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pursuit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pursuit
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - term/landed-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/reserve-chamber
+  name: Reserve Chamber
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reserve-chamber#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reserve-chamber
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/reserve-chamber
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/resonance-absorption
+  name: Resonance Absorption
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-absorption#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-absorption
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-absorption
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/resonance-burst
+  name: Resonance Burst
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-burst#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-burst
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-burst
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/resonance-surge
+  name: Resonance Surge
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-surge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-surge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/resonance-surge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/ring-feedback
+  name: Ring Feedback
+  kind: boon
+  category: Magic
+  aliases: []
+  description: An eligible weapon hit reduces Ring cooldown by one turn.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-feedback#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-feedback
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - mechanic/ring-activation
+  - synergy/hit-ring-feedback
+  - term/landed-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/ring-lifesteal
+  name: Ring Lifesteal
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-lifesteal#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-lifesteal
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-lifesteal
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/ring-lifesteal-keystone
+  name: Ring Lifesteal
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-lifesteal-keystone#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-lifesteal-keystone
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-lifesteal-keystone
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/ring-overdrive
+  name: Ring Overdrive
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-overdrive#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-overdrive
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-overdrive
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/ring-sigil
+  name: Ring Sigil
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-sigil#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-sigil
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-sigil
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/ring-surge
+  name: Ring Surge
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-surge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-surge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-surge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/rupture-stance
+  name: Rupture Stance
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/rupture-stance#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/rupture-stance
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/rupture-stance
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/sages-insight
+  name: Sage's Insight
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sages-insight#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sages-insight
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sages-insight
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/settled-dose
+  name: Settled Dose
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/settled-dose#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/settled-dose
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/settled-dose
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/shadow-counter
+  name: Shadow Counter
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/shadow-counter#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/shadow-counter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/shadow-counter
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/sharp-eye
+  name: Sharp Eye
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sharp-eye#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sharp-eye
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sharp-eye
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/slaughter-flow
+  name: Slaughter Flow
+  kind: boon
+  category: Legend
+  aliases: []
+  description: A kill grants +16% Weapon Damage for ten turns; the Codex lists up to five stacks.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slaughter-flow#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slaughter-flow
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/9
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/slayers-poise
+  name: Slayer's Poise
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slayers-poise#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slayers-poise
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slayers-poise
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/slow-regen
+  name: Slow Regen
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slow-regen#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slow-regen
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/slow-regen
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/small-blast
+  name: Small Blast
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/small-blast#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/small-blast
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/small-blast
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/spare-change-heal
+  name: Spare Change Heal
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spare-change-heal#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spare-change-heal
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spare-change-heal
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/spirit-of-steel
+  name: Spirit of Steel
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spirit-of-steel#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spirit-of-steel
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spirit-of-steel
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/spoils-breath
+  name: Spoils Breath
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spoils-breath#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spoils-breath
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/spoils-breath
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/steady-breath
+  name: Steady Breath
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-breath#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-breath
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-breath
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/steady-hand
+  name: Steady Hand
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-hand#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-hand
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-hand
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/steady-recovery
+  name: Steady Recovery
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-recovery#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steady-recovery
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/steel-muscle
+  name: Steel Muscle
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steel-muscle#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steel-muscle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/steel-muscle
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/sturdy-muscles
+  name: Sturdy Muscles
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sturdy-muscles#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sturdy-muscles
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/sturdy-muscles
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/swift-footwork
+  name: Swift Footwork
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-footwork#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-footwork
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-footwork
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/swift-healing
+  name: Swift Healing
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-healing#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-healing
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-healing
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/swift-thrust
+  name: Swift Thrust
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-thrust#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-thrust
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/swift-thrust
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/table-of-plenty
+  name: Table of Plenty
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/table-of-plenty#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/table-of-plenty
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/table-of-plenty
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/thiefs-hand
+  name: Thief's Hand
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/thiefs-hand#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/thiefs-hand
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/thiefs-hand
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/third-smash
+  name: Third Smash
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/third-smash#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/third-smash
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/third-smash
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/titans-muscle
+  name: Titan's Muscle
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/titans-muscle#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/titans-muscle
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/titans-muscle
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/tough-body
+  name: Tough Body
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/tough-body#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/tough-body
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/tough-body
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/true-eye
+  name: True Eye
+  kind: boon
+  category: Legend
+  aliases: []
+  description: The card lists HIT +12%; don't assume a flat +12 percentage points of hit chance against
+    every enemy.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - term/accuracy
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/unbroken-flow
+  name: Unbroken Flow
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/unbroken-flow#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/unbroken-flow
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/unbroken-flow
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/undying-pulse
+  name: Undying Pulse
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/undying-pulse#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/undying-pulse
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/undying-pulse
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/unyielding-rampart
+  name: Unyielding Rampart
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/unyielding-rampart#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/unyielding-rampart
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/unyielding-rampart
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/veil-of-resolve
+  name: Veil of Resolve
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/veil-of-resolve#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/veil-of-resolve
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/veil-of-resolve
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/vital-drain
+  name: Vital Drain
+  kind: boon
+  category: Epic
+  aliases: []
+  description: Regain HP equal to 5% of eligible critical hit damage; actual healing cannot exceed missing
+    HP.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/vital-drain#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/vital-drain
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - formula/healing-break-even
+  - mechanic/vital-drain-breath-of-life
+  - synergy/vital-drain-crit
+  - term/critical-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/weak-point-analysis
+  name: Weak Point Analysis
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-point-analysis#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-point-analysis
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-point-analysis
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/weak-point-lock-on
+  name: Weak Point Lock-On
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-point-lock-on#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-point-lock-on
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-point-lock-on
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/weak-spot
+  name: Weak Spot
+  kind: boon
+  category: Epic
+  aliases: []
+  description: The card lists HIT +6%; the actual hit chance is target-dependent.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-spot#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-spot
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-spot
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - term/accuracy
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/weakness-study
+  name: Weakness Study
+  kind: boon
+  category: Keystone
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Keystone
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weakness-study#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weakness-study
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weakness-study
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/weakpoint-break
+  name: Weakpoint Break
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weakpoint-break#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weakpoint-break
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weakpoint-break
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/weight-of-gold
+  name: Weight of Gold
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weight-of-gold#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weight-of-gold
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weight-of-gold
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/wide-edge
+  name: Wide Edge
+  kind: boon
+  category: Common
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Common
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wide-edge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wide-edge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wide-edge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/wind-god
+  name: Wind God
+  kind: boon
+  category: Legend
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Legend
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wind-god#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wind-god
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wind-god
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/wind-veil
+  name: Wind Veil
+  kind: boon
+  category: Epic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Epic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wind-veil#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wind-veil
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/wind-veil
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: boon/winds-grace
+  name: Wind's Grace
+  kind: boon
+  category: Magic
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rarity: Magic
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/winds-grace#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/winds-grace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/winds-grace
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []

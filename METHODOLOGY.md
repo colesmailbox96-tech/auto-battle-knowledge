@@ -1,0 +1,18 @@
+# Methodology
+
+The public Codex is authoritative. The generator requires the catalog, Bestiary, mechanics and public relationship registry to agree on the underlying Codex revision and game version. The release manifest records each source URL and SHA-256. Release version, Codex data revision and Site deployment version are different identifiers.
+
+| Classification | Meaning |
+| --- | --- |
+| developer_documented | In-game Help, named item card, or Monster Compendium. A listed effect isn't proof that every target accepts it. |
+| direct_observation | Visible behavior or quantity in a scoped encounter or character panel. |
+| experimental_support | Matched or controlled comparisons support the particular conclusion. |
+| mathematical_inference | A deduction given explicitly stated inputs and assumptions; exact arithmetic isn't engine verification. |
+| unverified_hypothesis | A conjecture or candidate test, not a game rule. |
+| null | Source modality isn't specified, or the connection is documentary only. Do not read null as zero. |
+
+The ID is stable across exports. Game name, mode, tier, enhancement, grade, phase and floor limit where a value applies. A killing hit is not generally max HP. Only matched scope comparisons support ratios; an unknown global scaling rule stays unknown. Named catalog item summaries are original, sourced explanations; exact game cards remain at their linked pages. The companion intentionally omits game art, raw footage, private evidence, and bulk verbatim tooltip text.
+
+Relationships are first-class statements with subject and object IDs, a predicate, public source, and evidence. `related_reference` is a navigation edge, not a claim about cause. `multiplies` can have a narrow roll-specific condition. Stat and build recommendations depend on hit rate, target, mode, roll and combat duration.
+
+The model uses separate strike attempts and conditional crit chance. Crit Chain math assumes identical independent follow-ups; the selected cap is hypothetical. A seeded Monte Carlo check reproduces that model, not the game's engine. For retrieval methodology and bias controls see [the benchmark](research/README.md).

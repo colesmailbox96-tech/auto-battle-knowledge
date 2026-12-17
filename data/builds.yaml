@@ -1,0 +1,125 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build/counter-armor
+  name: Evasion counterattacks
+  kind: build
+  description: Counterattack Armor can reward evasion while reducing received damage. Compare exact rolls
+    and avoid assuming every incoming hit is eligible.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: General strategy archetype, not a verified universal ranking.
+  members:
+  - armor-item/mirrors-grace
+  - synergy/evade-counter
+  - term/evasion
+  limitations:
+  - Counter crit rules unknown
+  - Evasion is not guaranteed, especially against bosses
+  related_entity_ids:
+  - armor-item/mirrors-grace
+  - mechanic/crit-charge
+  - synergy/evade-counter
+  - term/evasion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build/dagger-crit
+  name: Dagger crit-chain build
+  kind: build
+  description: Favor landed hits and crit reliability alongside per-strike damage instead of comparing
+    only headline ATK.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    scope: General strategy archetype, not a verified universal ranking.
+  members:
+  - term/dagger
+  - boon/crit-chain
+  - formula/single-strike-expectation
+  - synergy/dagger-crit-chain
+  limitations:
+  - Extra attacks can miss
+  - One-target assumptions are not crowd damage
+  related_entity_ids:
+  - boon/crit-chain
+  - formula/single-strike-expectation
+  - synergy/dagger-crit-chain
+  - term/dagger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build/early-game-balanced
+  name: Early-game flexible setup
+  kind: build
+  description: 'Use accessible gear and fix the failure mode first: HP and defense for burst deaths, hit
+    rate for missed triggers, and class-specific damage stats after survival is adequate.'
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#start
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#start
+    scope: General strategy archetype, not a verified universal ranking.
+  members:
+  - term/accuracy
+  - term/strength
+  - term/dexterity
+  limitations:
+  - No universal stat split
+  - Available gear and encounter matter
+  related_entity_ids:
+  - term/accuracy
+  - term/dexterity
+  - term/strength
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build/long-fight-gold
+  name: Long-fight Golden Hunger build
+  kind: build
+  description: Use the Golden Hunger Luck multiplier alongside long-fight bonuses only when expected fights
+    last long enough and losing gold is acceptable.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: General strategy archetype, not a verified universal ranking.
+  members:
+  - weapon/golden-hunger
+  - synergy/golden-hunger-emperor
+  - formula/greed-eater
+  limitations:
+  - Attrition starts late
+  - Not necessarily best for quick fights or currency farming
+  related_entity_ids:
+  - formula/greed-eater
+  - synergy/golden-hunger-emperor
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: build/single-target-attrition
+  name: Sustained single-target hits
+  kind: build
+  description: Compare repeated-hit stack boons on a durable target separately from crowd and on-kill
+    setups.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    scope: General strategy archetype, not a verified universal ranking.
+  members:
+  - boon/relentless-mark
+  - synergy/stacks-durable-target
+  - term/accuracy
+  limitations:
+  - Switching targets changes stack benefit
+  - Target hit rate and fight length matter
+  related_entity_ids:
+  - boon/relentless-mark
+  - synergy/stacks-durable-target
+  - term/accuracy

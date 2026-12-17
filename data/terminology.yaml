@@ -1,0 +1,362 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/accuracy
+  name: Accuracy
+  kind: terminology
+  aliases:
+  - hit chance
+  - HIT
+  description: Chance to hit a chosen target; Character Info percentages use an ordinary Stone Plains
+    enemy benchmark.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: HIT rating is not a percentage; actual chance depends on target.
+  related_entity_ids:
+  - boon/true-eye
+  - boon/weak-spot
+  - build/early-game-balanced
+  - build/single-target-attrition
+  - formula/single-strike-expectation
+  - synergy/dagger-crit-chain
+  - term/multi-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/attrition
+  name: Attrition
+  kind: terminology
+  aliases: []
+  description: Emperor Armor's turn-dependent stacking Final Damage effect, capped at +300%; rate and
+    tier matter.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
+    scope: T1, T2 +1 and later cards list different stack rates.
+  related_entity_ids:
+  - armor-item/emperor-armor
+  - mechanic/crit-charge
+  - synergy/golden-hunger-emperor
+  - term/final-damage
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/break
+  name: Break
+  kind: terminology
+  aliases:
+  - Break gauge
+  description: Depleting a boss's Break gauge can stun it; named control effects and other triggers can
+    reduce the gauge.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+    scope: Example scoped to Vampire Lord Stage 3-5, Retreat ↑↑.
+  related_entity_ids:
+  - mechanic/ice-vortex
+  - mechanic/ring-activation
+  - mechanic/vampire-lord-healing
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/critical-hit
+  name: Critical Hit
+  kind: terminology
+  aliases:
+  - crit
+  - critical strike
+  description: A damage outcome of a landed attack that checks applicable crit chance and multiplier;
+    a miss cannot crit.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+    scope: Applies to eligible weapon hits; enemy overrides may apply.
+  related_entity_ids:
+  - armor-item/edged-iron-plate
+  - boon/crit-chain
+  - boon/vital-drain
+  - formula/single-strike-expectation
+  - mechanic/crit-chain
+  - mechanic/crit-lotto
+  - synergy/dagger-crit-charge
+  - synergy/vital-drain-crit
+  - term/multi-hit
+  - weapon/broken-luck
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/dagger
+  name: Dagger
+  kind: terminology
+  aliases:
+  - daggers
+  - two-hit dagger
+  description: Standard weapon class with two separately resolved strikes, at 45% Weapon Damage each;
+    native class guide lists +10% Crit Chance.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Standard action; individual weapons and Traits can change it.
+  related_entity_ids:
+  - build/dagger-crit
+  - synergy/dagger-crit-chain
+  - synergy/dagger-crit-charge
+  - term/multi-hit
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/dexterity
+  name: Dexterity
+  kind: terminology
+  aliases:
+  - DEX
+  description: A character attribute contributing to attack, critical performance and movement; weapon
+    weighting depends on the class and calibration.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    scope: The character panel reports multiple DEX outputs.
+  related_entity_ids:
+  - build/early-game-balanced
+  - mechanic/accuracy-evasion
+  - mechanic/weapon-damage
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/echo
+  name: Echo
+  kind: terminology
+  aliases:
+  - Echoes
+  description: Floor-clear currency for mode-specific exchange or infusion; Deep+ awards Potent Echoes.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+    scope: Deep, Deep+ and Endless use different costs and rules.
+  related_entity_ids:
+  - mechanic/deep-and-deep-plus
+  - mechanic/endless-dungeon
+  - mechanic/enemy-hp-scaling
+  - mechanic/gear-recovery
+  - mechanic/gear-tier-affixes
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/elite-plus
+  name: Elite+
+  kind: terminology
+  aliases:
+  - elite plus
+  description: For gear and boon effects, Mutated, Elite, Super Elite and Boss targets are included.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+    scope: Does not establish a shared stats scaler or Trait eligibility.
+  related_entity_ids:
+  - mechanic/enemy-hp-scaling
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/evasion
+  name: Evasion
+  kind: terminology
+  aliases:
+  - EVA
+  - evade
+  description: Avoidance of an eligible incoming hit. Certain gear reacts to an evade.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Listed caps depend on dungeon mode; exact odds depend on attacker.
+  related_entity_ids:
+  - armor-item/mirrors-grace
+  - build/counter-armor
+  - mechanic/broken-luck
+  - mechanic/counterattack-armor
+  - mechanic/crit-chain
+  - mechanic/endless-dungeon
+  - mechanic/vital-drain-breath-of-life
+  - synergy/evade-counter
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/final-damage
+  name: Final Damage
+  kind: terminology
+  aliases:
+  - final damage multiplier
+  description: A named damage adjustment distinct from Weapon ATK; do not assume all similarly named effects
+    stack in the same order.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    scope: Weapon HUD labels and named gear modifiers.
+  related_entity_ids:
+  - mechanic/golden-hunger
+  - synergy/golden-hunger-emperor
+  - term/attrition
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/gear-tier
+  name: Gear tier
+  kind: terminology
+  aliases:
+  - tier
+  - T level
+  description: The gear level category, distinct from rarity, enhancement and starred affixes.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+    scope: Highest listed tier is not necessarily the true maximum.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/iron-shell
+  name: Iron Shell
+  kind: terminology
+  aliases:
+  - crit resistance
+  description: An enemy modifier which can reduce chance of weapon critical hits, including a normally
+    forced Broken Luck crit.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: Recorded with eligible Iron Shell variant; amount unknown.
+  related_entity_ids:
+  - mechanic/broken-luck
+  - synergy/broken-luck-crit-chain
+  - weapon/broken-luck
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/landed-hit
+  name: Landed hit
+  kind: terminology
+  aliases:
+  - on-hit
+  description: An attempted strike that passes its hit roll. Some boon stacks require landed hits rather
+    than attempts.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/15
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/15
+    scope: Read each effect's trigger.
+  related_entity_ids:
+  - boon/relentless-mark
+  - boon/relentless-pursuit
+  - boon/ring-feedback
+  - synergy/hit-ring-feedback
+  - synergy/stacks-durable-target
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/luck
+  name: Luck
+  kind: terminology
+  aliases:
+  - Greed Eater Luck
+  description: Greed Eater’s capped resource for Golden Hunger; raises final damage on listed tiers.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Here specifically Golden Hunger's card's Luck effect.
+  related_entity_ids:
+  - synergy/golden-hunger-emperor
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/measurement-scope
+  name: Encounter scope
+  kind: terminology
+  aliases: []
+  description: Mode, stage, floor, exact enemy, grade and awakening are qualifiers on values, not interchangeable
+    descriptions.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Do not use a Deep+ figure as an ordinary-mode stat.
+  related_entity_ids:
+  - mechanic/elite-plus
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/multi-hit
+  name: Multi-hit attack
+  kind: terminology
+  aliases:
+  - multi-strike
+  description: An attack action with more than one strike attempt; qualifying triggers can happen on separate
+    strikes.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Standard Dagger strikes; specific Trait or skill exceptions exist.
+  related_entity_ids:
+  - mechanic/accuracy-evasion
+  - mechanic/crit-charge
+  - synergy/hit-ring-feedback
+  - synergy/stacks-durable-target
+  - term/accuracy
+  - term/critical-hit
+  - term/dagger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/same-target
+  name: Same target
+  kind: terminology
+  aliases: []
+  description: Repeated landed hits on one opponent. Important for bonuses that reset when switching targets.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: Relentless Mark-specific trigger context.
+  related_entity_ids:
+  - boon/relentless-mark
+  - synergy/stacks-durable-target
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/stalwart
+  name: Stalwart
+  kind: terminology
+  aliases:
+  - per-hit cap
+  description: Enemy modifier that sets a per-hit damage cap. The cap is not the enemy's max HP.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Matched standard Path of Elite+ Sticky Slimes; exact cap fraction unknown.
+  related_entity_ids:
+  - enemy/sticky-slime
+  - formula/matched-stalwart-ratio
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: term/strength
+  name: Strength
+  kind: terminology
+  aliases:
+  - STR
+  description: An attack coefficient input; Dagger and calibrated Broken Luck panel formulas differ in
+    relative STR/DEX weighting.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    scope: Applies to named panel calibrations, not total damage dealt.
+  related_entity_ids:
+  - build/early-game-balanced
+  - weapon/golden-hunger

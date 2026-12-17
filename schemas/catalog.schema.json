@@ -1,0 +1,239 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Auto-Battle Codex knowledge catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "release_version",
+    "canonical_site",
+    "codex_revision",
+    "game_version",
+    "last_verified",
+    "entities",
+    "relationships",
+    "sources",
+    "hypotheses"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "canonical_site": {
+      "const": "https://auto-battle-codex.beautifulend535.chatgpt.site/"
+    },
+    "codex_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "game_version": {
+      "type": "string",
+      "minLength": 3
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    },
+    "sources": {
+      "type": "object",
+      "required": [
+        "catalog.json",
+        "bestiary.json",
+        "mechanics.json",
+        "knowledge.json"
+      ],
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "url",
+          "sha256"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "entities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/entity"
+      }
+    },
+    "relationships": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/edge"
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "claim",
+          "status",
+          "limits"
+        ],
+        "properties": {
+          "status": {
+            "const": "unverified_hypothesis"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*/[a-z0-9][a-z0-9-]*$"
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "classification",
+        "citation_url",
+        "scope"
+      ],
+      "properties": {
+        "classification": {
+          "enum": [
+            null,
+            "developer_documented",
+            "direct_observation",
+            "experimental_support",
+            "mathematical_inference",
+            "unverified_hypothesis"
+          ]
+        },
+        "citation_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "upstream_class": {
+          "type": "string"
+        }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "canonical_url",
+        "evidence",
+        "related_entity_ids",
+        "game_version",
+        "last_verified"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "weapon",
+            "armor",
+            "ring",
+            "boon",
+            "trait",
+            "monster",
+            "summon",
+            "boss",
+            "stage",
+            "mechanic",
+            "formula",
+            "synergy",
+            "build",
+            "terminology"
+          ]
+        },
+        "canonical_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "related_entity_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "game_version": {
+          "type": "string"
+        },
+        "last_verified": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "id",
+        "subject",
+        "predicate",
+        "object",
+        "evidence"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "subject": {
+          "$ref": "#/$defs/id"
+        },
+        "object": {
+          "$ref": "#/$defs/id"
+        },
+        "predicate": {
+          "enum": [
+            "scales_with",
+            "multiplies",
+            "triggers_on",
+            "synergizes_with",
+            "counteracts",
+            "requires",
+            "applies_to",
+            "observed_in",
+            "listed_in",
+            "derived_from",
+            "implements",
+            "related_reference"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "qualifiers": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

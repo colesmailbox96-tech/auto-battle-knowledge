@@ -1,0 +1,287 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-1
+  name: 1-1 · Plains
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 1-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/imp
+  - enemy/skeleton-archer
+  - enemy/sticky-slime
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-2
+  name: 1-2 · Valley
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 1-2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/imp
+  - enemy/skeleton-archer
+  - enemy/sticky-slime
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-3a
+  name: 1-3A · Trap Den
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 1-3a
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/imp
+  - enemy/sticky-slime
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/1-5
+  name: 1-5
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 1-5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/imp
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/2-3a
+  name: 2-3A · Misty Flood
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 2-3a
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/anaconda
+  - enemy/leech
+  - enemy/pixie
+  - enemy/red-goblin
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-1
+  name: 3-1 · Cursed Floor
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 3-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/ancient-lizard
+  - enemy/scorpion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-2
+  name: 3-2 · Trap Ruins
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 3-2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/ancient-lizard
+  - enemy/scorpion
+  - enemy/venomous-skeleton
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-4a
+  name: 3-4A · Cursed Gauntlet
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 3-4a
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/rot-mage
+  - enemy/scorpion
+  - enemy/venomous-skeleton
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/3-5
+  name: 3-5 · Zone 3 Boss
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - 3-5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/ancient-lizard
+  - enemy/magic-imp
+  - enemy/mummy
+  - enemy/rot-mage
+  - enemy/scorpion
+  - enemy/vampire-lord
+  - enemy/vampire-lords-bats
+  - enemy/venomous-skeleton
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/area-1
+  name: Area 1 boss
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - area-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/area-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/area-1
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/goblin-king
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/area-2
+  name: Area 2 boss
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - area-2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/area-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/area-2
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/orc-chieftain
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/boss-run
+  name: Boss Run
+  kind: stage
+  category: Stages and modes
+  aliases:
+  - boss-run
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/boss-run
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/boss-run
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/goblin-king
+  - enemy/orc-chieftain
+  - enemy/red-goblin
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/zone-1
+  name: Zone 1 · Stone Plains (Compendium)
+  kind: stage
+  category: Official zone rosters
+  aliases:
+  - zone-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-1
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-1
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/dark-mage
+  - enemy/gargoyle
+  - enemy/goblin-king
+  - enemy/imp
+  - enemy/orc-warrior
+  - enemy/skeleton-archer
+  - enemy/sticky-slime
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/zone-2
+  name: Zone 2 · Verdant Marsh (Compendium)
+  kind: stage
+  category: Official zone rosters
+  aliases:
+  - zone-2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-2
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-2
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/anaconda
+  - enemy/forest-orc
+  - enemy/leech
+  - enemy/orc-chieftain
+  - enemy/pixie
+  - enemy/red-goblin
+  - enemy/tree-spirit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: stage/zone-3
+  name: Zone 3 · Desert Tomb (Compendium)
+  kind: stage
+  category: Official zone rosters
+  aliases:
+  - zone-3
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-3
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-3
+    scope: Zone roster, stage or mode identifier; not a claim about all floors.
+    upstream_class: stage_index
+  related_entity_ids:
+  - enemy/ancient-lizard
+  - enemy/magic-imp
+  - enemy/mummy
+  - enemy/rot-mage
+  - enemy/scorpion
+  - enemy/vampire-lord
+  - enemy/venomous-skeleton

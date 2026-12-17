@@ -1,0 +1,1471 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/amber-ring
+  name: Amber Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1zynop
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Amber
+    stats:
+    - stat: MDEF
+      amount: 4
+      unit: points
+    - stat: HP
+      amount: 30
+      unit: points
+    listed_stats: MDEF+4 HP+30
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/amber-ring#roll-1zynop
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/amber-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/amber-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/amethyst-ring
+  name: Amethyst Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 175yigf
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Amethyst
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: MP
+      amount: 12
+      unit: points
+    - stat: INT
+      amount: 4
+      unit: points
+    listed_stats: MDEF+7 MP+12 INT+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/amethyst-ring#roll-175yigf
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/amethyst-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/amethyst-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/blast-ring
+  name: Blast Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 17rsju4
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: Blast
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: INT
+      amount: 3
+      unit: points
+    listed_stats: MDEF+5 INT+3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blast-ring#roll-17rsju4
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blast-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blast-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/blinding-poison-ring
+  name: Blinding Poison Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: c68euh
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Blinding Poison Coating
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 6
+      unit: points
+    listed_stats: MDEF+7 DEX+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blinding-poison-ring#roll-c68euh
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blinding-poison-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blinding-poison-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/deadly-poison-ring
+  name: Deadly Poison Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: ge3s6j
+    tier: T11 +1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Deadly Poison Coating
+    stats:
+    - stat: MDEF
+      amount: 99
+      unit: points
+    - stat: DEX
+      amount: 66
+      unit: points
+    listed_stats: MDEF+99 DEX+66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/deadly-poison-ring#roll-ge3s6j
+  - id: 8a6d9f
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: false
+    effect_name: Deadly Poison Coating
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: DEX
+      amount: 6
+      unit: points
+    listed_stats: MDEF+9 DEX+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/deadly-poison-ring#roll-8a6d9f
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/deadly-poison-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/deadly-poison-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/devastation-ring
+  name: Devastation Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1y8nkzz
+    tier: T11 +1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Devastation
+    stats:
+    - stat: MDEF
+      amount: 99
+      unit: points
+    - stat: INT
+      amount: 66
+      unit: points
+    listed_stats: MDEF+99 INT+66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/devastation-ring#roll-1y8nkzz
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/devastation-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/devastation-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/earthstone-ring
+  name: Earthstone Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: hn0eh7
+    tier: T10
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Earthstone
+    stats:
+    - stat: DEF
+      amount: 80
+      unit: points
+    - stat: MDEF
+      amount: 80
+      unit: points
+    listed_stats: DEF+80 MDEF+80
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/earthstone-ring#roll-hn0eh7
+  - id: 1j4ud5v
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: false
+    effect_name: Earthstone
+    stats:
+    - stat: DEF
+      amount: 4
+      unit: points
+    - stat: MDEF
+      amount: 4
+      unit: points
+    listed_stats: DEF+4 MDEF+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/earthstone-ring#roll-1j4ud5v
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/earthstone-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/earthstone-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/empower-ring
+  name: Empower Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: ckv1d9
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Empower
+    stats:
+    - stat: MDEF
+      amount: 4
+      unit: points
+    - stat: STR
+      amount: 2
+      unit: points
+    listed_stats: MDEF+4 STR+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/empower-ring#roll-ckv1d9
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/empower-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/empower-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/fire-ice-ring
+  name: Fire-Ice Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: f7a5dd
+    tier: T11 +1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Fire-Ice Ring
+    stats:
+    - stat: MDEF
+      amount: 99
+      unit: points
+    - stat: INT
+      amount: 66
+      unit: points
+    listed_stats: MDEF+99 INT+66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fire-ice-ring#roll-f7a5dd
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fire-ice-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fire-ice-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/fire-ring
+  name: Fire Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: xg0h9y
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Fire Wave
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: INT
+      amount: 6
+      unit: points
+    listed_stats: MDEF+7 INT+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fire-ring#roll-xg0h9y
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fire-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fire-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/fireball-ring
+  name: Fireball Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: u3dccf
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Fireball
+    stats:
+    - stat: MDEF
+      amount: 4
+      unit: points
+    - stat: INT
+      amount: 2
+      unit: points
+    listed_stats: MDEF+4 INT+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fireball-ring#roll-u3dccf
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fireball-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/fireball-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/frostbolt-ring
+  name: Frostbolt Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 69odvk
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Frostbolt
+    stats:
+    - stat: MDEF
+      amount: 89
+      unit: points
+    - stat: INT
+      amount: 45
+      unit: points
+    listed_stats: MDEF+89 INT+45
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/frostbolt-ring#roll-69odvk
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/frostbolt-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/frostbolt-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/haste-ring
+  name: Haste Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1kglry6
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Haste
+    stats:
+    - stat: MDEF
+      amount: 89
+      unit: points
+    - stat: DEX
+      amount: 45
+      unit: points
+    listed_stats: MDEF+89 DEX+45
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/haste-ring#roll-1kglry6
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/haste-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/haste-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/heal-ring
+  name: Heal Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1ofkxw1
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: Heal
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: INT
+      amount: 2
+      unit: points
+    listed_stats: MDEF+5 INT+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/heal-ring#roll-1ofkxw1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/heal-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/heal-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/healing-spirit-ring
+  name: Healing Spirit Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1w12ycb
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Healing Spirit
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 5
+      unit: points
+    listed_stats: MDEF+9 INT+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/healing-spirit-ring#roll-1w12ycb
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/healing-spirit-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/healing-spirit-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/hydra-ring
+  name: Hydra Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 83in15
+    tier: T11 +1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Hydra
+    stats:
+    - stat: MDEF
+      amount: 99
+      unit: points
+    - stat: INT
+      amount: 66
+      unit: points
+    listed_stats: MDEF+99 INT+66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/hydra-ring#roll-83in15
+  - id: 1ev1675
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: false
+    effect_name: Hydra
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 6
+      unit: points
+    listed_stats: MDEF+9 INT+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/hydra-ring#roll-1ev1675
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/hydra-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/hydra-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/ice-spirit-ring
+  name: Ice Spirit Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 12j5o6h
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Ice Spirit
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 6
+      unit: points
+    listed_stats: MDEF+9 INT+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ice-spirit-ring#roll-12j5o6h
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ice-spirit-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ice-spirit-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/iron-wall-ring
+  name: Iron Wall Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 199b6pu
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: Iron Wall
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: STR
+      amount: 3
+      unit: points
+    listed_stats: MDEF+5 STR+3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/iron-wall-ring#roll-199b6pu
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/iron-wall-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/iron-wall-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/jade-ring
+  name: Jade Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1cdor1b
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: Jade
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: STR
+      amount: 3
+      unit: points
+    - stat: DEX
+      amount: 3
+      unit: points
+    listed_stats: MDEF+5 STR+3 DEX+3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/jade-ring#roll-1cdor1b
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/jade-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/jade-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/leap-sigil
+  name: Leap Sigil
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: vgjha8
+    tier: T11 +1
+    rarity: Unique
+    starred: false
+    highest_listed_card: true
+    effect_name: Leap Shockwave
+    stats:
+    - stat: MDEF
+      amount: 110
+      unit: points
+    - stat: DEX
+      amount: 44
+      unit: points
+    - stat: INT
+      amount: 77
+      unit: points
+    listed_stats: MDEF+110 DEX+44 INT+77
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/leap-sigil#roll-vgjha8
+  - id: gr1a7b
+    tier: T4
+    rarity: Unique
+    starred: false
+    highest_listed_card: false
+    effect_name: Leap Shockwave
+    stats:
+    - stat: MDEF
+      amount: 40
+      unit: points
+    - stat: DEX
+      amount: 16
+      unit: points
+    - stat: INT
+      amount: 28
+      unit: points
+    listed_stats: MDEF+40 DEX+16 INT+28
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/leap-sigil#roll-gr1a7b
+  - id: 7v57av
+    tier: T1
+    rarity: Unique
+    starred: false
+    highest_listed_card: false
+    effect_name: Leap Shockwave
+    stats:
+    - stat: MDEF
+      amount: 10
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    - stat: INT
+      amount: 7
+      unit: points
+    listed_stats: MDEF+10 DEX+4 INT+7
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/leap-sigil#roll-7v57av
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/leap-sigil
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/leap-sigil
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/lightning-ring
+  name: Lightning Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: n4wl7j
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: Lightning Spear
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: INT
+      amount: 3
+      unit: points
+    listed_stats: MDEF+5 INT+3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/lightning-ring#roll-n4wl7j
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/lightning-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/lightning-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/magic-missile-ring
+  name: Magic Missile Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1rvjygk
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Magic Missile
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: INT
+      amount: 4
+      unit: points
+    listed_stats: MDEF+7 INT+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/magic-missile-ring#roll-1rvjygk
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/magic-missile-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/magic-missile-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/moonstone-ring
+  name: Moonstone Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1oa8807
+    tier: T11 +1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Moonstone
+    stats:
+    - stat: MDEF
+      amount: 99
+      unit: points
+    - stat: MP
+      amount: 198
+      unit: points
+    - stat: INT
+      amount: 55
+      unit: points
+    listed_stats: MDEF+99 MP+198 INT+55
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/moonstone-ring#roll-1oa8807
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/moonstone-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/moonstone-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/obsidian-ring
+  name: Obsidian Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: kf0ztx
+    tier: T1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: Obsidian
+    stats:
+    - stat: ATK
+      amount: 6
+      unit: percent
+    - stat: MDEF
+      amount: 4
+      unit: points
+    - stat: STR
+      amount: 2
+      unit: points
+    listed_stats: ATK+6% MDEF+4 STR+2
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/obsidian-ring#roll-kf0ztx
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/obsidian-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/obsidian-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/overheat-core
+  name: Overheat Core
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1tlsrn4
+    tier: T11 +1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Heat Core
+    stats:
+    - stat: MDEF
+      amount: 99
+      unit: points
+    - stat: INT
+      amount: 66
+      unit: points
+    listed_stats: MDEF+99 INT+66
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overheat-core#roll-1tlsrn4
+  - id: 1px2qxk
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: false
+    effect_name: Heat Core
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 6
+      unit: points
+    listed_stats: MDEF+9 INT+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overheat-core#roll-1px2qxk
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overheat-core
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overheat-core
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/prism-ring
+  name: Prism Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1a2fppb
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: Prism
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: INT
+      amount: 5
+      unit: points
+    listed_stats: MDEF+5 INT+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/prism-ring#roll-1a2fppb
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/prism-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/prism-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/rage-ring
+  name: Rage Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: rulc4m
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Rage
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: STR
+      amount: 4
+      unit: points
+    listed_stats: MDEF+7 STR+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rage-ring#roll-rulc4m
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rage-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rage-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/rainbow-stone-ring
+  name: Rainbow Stone Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1r1ytms
+    tier: T1
+    rarity: Magic
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: MDEF
+      amount: 5
+      unit: points
+    - stat: HP
+      amount: 23
+      unit: points
+    - stat: MP
+      amount: 16
+      unit: points
+    listed_stats: MDEF+5 HP+23 MP+16
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rainbow-stone-ring#roll-1r1ytms
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rainbow-stone-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rainbow-stone-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/rebirth-ring
+  name: Rebirth Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: h652x8
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Rebirth
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 5
+      unit: points
+    listed_stats: MDEF+9 INT+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rebirth-ring#roll-h652x8
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rebirth-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/rebirth-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/regeneration-ring
+  name: Regeneration Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: afex5t
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Regeneration
+    stats:
+    - stat: MDEF
+      amount: 95
+      unit: points
+    - stat: INT
+      amount: 41
+      unit: points
+    listed_stats: MDEF+95 INT+41
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/regeneration-ring#roll-afex5t
+  - id: uxvdsr
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Regeneration
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: INT
+      amount: 3
+      unit: points
+    listed_stats: MDEF+7 INT+3
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/regeneration-ring#roll-uxvdsr
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/regeneration-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/regeneration-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/ring-of-chaos
+  name: Ring of Chaos
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: e2ra3z
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Chaos Storm
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: INT
+      amount: 5
+      unit: points
+    listed_stats: MDEF+7 INT+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-chaos#roll-e2ra3z
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-chaos
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-chaos
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/ring-of-twin-strike
+  name: Ring of Twin Strike
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: t9udy
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Twin Strike
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 5
+      unit: points
+    listed_stats: MDEF+9 INT+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-twin-strike#roll-t9udy
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-twin-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-twin-strike
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/ruby-ring
+  name: Ruby Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: ppek9j
+    tier: T11 +1
+    rarity: Common
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: MDEF
+      amount: 89
+      unit: points
+    - stat: STR
+      amount: 89
+      unit: points
+    listed_stats: MDEF+89 STR+89
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ruby-ring#roll-ppek9j
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ruby-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ruby-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/sapphire-ring
+  name: Sapphire Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1bsyan0
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Sapphire
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: INT
+      amount: 5
+      unit: points
+    listed_stats: MDEF+7 INT+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/sapphire-ring#roll-1bsyan0
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/sapphire-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/sapphire-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/shieldstone-ring
+  name: Shieldstone Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1bdmh09
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: null
+    stats:
+    - stat: DEF
+      amount: 6
+      unit: points
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: HP
+      amount: 27
+      unit: points
+    listed_stats: DEF+6 MDEF+9 HP+27
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/shieldstone-ring#roll-1bdmh09
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/shieldstone-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/shieldstone-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/skystone-ring
+  name: Skystone Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: xgbi70
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Skystone
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 5
+      unit: points
+    listed_stats: MDEF+7 DEX+5
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/skystone-ring#roll-xgbi70
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/skystone-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/skystone-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/swiftness-ring
+  name: Swiftness Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 1m6mrz3
+    tier: T1
+    rarity: Rare
+    starred: false
+    highest_listed_card: true
+    effect_name: Swiftness
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: DEX
+      amount: 4
+      unit: points
+    listed_stats: MDEF+7 DEX+4
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/swiftness-ring#roll-1m6mrz3
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/swiftness-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/swiftness-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/typhoon-ring
+  name: Typhoon Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: yg3jzx
+    tier: T11 +1
+    rarity: Epic
+    starred: false
+    highest_listed_card: true
+    effect_name: Typhoon
+    stats:
+    - stat: MDEF
+      amount: 95
+      unit: points
+    - stat: INT
+      amount: 81
+      unit: points
+    listed_stats: MDEF+95 INT+81
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/typhoon-ring#roll-yg3jzx
+  - id: ncstka
+    tier: T1
+    rarity: Epic
+    starred: false
+    highest_listed_card: false
+    effect_name: Typhoon
+    stats:
+    - stat: MDEF
+      amount: 7
+      unit: points
+    - stat: INT
+      amount: 6
+      unit: points
+    listed_stats: MDEF+7 INT+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/typhoon-ring#roll-ncstka
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/typhoon-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/typhoon-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: ring/wave-ring
+  name: Wave Ring
+  kind: ring
+  category: Ring
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: 17fi14v
+    tier: T9
+    rarity: Legend
+    starred: false
+    highest_listed_card: true
+    effect_name: Wave Line
+    stats:
+    - stat: MDEF
+      amount: 81
+      unit: points
+    - stat: INT
+      amount: 54
+      unit: points
+    listed_stats: MDEF+81 INT+54
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/wave-ring#roll-17fi14v
+  - id: 11msq2i
+    tier: T2
+    rarity: Legend
+    starred: false
+    highest_listed_card: false
+    effect_name: Wave Line
+    stats:
+    - stat: MDEF
+      amount: 18
+      unit: points
+    - stat: INT
+      amount: 12
+      unit: points
+    listed_stats: MDEF+18 INT+12
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/wave-ring#roll-11msq2i
+  - id: xb89pk
+    tier: T1
+    rarity: Legend
+    starred: false
+    highest_listed_card: false
+    effect_name: Wave Line
+    stats:
+    - stat: MDEF
+      amount: 9
+      unit: points
+    - stat: INT
+      amount: 6
+      unit: points
+    listed_stats: MDEF+9 INT+6
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/wave-ring#roll-xb89pk
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/wave-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/wave-ring
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []

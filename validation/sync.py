@@ -1,0 +1,246 @@
+#!/usr/bin/env python3
+"""Build public distribution files from a coherent canonical Codex snapshot."""
+import argparse
+import hashlib
+import json
+import re
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+ORIGIN = "https://auto-battle-codex.beautifulend535.chatgpt.site"
+INPUTS = ("catalog.json", "bestiary.json", "mechanics.json", "knowledge.json")
+EVIDENCE = {
+    "developer_documented", "direct_observation", "experimental_support",
+    "mathematical_inference", "unverified_hypothesis",
+}
+KINDS = {"weapon": "weapons", "armor": "armor", "ring": "rings", "boon": "boons",
+         "trait": "traits", "monster": "monsters", "summon": "monsters", "boss": "bosses",
+         "stage": "stages", "mechanic": "mechanics", "formula": "formulas",
+         "synergy": "synergies", "build": "builds", "terminology": "terminology"}
+STAT = re.compile(
+    r"(?i)\b(weapon damage|damage taken|crit(?:ical)? damage|crit(?:ical)? chance|max hp|max mp|"
+    r"mdef|def|str|dex|int|atk|hp|mp|hit|eva|spd|luck)"
+    r"\s*([+\u2212-])\s*(\d+(?:\.\d+)?)\s*(%p|pp|%)?"
+)
+ENEMY_EVIDENCE = {"observed": "direct_observation", "estimated": "mathematical_inference",
+                  "roster": "developer_documented", "unverified": "unverified_hypothesis"}
+
+def json_dump(obj):
+    return json.dumps(obj, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+
+def safe_cite(url):
+    parsed = urlsplit(url)
+    return parsed.scheme == "https" and parsed.netloc == urlsplit(ORIGIN).netloc
+
+def load_snapshots(directory=None):
+    blobs = {}
+    for name in INPUTS:
+        if directory:
+            raw = (directory / name).read_bytes()
+        else:
+            req = Request(ORIGIN + "/" + name, headers={"Accept": "application/json"})
+            with urlopen(req, timeout=25) as response:
+                assert safe_cite(response.url), "Unexpected source origin"
+                raw = response.read()
+        blobs[name] = raw
+    return {k: json.loads(b) for k, b in blobs.items()}, {
+        k: {"url": ORIGIN + "/" + k, "sha256": hashlib.sha256(b).hexdigest()}
+        for k, b in blobs.items()
+    }
+
+def fact(classification, citation_url, scope, upstream=None):
+    out = dict(classification=classification, citation_url=citation_url, scope=scope)
+    if upstream is not None:
+        out["upstream_class"] = upstream
+    return out
+
+def fields(obj, *keys):
+    return {k: obj[k] for k in keys if k in obj}
+
+def aliases(name):
+    plain = name.replace("’", "'").replace("‘", "'")
+    return [plain] if plain != name else []
+
+def parse_stats(s):
+    source = s or ""
+    result = []
+    for stat, sign, num, unit in STAT.findall(source):
+        amount = float(num) if "." in num else int(num)
+        result.append({"stat": stat.upper(), "amount": amount if sign == "+" else -amount,
+                       "unit": {"%": "percent", "%p": "percentage_points", "pp": "percentage_points"}.get(unit, "points")})
+    return result
+
+def classify_enemy(raw):
+    # Some upstream "confirmed" facts are composite. Do not infer the original
+    # source modality from a generic confirmed flag or promote it to "developer".
+    scope = raw.get("scope", "")
+    evidence = raw.get("evidence")
+    cls = ENEMY_EVIDENCE.get(evidence)
+    if cls is None and evidence == "confirmed" and "Compendium" in scope:
+        cls = "developer_documented" if "says" in scope or "in-game" in scope.lower() else None
+    return fact(cls, raw.get("url"), scope, evidence)
+
+def make(snap, manifest):
+    catalog, best, mechanics, seed = (snap[x] for x in INPUTS)
+    revisions = {x["codex_revision"] for x in (catalog, best, mechanics, seed)}
+    versions = {x["game_version"] for x in (catalog, mechanics, seed)}
+    assert len(revisions) == len(versions) == 1, "Mixed source revisions or game versions"
+    assert seed["canonical_site"] == ORIGIN + "/", "Canonical source changed"
+    version = versions.pop()
+    revision = revisions.pop()
+    date = seed["last_verified"]
+    shared = {"game_version": version, "last_verified": date}
+    out = {}
+    all_edges = [dict(e) for e in seed["relationships"]]
+    anns = dict(seed["entity_effect_annotations"])
+    def push(entity):
+        entity = {**shared, **entity}
+        assert entity["id"] not in out, entity["id"]
+        out[entity["id"]] = entity
+    for e in catalog["entries"]:
+        annotation = anns.get(e["id"], {})
+        variants = []
+        for roll in e["variants"]:
+            typed = parse_stats(roll.get("stats"))
+            r = {
+                **fields(roll, "id", "tier", "rank", "rarity", "starred",
+                         "highest_listed_card", "unlock_status", "effect_name"),
+                "stats": typed if typed else None,
+                "listed_stats": roll.get("stats"),
+                "canonical_url": roll["citation_url"],
+            }
+            # Text of individual game tooltips is not redistributed. The game fact annotations
+            # above are original summaries, with the specific Codex roll as source of detail.
+            variants.append(r)
+        push({
+            "id": e["id"], "name": e["name"], "kind": e["kind"], "category": e["category"],
+            "aliases": aliases(e["name"]), "description": annotation.get("description"), "base_stats": None,
+            "variants": variants, "canonical_url": e["citation_url"],
+            "evidence": annotation.get("evidence") or fact(
+                None, e["citation_url"], "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
+                "catalog_snapshot"),
+        })
+    for st in best["stages"]:
+        keyed = "stage/" + st["id"]
+        stage_scope = "Zone roster, stage or mode identifier; not a claim about all floors."
+        push({"id": keyed, "name": st["label"], "kind": "stage", "category": st["group"],
+              "aliases": [st["id"]], "canonical_url": st["browse_url"],
+              "evidence": fact(None, st["browse_url"], stage_scope, "stage_index")})
+    for e in best["entries"]:
+        eid = "enemy/" + e["id"]
+        citation = ORIGIN + "/bestiary-reference#" + e["id"]
+        entries = []
+        locations = []
+        for x in e["locations"]:
+            y = fields(x, "stage", "floors", "mode", "note")
+            y["stage"] = "stage/" + y["stage"]
+            s = x.get("note") or "Only the listed stage, mode and floors."
+            class_ = ENEMY_EVIDENCE.get(x["evidence"])
+            y["evidence"] = fact(class_, citation, s, x["evidence"])
+            locations.append(y)
+            all_edges.append({
+                "subject": eid,
+                "predicate": "listed_in" if x["evidence"] == "roster" else "observed_in",
+                "object": y["stage"],
+                "evidence": y["evidence"],
+                "qualifiers": fields(y, "floors", "mode"),
+            })
+        for x in e["facts"]:
+            entries.append({**fields(x, "id", "kind", "label", "value", "quantity", "unit", "series"),
+                            "evidence": classify_enemy(x)})
+        push({"id": eid, "name": e["name"], "kind": e["kind"], "aliases": e.get("aliases", []),
+              "base_stats": None, "facts": entries, "locations": locations, "known_unknowns": e.get("unknown", []),
+              "canonical_url": citation, "evidence": fact(None, citation, "Evidence and scope are attached to each fact rather than inferred for the entity as a whole.", "bestiary_record")})
+    for entry in mechanics["entries"]:
+        push({"id": "mechanic/" + entry["id"], "name": entry["question"], "kind": "mechanic",
+              "category": entry["topic"], "description": entry["answer"], "scope": entry["scope"], "table": entry.get("table"),
+              "canonical_url": entry["url"], "evidence": fact(None, entry["url"], entry["scope"], "codex_explanation")})
+    for key in ("formulas", "terminology", "synergies", "builds"):
+        for entry in seed[key]:
+            push(entry)
+            for other in entry.get("members", []):
+                all_edges.append({"subject": entry["id"], "predicate": "applies_to", "object": other, "evidence": entry["evidence"]})
+    ref_by_url = {v["canonical_url"]: v["id"] for v in out.values()}
+    assert not set(anns) - set(out), "Unknown content annotation IDs"
+    for x in mechanics["entries"]:
+        key = "mechanic/" + x["id"]
+        for r in x["references"]:
+            if r["url"] in ref_by_url:
+                all_edges.append({"subject": key, "predicate": "related_reference", "object": ref_by_url[r["url"]],
+                                  "evidence": fact(None, x["url"], "Document navigation only, not a mechanical causal claim.", "reference_link")})
+    keyset, edges = set(), []
+    for edge in all_edges:
+        a,b = edge["subject"],edge["object"]
+        assert a in out and b in out and a != b, (edge, "dangling or self-edge")
+        identity = [a,edge["predicate"],b,edge.get("qualifiers")]
+        signature = json.dumps(identity, sort_keys=True, ensure_ascii=True)
+        if signature not in keyset:
+            keyset.add(signature)
+            edge["id"] = "relationship/" + hashlib.sha256(signature.encode()).hexdigest()[:20]
+            edges.append(edge)
+    related = {k:set() for k in out}
+    for edge in edges:
+        related[edge["subject"]].add(edge["object"])
+        related[edge["object"]].add(edge["subject"])
+    for row in out.values():
+        row["related_entity_ids"] = sorted(related[row["id"]])
+    ds = {
+        "schema_version": 1, "release_version": seed["analysis_version"], "codex_revision": revision, "game_version": version,
+        "last_verified": date, "game": catalog["game"], "reference_type": "Unofficial independent player reference",
+        "canonical_site": ORIGIN + "/", "sources": manifest,
+        "entities": sorted(out.values(), key=lambda row:row["id"]), "relationships": sorted(edges, key=lambda e:e["id"]),
+        "hypotheses": seed.get("hypotheses", []),
+    }
+    return ds
+
+def graph(ds):
+    ctx = {"@vocab": ORIGIN + "/knowledge#","schema": "https://schema.org/",
+           "name": "schema:name", "description":"schema:description", "canonical_url":{"@id":"schema:url","@type":"@id"},
+           "subject":{"@type":"@id"}, "object":{"@type":"@id"}, "related_entity_ids":{"@type":"@id"}}
+    id_=lambda s:"urn:abt-codex:"+s
+    nodes = [{"@id": id_(row["id"]), "@type": ["schema:Thing",row["kind"].capitalize()],
+              **fields(row,"name","description","canonical_url","game_version","last_verified","evidence"),
+              "related_entity_ids":[id_(k) for k in row["related_entity_ids"]]} for row in ds["entities"]]
+    nodes.extend({"@id": id_(edge["id"]),"@type":"Relationship",
+                  "subject":id_(edge["subject"]),"predicate":edge["predicate"],"object":id_(edge["object"]),
+                  "evidence":edge["evidence"],**fields(edge,"qualifiers")} for edge in ds["relationships"])
+    manifest = {"@id": ORIGIN + "/knowledge/#dataset", "@type":"schema:Dataset",
+                "name":"Auto-Battle Codex knowledge graph", "canonical_url": ORIGIN+"/knowledge/",
+                "schema:version":ds["release_version"], "schema:dateModified": ds["last_verified"],
+                "schema:license":"https://creativecommons.org/licenses/by/4.0/"}
+    return {"@context": ctx, "@graph":[manifest,*nodes]}
+
+def write(path,value):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(value,encoding="utf-8")
+
+def export(ds,root=ROOT):
+    metadata = {k:ds[k] for k in ("schema_version","release_version","codex_revision","game_version","last_verified","canonical_site")}
+    grouped = {name:[] for name in KINDS.values()}
+    for e in ds["entities"]:
+        grouped[KINDS[e["kind"]]].append(e)
+    for name,rows in sorted(grouped.items()):
+        assert rows, name+" would be a placeholder"
+        data = {**metadata,"entries":rows}
+        write(root/"data"/(name+".yaml"),yaml.safe_dump(data,allow_unicode=True,sort_keys=False,width=100))
+    write(root/"data"/"relationships.yaml",yaml.safe_dump({**metadata,"relationships":ds["relationships"]},
+                                                           allow_unicode=True,sort_keys=False,width=100))
+    write(root/"exports"/"catalog.json",json_dump(ds))
+    write(root/"exports"/"knowledge-graph.jsonld",json_dump(graph(ds)))
+    write(root/"exports"/"manifest.json",json_dump({**metadata,"sources":ds["sources"]}))
+    print(f"{len(ds['entities'])} entities, {len(ds['relationships'])} scoped relationships, {len(grouped)+1} populated YAML files.")
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--source-dir",type=Path,help="Read the four matching canonically generated JSON inputs locally.")
+    p.add_argument("--output",type=Path,default=ROOT)
+    args=p.parse_args()
+    snap,m=load_snapshots(args.source_dir)
+    export(make(snap,m),args.output)
+
+if __name__ == "__main__":
+    main()

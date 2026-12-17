@@ -1,0 +1,265 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/goblin-king
+  name: Goblin King
+  kind: boss
+  aliases:
+  - king goblin
+  base_stats: null
+  facts:
+  - id: weak
+    kind: ability
+    label: Longsword weakness
+    value: Longswords are unusually effective against Goblin King.
+    quantity: null
+    unit: null
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king/goblin-king-interactions
+      scope: Boss card and T1 Boss Run
+      upstream_class: confirmed
+  - id: patterns
+    kind: ability
+    label: Traps and adds
+    value: Places traps, summons Red Goblins, and has a ranged magic attack.
+    quantity: null
+    unit: null
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king/goblin-king-interactions
+      scope: T1 Boss Run
+      upstream_class: observed
+  locations:
+  - stage: stage/zone-1
+    floors: null
+    mode: zone-roster
+    note: In-game Monster Compendium; exact floors unknown.
+    evidence:
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+      scope: In-game Monster Compendium; exact floors unknown.
+      upstream_class: roster
+  - stage: stage/area-1
+    floors: null
+    mode: boss
+    evidence:
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+      scope: Only the listed stage, mode and floors.
+      upstream_class: roster
+  - stage: stage/boss-run
+    floors: null
+    mode: boss-run
+    note: T1 Boss Run
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+      scope: T1 Boss Run
+      upstream_class: observed
+  known_unknowns:
+  - Base HP and ATK
+  - Longsword weakness multiplier
+  - Full control thresholds
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    upstream_class: bestiary_record
+  related_entity_ids:
+  - stage/area-1
+  - stage/boss-run
+  - stage/zone-1
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/orc-chieftain
+  name: Orc Chieftain
+  kind: boss
+  aliases:
+  - orc
+  - chieftain
+  base_stats: null
+  facts:
+  - id: patterns
+    kind: ability
+    label: Heavy attacks
+    value: Smashes and boulder throws can knock back; recovery can cost action turns.
+    quantity: null
+    unit: null
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage
+      scope: T2 Boss Run; wall collision and sandstorm deal separate damage.
+      upstream_class: observed
+  - id: t2r2
+    kind: stat
+    label: Round 2 preview
+    value: ×2.04 HP and ×1.46 ATK/DEF.
+    quantity: null
+    unit: multipliers
+    series:
+    - hp_multiplier: 2.04
+      atk_multiplier: 1.46
+      def_multiplier: 1.46
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage
+      scope: T2 Boss Run, Round 2; modifiers rather than base values.
+      upstream_class: confirmed
+  - id: slam
+    kind: ability
+    label: Enhanced Slam
+    value: Return to melee range within two turns for a Break reward.
+    quantity: 2
+    unit: turns
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage
+      scope: Smash ↑↑ awakening
+      upstream_class: confirmed
+  locations:
+  - stage: stage/zone-2
+    floors: null
+    mode: zone-roster
+    note: In-game Monster Compendium; exact floors unknown.
+    evidence:
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+      scope: In-game Monster Compendium; exact floors unknown.
+      upstream_class: roster
+  - stage: stage/area-2
+    floors: null
+    mode: boss
+    evidence:
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+      scope: Only the listed stage, mode and floors.
+      upstream_class: roster
+  - stage: stage/boss-run
+    floors: null
+    mode: boss-run
+    note: T2 Boss Run
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+      scope: T2 Boss Run
+      upstream_class: observed
+  known_unknowns:
+  - Base HP and ATK
+  - Stagger trigger
+  - Exact resistance and Break rewards
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    upstream_class: bestiary_record
+  related_entity_ids:
+  - stage/area-2
+  - stage/boss-run
+  - stage/zone-2
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: enemy/vampire-lord
+  name: Vampire Lord
+  kind: boss
+  aliases:
+  - vampire
+  - vl
+  base_stats: null
+  facts:
+  - id: dagger-clue
+    kind: interaction
+    label: Dagger interaction
+    value: The Monster Compendium suggests Daggers counter healing from weapon hits.
+    quantity: null
+    unit: null
+    evidence:
+      classification: null
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/vampire-lord-quick-stats
+      scope: Exact effect unknown. Do not assume it stops Life Siphon, Blood Drain or bat merges.
+      upstream_class: confirmed
+  - id: vl-hp
+    kind: stat
+    label: Max HP
+    value: ≈678,000 HP.
+    quantity: 678000
+    unit: hp
+    evidence:
+      classification: mathematical_inference
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/vampire-lord-quick-stats
+      scope: Stage 3-5 F10, Path of Elite+, Retreat ↑↑ only
+      upstream_class: estimated
+  - id: vl-heal
+    kind: ability
+    label: Phase healing
+    value: Life Siphon 2,440 / 3,660 / 4,880; Blood Drain 4,880 / 7,320 / 9,760.
+    quantity: null
+    unit: hp restored
+    series:
+    - phase: 1
+      life_siphon: 2440
+      blood_drain: 4880
+    - phase: 2
+      life_siphon: 3660
+      blood_drain: 7320
+    - phase: 3
+      life_siphon: 4880
+      blood_drain: 9760
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/healing-by-phase
+      scope: Phases 1 / 2 / 3 of the same Stage 3-5 configuration
+      upstream_class: observed
+  - id: vl-break
+    kind: interaction
+    label: Ice Vortex
+    value: −15 Break; the main body does not freeze like an ordinary enemy.
+    quantity: 15
+    unit: break reduction
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/break-and-control
+      scope: Stage 3-5 F10, Path of Elite+, Retreat ↑↑; T3 Ice Vortex Ring.
+      upstream_class: observed
+  locations:
+  - stage: stage/zone-3
+    floors: null
+    mode: zone-roster
+    note: In-game Monster Compendium; exact floors unknown.
+    evidence:
+      classification: developer_documented
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+      scope: In-game Monster Compendium; exact floors unknown.
+      upstream_class: roster
+  - stage: stage/3-5
+    floors:
+    - 10
+    mode: boss
+    evidence:
+      classification: direct_observation
+      citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+      scope: Only the listed stage, mode and floors.
+      upstream_class: observed
+  known_unknowns:
+  - Unawakened or Boss Run HP
+  - Exact phase thresholds
+  - Multiple-bat merge scaling
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+    scope: Evidence and scope are attached to each fact rather than inferred for the entity as a whole.
+    upstream_class: bestiary_record
+  related_entity_ids:
+  - mechanic/ice-vortex
+  - mechanic/vampire-lord-healing
+  - stage/3-5
+  - stage/zone-3

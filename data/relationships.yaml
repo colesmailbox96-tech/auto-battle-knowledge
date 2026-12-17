@@ -1,0 +1,1824 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+relationships:
+- subject: weapon/golden-hunger
+  predicate: applies_to
+  object: term/dagger
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger
+    scope: The named weapon is a dagger, not a rule for all gear.
+  id: relationship/011b73c502a79c4462f6
+- subject: term/iron-shell
+  predicate: counteracts
+  object: weapon/broken-luck
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Can suppress the usual forced crit; does not imply a fixed resistance percentage.
+  id: relationship/01a8071aad3a6f659c98
+- subject: enemy/leech
+  predicate: observed_in
+  object: stage/2-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+    scope: 'F3: Mutation Den'
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 2
+    - 3
+    - 6
+    - 9
+    mode: standard
+  id: relationship/025211596bfad125bdf4
+- subject: mechanic/weapon-damage
+  predicate: related_reference
+  object: boon/destructive-instinct
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/02a215ee78851b65fedd
+- subject: synergy/broken-luck-crit-chain
+  predicate: applies_to
+  object: weapon/broken-luck
+  evidence: &id003
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Requires a landed, eligible crit Iron Shell can suppress the crit
+  id: relationship/03c8ed3a6a1f041ac697
+- subject: weapon/broken-luck
+  predicate: applies_to
+  object: term/critical-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Landed attacks normally crit; they use a lower base critical multiplier.
+  id: relationship/04258d615ffbf5e78ea4
+- subject: enemy/venomous-skeleton
+  predicate: observed_in
+  object: stage/3-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/042ca2e9d324d641bbdf
+- subject: enemy/scorpion
+  predicate: observed_in
+  object: stage/3-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 7
+    mode: standard
+  id: relationship/0432446b985cbef95857
+- subject: synergy/vital-drain-crit
+  predicate: applies_to
+  object: boon/vital-drain
+  evidence: &id005
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Misses or noncrits provide no Vital Drain healing 2% max HP per turn from Breath of Life gives
+      a comparison baseline
+  id: relationship/058c51975667e6fc5ff3
+- subject: enemy/scorpion
+  predicate: observed_in
+  object: stage/3-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: Elite+ Iron Shell
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 8
+    mode: standard
+  id: relationship/05bf227e84ceb32933dd
+- subject: enemy/scorpion
+  predicate: observed_in
+  object: stage/3-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/05ef21cbcdc4387741ae
+- subject: weapon/golden-hunger
+  predicate: scales_with
+  object: term/strength
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    scope: Coefficient 1.6 inside T2 +102% calibrated dagger attack term.
+  id: relationship/06a58a7203a84ba2693f
+- subject: synergy/hit-ring-feedback
+  predicate: applies_to
+  object: term/landed-hit
+  evidence: &id001
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: Magic Ring Feedback Each qualifying weapon hit reduces cooldown by 1
+  id: relationship/0797aef33827377142e0
+- subject: formula/single-strike-expectation
+  predicate: scales_with
+  object: term/critical-hit
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+    scope: Total expected damage uses conditional crit chance and its damage factor.
+  id: relationship/07c12211b9e9f4b339a4
+- subject: enemy/red-goblin
+  predicate: observed_in
+  object: stage/boss-run
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+    scope: T1 Goblin King adds
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: boss-run
+  id: relationship/095ee517cd7ee46d62d9
+- subject: term/attrition
+  predicate: multiplies
+  object: term/final-damage
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
+    scope: Named Final Damage factor; does not declare stack order across other named effects.
+  id: relationship/0d0cf0ae99d8edb0822f
+- subject: mechanic/vital-drain-breath-of-life
+  predicate: related_reference
+  object: boon/breath-of-life
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/0daf8a054feb1019cf3e
+- subject: formula/single-strike-expectation
+  predicate: scales_with
+  object: term/accuracy
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+    scope: Holding base damage, crit chance conditional on hit and multiplier fixed.
+  id: relationship/0dcb1aa495397b9625d4
+- subject: formula/broken-luck-panel-atk
+  predicate: derived_from
+  object: weapon/broken-luck
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: One T3 +156% panel calibration only.
+  id: relationship/0e2cfc55ee8eb33f2ae6
+- subject: enemy/venomous-skeleton
+  predicate: observed_in
+  object: stage/3-4a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    scope: Also appears earlier in the stage
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 10
+    mode: standard
+  id: relationship/0ea89d31bb1e058286a8
+- subject: mechanic/elite-plus
+  predicate: related_reference
+  object: term/measurement-scope
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/0f7cb8560f1f98db4cec
+- subject: mechanic/crit-charge
+  predicate: related_reference
+  object: build/counter-armor
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/11e84484ed8d620690bd
+- subject: mechanic/extraction
+  predicate: related_reference
+  object: mechanic/endless-dungeon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/12494ddbb5d611192d9c
+- subject: mechanic/vital-drain-breath-of-life
+  predicate: related_reference
+  object: boon/vital-drain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/133581660c812957753e
+- subject: enemy/scorpion
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/138c38e1a2d9beacede3
+- subject: mechanic/vital-drain-breath-of-life
+  predicate: related_reference
+  object: term/evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/139a7cba332876086b26
+- subject: mechanic/weapon-classes
+  predicate: related_reference
+  object: trait/quick-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/178ce5701f0becd1f067
+- subject: synergy/evade-counter
+  predicate: applies_to
+  object: term/evasion
+  evidence: &id002
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: Roll must list Counterattack Armor Counter eligibility on some specials and counter crit behavior
+      remain unknown
+  id: relationship/19b8730cd9fcc81389ee
+- subject: formula/crit-chain-finite-cap
+  predicate: derived_from
+  object: formula/crit-chain
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71
+    scope: Truncates at a selected number of extras, not a universal game cap.
+  id: relationship/19e32a499feb17865d2a
+- subject: boon/relentless-pursuit
+  predicate: triggers_on
+  object: term/landed-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-pursuit
+    scope: +3% weapon damage and +0.5pp crit chance per hit; up to 20 stacks, resets after 3 turns out
+      of combat.
+  id: relationship/1c3ba7b653aeac26592b
+- subject: mechanic/counterattack-armor
+  predicate: related_reference
+  object: armor-item/mirrors-grace
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/1e2af16bd67c836ab4c9
+- subject: enemy/ancient-lizard
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/1f9546b6e03a5d4d4fca
+- subject: weapon/golden-hunger
+  predicate: scales_with
+  object: term/dexterity
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    scope: Coefficient 0.8 inside T2 +102% calibrated dagger attack term.
+  id: relationship/1fe132d95e6bfad7697e
+- subject: enemy/imp
+  predicate: observed_in
+  object: stage/1-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 1
+    mode: standard
+  id: relationship/2020a07b047933a86b03
+- subject: mechanic/golden-hunger
+  predicate: related_reference
+  object: weapon/golden-hunger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/2030e6903eec6f7d893f
+- subject: mechanic/crit-charge
+  predicate: related_reference
+  object: term/attrition
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/213af4c2a77a34a96995
+- subject: mechanic/ice-vortex
+  predicate: related_reference
+  object: enemy/vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/230a8c266cf28f0f7d9c
+- subject: enemy/goblin-king
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/242701ede057227bf717
+- subject: enemy/red-goblin
+  predicate: observed_in
+  object: stage/2-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 5
+    - 6
+    mode: standard
+  id: relationship/254d7d09fa0789a7889e
+- subject: armor-item/mirrors-grace
+  predicate: triggers_on
+  object: term/evasion
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: Listed Counterattack Armor rolls only.
+  id: relationship/25a6ed9d1ddda2f10307
+- subject: mechanic/ice-vortex
+  predicate: counteracts
+  object: term/break
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+    scope: −15 from the studied Vampire Lord gauge instead of ordinary Freeze.
+  id: relationship/2728695227f2a4075e1f
+- subject: synergy/hit-ring-feedback
+  predicate: applies_to
+  object: term/multi-hit
+  evidence: *id001
+  id: relationship/27b2b77ad51df523f07e
+- subject: synergy/dagger-crit-chain
+  predicate: applies_to
+  object: term/dagger
+  evidence: &id010
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Standard Dagger with per-strike hit checks Identical follow-ups and any cap are model assumptions
+  id: relationship/286f80e497afa7b0efc3
+- subject: enemy/rot-mage
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/2874846bf1224c1376e0
+- subject: synergy/evade-counter
+  predicate: applies_to
+  object: armor-item/mirrors-grace
+  evidence: *id002
+  id: relationship/2a2494f7a6a42eda8128
+- subject: mechanic/crit-chain
+  predicate: related_reference
+  object: term/evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/2de3feb01d955a5d2ee1
+- subject: mechanic/gear-tier-affixes
+  predicate: related_reference
+  object: term/echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/303aeea1b04c49a11b89
+- subject: mechanic/enemy-hp-scaling
+  predicate: related_reference
+  object: term/elite-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3047425cda03ae527e18
+- subject: mechanic/ice-vortex
+  predicate: applies_to
+  object: enemy/vampire-lords-bats
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
+    scope: Can freeze the ordinary summoned bats in the described stage.
+  id: relationship/318400b87b509fead879
+- subject: synergy/golden-hunger-emperor
+  predicate: applies_to
+  object: weapon/golden-hunger
+  evidence: &id004
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: T2 Golden Hunger with Emperor Armor Attrition requires a long enough combat This does not establish
+      universal modifier order
+  id: relationship/34e4fa377cfa1471664d
+- subject: formula/crit-chain
+  predicate: derived_from
+  object: boon/crit-chain
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Model assumes independent identical attempts and uncapped recursion.
+  id: relationship/35d6238d48d981530315
+- subject: synergy/broken-luck-crit-chain
+  predicate: applies_to
+  object: boon/crit-chain
+  evidence: *id003
+  id: relationship/36955224e1e1f1e0e35c
+- subject: mechanic/crit-chain
+  predicate: related_reference
+  object: term/critical-hit
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/386a4a0e6f328131a69c
+- subject: enemy/venomous-skeleton
+  predicate: listed_in
+  object: stage/3-5
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/3a34f37825cdf86d013d
+- subject: mechanic/gear-recovery
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3be4d24f64d67ba8063d
+- subject: synergy/broken-luck-crit-chain
+  predicate: applies_to
+  object: term/iron-shell
+  evidence: *id003
+  id: relationship/3c3e5d86f75b3d0cc623
+- subject: mechanic/weapon-damage
+  predicate: related_reference
+  object: term/dexterity
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/3ea6c926a3ff4c1618ee
+- subject: synergy/golden-hunger-emperor
+  predicate: applies_to
+  object: term/attrition
+  evidence: *id004
+  id: relationship/3fbd2ed84e1b3248d665
+- subject: mechanic/endless-dungeon
+  predicate: related_reference
+  object: term/evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/4141f2015c50ff717932
+- subject: enemy/dark-mage
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/417a8c7ffb089767dfd6
+- subject: armor-item/edged-iron-plate
+  predicate: applies_to
+  object: term/critical-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: A landed crit spends 20pp of stored Crit Charge.
+  id: relationship/477e455db345ff25ac7b
+- subject: enemy/skeleton-archer
+  predicate: observed_in
+  object: stage/1-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/4b7eb84a33b822476690
+- subject: synergy/vital-drain-crit
+  predicate: applies_to
+  object: boon/breath-of-life
+  evidence: *id005
+  id: relationship/4d61b4a2b9e528d43a8e
+- subject: enemy/goblin-king
+  predicate: observed_in
+  object: stage/boss-run
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    scope: T1 Boss Run
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: boss-run
+  id: relationship/4dd058852f193a9ee234
+- subject: mechanic/crit-charge
+  predicate: related_reference
+  object: term/multi-hit
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/4ef0656950a52c0b23cb
+- subject: enemy/pixie
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/4f6604896646222eabf2
+- subject: term/stalwart
+  predicate: applies_to
+  object: enemy/sticky-slime
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Only the Stalwart variants, not all Sticky Slimes.
+  id: relationship/4fa2f8aaaef1322e1d01
+- subject: enemy/imp
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/4ff31781b8f7bd651813
+- subject: build/single-target-attrition
+  predicate: applies_to
+  object: term/accuracy
+  evidence: &id012
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    scope: General strategy archetype, not a verified universal ranking.
+  id: relationship/5189191ad6bb2d240319
+- subject: enemy/leech
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/55bc3e6820e15eadae9e
+- subject: enemy/imp
+  predicate: observed_in
+  object: stage/1-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 1
+    mode: standard
+  id: relationship/56bf256f65da4e898b61
+- subject: term/dagger
+  predicate: applies_to
+  object: term/multi-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Standard dagger action starts with two attempts.
+  id: relationship/5834be5cf9b9a103cfa9
+- subject: enemy/imp
+  predicate: observed_in
+  object: stage/1-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 5
+    - 10
+    mode: deep-plus
+  id: relationship/583613bb33c0b2a58e54
+- subject: build/long-fight-gold
+  predicate: applies_to
+  object: formula/greed-eater
+  evidence: &id006
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: General strategy archetype, not a verified universal ranking.
+  id: relationship/5ac7848e152842b299a7
+- subject: term/multi-hit
+  predicate: applies_to
+  object: term/critical-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Eligible landed strikes can crit separately.
+  id: relationship/5c7440823b153a6beb5b
+- subject: build/early-game-balanced
+  predicate: applies_to
+  object: term/dexterity
+  evidence: &id011
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#start
+    scope: General strategy archetype, not a verified universal ranking.
+  id: relationship/5e3fdac609a58e26227b
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: term/dexterity
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/5f5e2c779c354b8d5853
+- subject: synergy/golden-hunger-emperor
+  predicate: applies_to
+  object: armor-item/emperor-armor
+  evidence: *id004
+  id: relationship/603b53714400ea1c4af3
+- subject: enemy/anaconda
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/6046a27728d1ef377e5c
+- subject: enemy/goblin-king
+  predicate: listed_in
+  object: stage/area-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/60d2c5f7a8b504b0000d
+- subject: mechanic/crit-lotto
+  predicate: related_reference
+  object: weapon/gamblers-notch
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6291bafa1908a4e61b1c
+- subject: formula/greed-eater
+  predicate: derived_from
+  object: weapon/golden-hunger
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Formula is computed from the listed two tier rates and fixed Luck cap.
+  id: relationship/62efecfb5cb7b703ca1b
+- subject: enemy/magic-imp
+  predicate: listed_in
+  object: stage/3-5
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/65e6e562455b1b1052d0
+- subject: build/long-fight-gold
+  predicate: applies_to
+  object: synergy/golden-hunger-emperor
+  evidence: *id006
+  id: relationship/677373bc9fa70c39de76
+- subject: build/counter-armor
+  predicate: applies_to
+  object: armor-item/mirrors-grace
+  evidence: &id007
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: General strategy archetype, not a verified universal ranking.
+  id: relationship/69cb07b8d801af57b6b8
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: synergy/dagger-crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6a2c3abec7963291fea7
+- subject: formula/healing-break-even
+  predicate: derived_from
+  object: boon/breath-of-life
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Uses 2% max HP nominal regeneration per turn.
+  id: relationship/6a99539014a0284235c0
+- subject: boon/ring-feedback
+  predicate: triggers_on
+  object: term/landed-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: An eligible weapon hit removes one turn of Ring cooldown.
+  id: relationship/6ca4ac212c2c23f03aa1
+- subject: synergy/vital-drain-crit
+  predicate: applies_to
+  object: formula/healing-break-even
+  evidence: *id005
+  id: relationship/6da663168a3abd16e56e
+- subject: mechanic/weapon-damage
+  predicate: related_reference
+  object: formula/crit-chain-finite-cap
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6ec014b77540c6aea943
+- subject: mechanic/deep-and-deep-plus
+  predicate: related_reference
+  object: mechanic/gear-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/6f105deeeadd6fe4cb18
+- subject: enemy/ancient-lizard
+  predicate: observed_in
+  object: stage/3-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    scope: Sealed Vault; also a Stalwart variant in the stage
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 7
+    mode: standard
+  id: relationship/7054b3f72d4a928cb3d5
+- subject: boon/vital-drain
+  predicate: requires
+  object: term/critical-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Restore 5% of eligible crit damage as HP, before overhealing.
+  id: relationship/70a7b78fd86b02231086
+- subject: mechanic/broken-luck
+  predicate: related_reference
+  object: term/evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/72eb4924cf866b257537
+- subject: enemy/orc-warrior
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/730d08a620ff9a617aa4
+- subject: mechanic/accuracy-evasion
+  predicate: related_reference
+  object: term/multi-hit
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/73e8ccdf38c68416db02
+- subject: enemy/mummy
+  predicate: listed_in
+  object: stage/3-5
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/745abd7e431c5e4f9f41
+- subject: synergy/stacks-durable-target
+  predicate: applies_to
+  object: boon/relentless-mark
+  evidence: &id008
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: Must keep landing hits against the same target The initial hit gets +0%, with up to +400% on
+      the card
+  id: relationship/74e396eed76e16342879
+- subject: enemy/magic-imp
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/763e86c6d704eb4dc9cb
+- subject: mechanic/enemy-hp-scaling
+  predicate: related_reference
+  object: term/echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/77f2ff7f0e16eb32c39a
+- subject: build/counter-armor
+  predicate: applies_to
+  object: synergy/evade-counter
+  evidence: *id007
+  id: relationship/78f893a065dd8d5e1ab0
+- subject: enemy/orc-chieftain
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/79149fd5e1e350e32b93
+- subject: build/dagger-crit
+  predicate: applies_to
+  object: term/dagger
+  evidence: &id009
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/26
+    scope: General strategy archetype, not a verified universal ranking.
+  id: relationship/7a536c622f28f556d893
+- subject: mechanic/ring-activation
+  predicate: related_reference
+  object: term/break
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/7a59a83793ca65f1fde9
+- subject: synergy/stacks-durable-target
+  predicate: applies_to
+  object: term/multi-hit
+  evidence: *id008
+  id: relationship/7eaf9bbc3fc72952e462
+- subject: mechanic/ice-vortex
+  predicate: related_reference
+  object: mechanic/vampire-lord-healing
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/81c1c6e9f342ffbb8d07
+- subject: enemy/skeleton-archer
+  predicate: observed_in
+  object: stage/1-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 4
+    - 5
+    mode: deep-plus
+  id: relationship/82e460c5202180c2f9f2
+- subject: mechanic/extraction
+  predicate: related_reference
+  object: mechanic/boss-run
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/832b489939da68c60fbd
+- subject: mechanic/crit-lotto
+  predicate: related_reference
+  object: term/critical-hit
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/86629c8728116f1fe3b2
+- subject: enemy/rot-mage
+  predicate: observed_in
+  object: stage/3-4a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/9171090adc1f323d3310
+- subject: enemy/sticky-slime
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/92e48c840b99e6e974ff
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Path of Elite+, Stalwart
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 9
+    mode: standard
+  id: relationship/94f3490aa4ae0820f985
+- subject: synergy/dagger-crit-charge
+  predicate: applies_to
+  object: armor-item/edged-iron-plate
+  evidence: &id013
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Charge drops when a crit lands Edged Iron Plate’s +20pp per incoming hit is distinct from the
+      −20pp spend on player crit
+  id: relationship/9537e0a1eaf4d350d05e
+- subject: build/dagger-crit
+  predicate: applies_to
+  object: formula/single-strike-expectation
+  evidence: *id009
+  id: relationship/960d0f893fb142df4816
+- subject: mechanic/endless-dungeon
+  predicate: related_reference
+  object: term/echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/9921f883e068ecf63821
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Max HP unknown at this floor.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 7
+    mode: deep-plus
+  id: relationship/99fe8455974a738de966
+- subject: mechanic/deep-and-deep-plus
+  predicate: requires
+  object: term/echo
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+    scope: Deep+ unlock costs 10 Echoes per Normal stage.
+  id: relationship/9a222920958ec89f9af6
+- subject: mechanic/golden-hunger
+  predicate: related_reference
+  object: term/final-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/9b4e2381b65c7f0a20b2
+- subject: mechanic/enemy-hp-scaling
+  predicate: related_reference
+  object: enemy/imp
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/9d092ff69e465e72c925
+- subject: mechanic/ring-activation
+  predicate: related_reference
+  object: boon/burning-hand
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/9ff6f035be8fc85991e2
+- subject: mechanic/broken-luck
+  predicate: related_reference
+  object: term/iron-shell
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/a25c53d84dfb2383f5af
+- subject: formula/healing-break-even
+  predicate: derived_from
+  object: boon/vital-drain
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Uses the card's 5% nominal healing rate.
+  id: relationship/a46f3479c41e69baa33a
+- subject: enemy/vampire-lords-bats
+  predicate: observed_in
+  object: stage/3-5
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats
+    scope: Summoned by Vampire Lord; not a roaming enemy
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 10
+    mode: standard
+  id: relationship/a6904b7e94fd24ecad9e
+- subject: enemy/mummy
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/a8d4b943b0a548d86298
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 4
+    - 5
+    mode: deep-plus
+  id: relationship/aae6c36135fbbc0da254
+- subject: armor-item/emperor-armor
+  predicate: implements
+  object: term/attrition
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
+    scope: Attrition stacks after a long combat; card-specific rate.
+  id: relationship/aae78f8cb410b9149f41
+- subject: enemy/tree-spirit
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/aba25588555dfefedb16
+- subject: weapon/golden-hunger
+  predicate: synergizes_with
+  object: armor-item/emperor-armor
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: T2 tested pair appears multiplicative; timing and rolls matter.
+  id: relationship/abebfc299a765b4b2f4b
+- subject: synergy/dagger-crit-chain
+  predicate: applies_to
+  object: term/accuracy
+  evidence: *id010
+  id: relationship/ac8dabb5035c91fde125
+- subject: enemy/vampire-lord
+  predicate: observed_in
+  object: stage/3-5
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 10
+    mode: boss
+  id: relationship/acd6520fcdc7a11aee61
+- subject: mechanic/crit-chain
+  predicate: related_reference
+  object: boon/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/ad13a7b4e3e5ab0a4782
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Path of Elite+, Stalwart
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 8
+    - 10
+    mode: standard
+  id: relationship/ae3960821ee7b8729f70
+- subject: boon/weak-spot
+  predicate: scales_with
+  object: term/accuracy
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/weak-spot
+    scope: Card lists HIT +6%; no universal target chance claim.
+  id: relationship/b35c87af90a3c31aa13a
+- subject: synergy/hit-ring-feedback
+  predicate: applies_to
+  object: boon/ring-feedback
+  evidence: *id001
+  id: relationship/b3e4725938e0b8115bf5
+- subject: weapon/golden-hunger
+  predicate: multiplies
+  object: term/final-damage
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Greed Eater adjusts Final Damage, not raw Weapon ATK.
+  id: relationship/b460984206621d0728e7
+- subject: build/early-game-balanced
+  predicate: applies_to
+  object: term/accuracy
+  evidence: *id011
+  id: relationship/b4fd0e6d537e35d4acb0
+- subject: mechanic/gear-recovery
+  predicate: related_reference
+  object: term/echo
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/b705fd4d5bff253d8f8d
+- subject: enemy/orc-chieftain
+  predicate: observed_in
+  object: stage/boss-run
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    scope: T2 Boss Run
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: boss-run
+  id: relationship/b77c1aee066979101fba
+- subject: boon/relentless-mark
+  predicate: requires
+  object: term/same-target
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: First landed hit has +0%; each successive landed hit adds +20%, up to +400%.
+  id: relationship/ba2261d348e0b82c635e
+- subject: weapon/golden-hunger
+  predicate: scales_with
+  object: term/luck
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: The Greed Eater bonus uses Luck up to 200.
+  id: relationship/ba4c8c20ada3cad67fbd
+- subject: boon/relentless-mark
+  predicate: triggers_on
+  object: term/landed-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: Successive landed attacks build the effect.
+  id: relationship/badd5869a69ac34480e1
+- subject: enemy/ancient-lizard
+  predicate: observed_in
+  object: stage/3-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 10
+    mode: standard
+  id: relationship/bb6ef8b0c1e8d2abe658
+- subject: enemy/pixie
+  predicate: observed_in
+  object: stage/2-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie
+    scope: Mutation Den
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 3
+    mode: standard
+  id: relationship/bbd4bd73d788c3ecc3c3
+- subject: mechanic/vampire-lord-healing
+  predicate: related_reference
+  object: enemy/vampire-lord
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/bd753fe0a95051307448
+- subject: build/early-game-balanced
+  predicate: applies_to
+  object: term/strength
+  evidence: *id011
+  id: relationship/be53968740f18948668c
+- subject: formula/matched-stalwart-ratio
+  predicate: derived_from
+  object: term/stalwart
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Unknown equality of cap fraction is the critical condition.
+  id: relationship/be5dc5baeb7b7bf6139f
+- subject: enemy/vampire-lord
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/c0118682b8e337361213
+- subject: build/single-target-attrition
+  predicate: applies_to
+  object: boon/relentless-mark
+  evidence: *id012
+  id: relationship/c07b3e37dd5daaaf4058
+- subject: mechanic/counterattack-armor
+  predicate: related_reference
+  object: term/evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/c0e13d8a98b15f987e93
+- subject: build/long-fight-gold
+  predicate: applies_to
+  object: weapon/golden-hunger
+  evidence: *id006
+  id: relationship/c3db80fd342ec25dd610
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Path of Elite+, Stalwart
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 7
+    - 8
+    - 9
+    - 10
+    mode: standard
+  id: relationship/c4c24a659c104ba708bf
+- subject: enemy/orc-chieftain
+  predicate: listed_in
+  object: stage/area-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: boss
+  id: relationship/c63587c617543ef75c96
+- subject: mechanic/golden-hunger
+  predicate: related_reference
+  object: armor-item/emperor-armor
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/c666687c4fe11211f7bc
+- subject: mechanic/vampire-lord-healing
+  predicate: related_reference
+  object: enemy/vampire-lords-bats
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/ca870b5de32eeca5c0cf
+- subject: enemy/anaconda
+  predicate: observed_in
+  object: stage/2-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 6
+    mode: standard
+  id: relationship/cababd18051bd439523a
+- subject: synergy/golden-hunger-emperor
+  predicate: applies_to
+  object: term/final-damage
+  evidence: *id004
+  id: relationship/cac5e9167f80e98525f3
+- subject: build/dagger-crit
+  predicate: applies_to
+  object: synergy/dagger-crit-chain
+  evidence: *id009
+  id: relationship/cb22646dc9cf9c11aab8
+- subject: enemy/venomous-skeleton
+  predicate: listed_in
+  object: stage/zone-3
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/cb30f7d7734f59590ed4
+- subject: synergy/stacks-durable-target
+  predicate: applies_to
+  object: term/same-target
+  evidence: *id008
+  id: relationship/ce2190b5b3d4a1c18ed3
+- subject: enemy/imp
+  predicate: observed_in
+  object: stage/1-5
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 1
+    mode: standard
+  id: relationship/d30497972699def3aa61
+- subject: build/counter-armor
+  predicate: applies_to
+  object: term/evasion
+  evidence: *id007
+  id: relationship/d3657077e15b59b304e9
+- subject: synergy/dagger-crit-chain
+  predicate: applies_to
+  object: boon/crit-chain
+  evidence: *id010
+  id: relationship/d390d3f69e36045ebe53
+- subject: mechanic/vampire-lord-healing
+  predicate: requires
+  object: enemy/vampire-lords-bats
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: A surviving bat is a prerequisite for the merge heal, not for Life Siphon or Blood Drain.
+  id: relationship/d4e0d612c5b23a5d15ee
+- subject: synergy/broken-luck-crit-chain
+  predicate: applies_to
+  object: formula/crit-chain
+  evidence: *id003
+  id: relationship/d54eba41a5c90285f29a
+- subject: synergy/golden-hunger-emperor
+  predicate: applies_to
+  object: formula/greed-eater
+  evidence: *id004
+  id: relationship/d5f90f9a0d790bfda214
+- subject: build/single-target-attrition
+  predicate: applies_to
+  object: synergy/stacks-durable-target
+  evidence: *id012
+  id: relationship/d63e984e34d7698237da
+- subject: synergy/vital-drain-crit
+  predicate: applies_to
+  object: term/critical-hit
+  evidence: *id005
+  id: relationship/d66286297de943c5b1aa
+- subject: synergy/dagger-crit-charge
+  predicate: applies_to
+  object: term/critical-hit
+  evidence: *id013
+  id: relationship/d72ec31b28043fb9d874
+- subject: boon/true-eye
+  predicate: scales_with
+  object: term/accuracy
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye
+    scope: Card lists HIT +12%; no direct one-to-one target hit gain assumed.
+  id: relationship/d739ff0f82d0a387f22e
+- subject: mechanic/vampire-lord-healing
+  predicate: related_reference
+  object: term/break
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/d78438d2d230eaaa9c7f
+- subject: mechanic/weapon-classes
+  predicate: related_reference
+  object: trait/flowing-edge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/d98b03b63f7fc42bf0c7
+- subject: mechanic/broken-luck
+  predicate: related_reference
+  object: weapon/broken-luck
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/da417d9dd367968e8a1a
+- subject: mechanic/deep-and-deep-plus
+  predicate: related_reference
+  object: mechanic/endless-dungeon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/ddf1c0ff144418ee0430
+- subject: mechanic/enemy-hp-scaling
+  predicate: related_reference
+  object: enemy/sticky-slime
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/de65819ee83eeff21a9a
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-2
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 1
+    mode: standard
+  id: relationship/def75ea9888ec087c821
+- subject: enemy/scorpion
+  predicate: observed_in
+  object: stage/3-4a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 10
+    mode: standard
+  id: relationship/df123a4de5a4655120d0
+- subject: enemy/red-goblin
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/df46fafc0d5f1f64a50d
+- subject: enemy/sticky-slime
+  predicate: observed_in
+  object: stage/1-1
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 1
+    mode: standard
+  id: relationship/df6f2116a71bd96a0a25
+- subject: boon/crit-chain
+  predicate: requires
+  object: term/critical-hit
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Eligible critical hit gives 75% chance of extra attack.
+  id: relationship/e28ea59e8602b4df5240
+- subject: enemy/rot-mage
+  predicate: listed_in
+  object: stage/3-5
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/e2c323a3fd3cb8ebd9ab
+- subject: enemy/scorpion
+  predicate: listed_in
+  object: stage/3-5
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion
+    scope: Only the listed stage, mode and floors.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/e3607b408a9f1583a2e0
+- subject: synergy/dagger-crit-charge
+  predicate: applies_to
+  object: term/dagger
+  evidence: *id013
+  id: relationship/e3c748f01eccc6329198
+- subject: synergy/stacks-durable-target
+  predicate: applies_to
+  object: term/landed-hit
+  evidence: *id008
+  id: relationship/e5d5305d584297bb2a73
+- subject: term/multi-hit
+  predicate: requires
+  object: term/accuracy
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Each attempted strike is resolved against its own hit chance; no assumption those odds are
+      always equal.
+  id: relationship/e6af4159a45696625c14
+- subject: mechanic/crit-lotto
+  predicate: related_reference
+  object: synergy/dagger-crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/e6b05702128d16aba717
+- subject: enemy/forest-orc
+  predicate: listed_in
+  object: stage/zone-2
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/ea5122ab97006aad4b2e
+- subject: enemy/skeleton-archer
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/eab5d58ecef8494f8adc
+- subject: synergy/golden-hunger-emperor
+  predicate: applies_to
+  object: term/luck
+  evidence: *id004
+  id: relationship/eb612ff882f538ea1537
+- subject: mechanic/crit-charge
+  predicate: related_reference
+  object: armor-item/edged-iron-plate
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f2724ce0eb7e316a360c
+- subject: build/dagger-crit
+  predicate: applies_to
+  object: boon/crit-chain
+  evidence: *id009
+  id: relationship/f5380c8ba09ecdf9a6b4
+- subject: mechanic/ring-activation
+  predicate: related_reference
+  object: boon/ring-feedback
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f54adfe07fe65762cb01
+- subject: mechanic/extraction
+  predicate: related_reference
+  object: mechanic/gear-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f605f2c89c7a2e8d8691
+- subject: enemy/imp
+  predicate: observed_in
+  object: stage/1-3a
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp
+    scope: Only the listed stage, mode and floors.
+    upstream_class: observed
+  qualifiers:
+    floors:
+    - 1
+    mode: standard
+  id: relationship/f6547517bb196a7f3105
+- subject: mechanic/boss-run
+  predicate: related_reference
+  object: mechanic/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/boss-run
+    scope: Document navigation only, not a mechanical causal claim.
+    upstream_class: reference_link
+  id: relationship/f8a87132a7380c909fea
+- subject: enemy/gargoyle
+  predicate: listed_in
+  object: stage/zone-1
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle
+    scope: In-game Monster Compendium; exact floors unknown.
+    upstream_class: roster
+  qualifiers:
+    floors: null
+    mode: zone-roster
+  id: relationship/f9eec7d5c7eb210c5fe9
+- subject: synergy/dagger-crit-chain
+  predicate: applies_to
+  object: formula/crit-chain
+  evidence: *id010
+  id: relationship/fc8ecd52580bb9a1200e
+- subject: enemy/ancient-lizard
+  predicate: observed_in
+  object: stage/3-5
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard
+    scope: Reflective variant before Floor 10
+    upstream_class: observed
+  qualifiers:
+    floors: null
+    mode: standard
+  id: relationship/feabc3871f86cc034a83

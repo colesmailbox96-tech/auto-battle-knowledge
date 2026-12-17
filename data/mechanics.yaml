@@ -1,0 +1,668 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/accuracy-evasion
+  name: What are the Accuracy and Evasion caps?
+  kind: mechanic
+  category: Combat
+  description: The listed Accuracy cap is 95% generally and 85% for Greatswords. Evasion is capped at
+    95% in regular dungeons and at 85% in Endless. Trap evasion from DEX can reach 90%.
+  scope: These are listed limits, not guaranteed odds against a specific enemy.
+  table:
+    heading: Listed limits
+    cols:
+    - Stat
+    - Where it applies
+    - Cap
+    rows:
+    - - Accuracy
+      - General weapon attacks
+      - 95%
+    - - Accuracy
+      - Greatswords
+      - 85%
+    - - Evasion
+      - Regular dungeons
+      - 95%
+    - - Evasion
+      - Endless Dungeon
+      - 85%
+    - - Trap evasion
+      - From DEX
+      - 90%
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: These are listed limits, not guaranteed odds against a specific enemy.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - synergy/dagger-crit-chain
+  - term/dexterity
+  - term/multi-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/boss-run
+  name: What carries over into Boss Run?
+  kind: mechanic
+  category: Dungeons
+  description: Boss Run is a seven-round gauntlet against a previously defeated boss. Your level, stats,
+    Traits and equipped Special Potion carry over. Your lobby gear and Passive Boons do not; you draft
+    them during the challenge.
+  scope: Boss Run mode. Different entry Tiers can change boss power, item tier and rewards.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/boss-run
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/boss-run
+    scope: Boss Run mode. Different entry Tiers can change boss power, item tier and rewards.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - mechanic/extraction
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/broken-luck
+  name: How does Broken Luck's forced critical hit work?
+  kind: mechanic
+  category: Combat
+  description: Broken Luck's No-Crit Blade ordinarily makes a landed weapon strike a critical hit, but
+    changes the base critical multiplier to 75% of normal damage (86.25% on the starred T3 card). Bonus
+    Crit Damage still adds to that base. This does not make the attack unable to miss.
+  scope: Broken Luck weapon effect; the 86.25% value applies to the starred T3 card.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Broken Luck weapon effect; the 86.25% value applies to the starred T3 card.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - term/evasion
+  - term/iron-shell
+  - weapon/broken-luck
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/counterattack-armor
+  name: How does Mirror's Grace counterattack?
+  kind: mechanic
+  category: Equipment
+  description: Mirror's Grace immediately counters an eligible evade. The listed counter deals 80% Weapon
+    Damage on T1, 140% on T3, and 200% on the highest listed T11 +1 card. It uses the value on the equipped
+    roll.
+  scope: The listed percentages are of Weapon Damage. Exact eligible special attacks and whether counters
+    can crit are unknown.
+  table:
+    heading: Listed counterattack multipliers
+    cols:
+    - Mirror's Grace card
+    - On-evade counter
+    rows:
+    - - T1 with Counterattack Armor
+      - 80% Weapon Damage
+    - - T3 or T3 +2
+      - 140% Weapon Damage
+    - - T11 +1
+      - 200% Weapon Damage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: The listed percentages are of Weapon Damage. Exact eligible special attacks and whether counters
+      can crit are unknown.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - armor-item/mirrors-grace
+  - term/evasion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/crit-chain
+  name: How does Crit Chain work?
+  kind: mechanic
+  category: Combat
+  description: Crit Chain is a Keystone boon that gives a 75% chance of an extra attack after a critical
+    hit. Extra attacks can trigger more attacks. A miss can end the chain; a universal in-game cap has
+    not been established.
+  scope: The 75% is the chance after an eligible crit, not the chance per attempted swing.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: The 75% is the chance after an eligible crit, not the chance per attempted swing.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/crit-chain
+  - term/critical-hit
+  - term/evasion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/crit-charge
+  name: How does Crit Charge work on Edged Iron Plate?
+  kind: mechanic
+  category: Equipment
+  description: Edged Iron Plate's Crit Charge adds 20 percentage points of Crit Chance for a hit taken,
+    up to a +140-point bonus. Landing a crit spends 20 points from that bonus.
+  scope: Crit Charge on Edged Iron Plate; the accumulated bonus is separate from other sources of crit
+    chance.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Crit Charge on Edged Iron Plate; the accumulated bonus is separate from other sources of crit
+      chance.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - armor-item/edged-iron-plate
+  - build/counter-armor
+  - term/attrition
+  - term/multi-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/crit-lotto
+  name: What does Crit Lotto do on Gambler's Notch?
+  kind: mechanic
+  category: Combat
+  description: Gambler's Notch rolls a variable Weapon Damage adjustment when a hit crits. The endpoints
+    depend on tier. For example, T3 lists −53.9% to +388.5%. Those endpoints do not reveal the average
+    roll.
+  scope: Listed crit-only damage adjustments, not crit chance; other tiers and variants may have different
+    limits.
+  table:
+    heading: Crit Lotto endpoints by tier
+    cols:
+    - Tier
+    - Low adjustment
+    - High adjustment
+    rows:
+    - - T1
+      - −30.8%
+      - +222%
+    - - T2
+      - −42.35%
+      - +305.25%
+    - - T3
+      - −53.9%
+      - +388.5%
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
+    scope: Listed crit-only damage adjustments, not crit chance; other tiers and variants may have different
+      limits.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - synergy/dagger-crit-chain
+  - term/critical-hit
+  - weapon/gamblers-notch
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/deep-and-deep-plus
+  name: How do you unlock Deep+ and use Echoes?
+  kind: mechanic
+  category: Progression
+  description: After a Normal stage clear, you can risk the run's rewards by entering Deep. Spend 10 Echoes
+    there to unlock Deep+ for that specific stage. Deep+ skips the Normal floors and starts at Deep Floor
+    1 with ×2.0 risk and enhanced enemies.
+  scope: Deep and Deep+ after a Normal stage clear; not the Endless Dungeon exchange.
+  table:
+    heading: Infusion and rewards
+    cols:
+    - Option
+    - Cost or effect
+    rows:
+    - - Unlock Deep+
+      - 10 Echoes; permanently unlocks that Stage's Deep+
+    - - Deep Infusion
+      - 5 Echoes; one +1 Tier infusion up to T7
+    - - Deep+ Infusion+
+      - 5 Potent Echoes; another +1 Tier on already infused gear, up to T8
+    - - Deep+ statues
+      - Two per floor; one additional Core Boon statue on Floors 1–3
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus
+    scope: Deep and Deep+ after a Normal stage clear; not the Endless Dungeon exchange.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - mechanic/endless-dungeon
+  - mechanic/gear-recovery
+  - term/echo
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/elite-plus
+  name: Which enemies count as Elite+?
+  kind: mechanic
+  category: Dungeons
+  description: For gear and boon effects, Elite+ includes Mutated, Elite, Super Elite and Boss enemies.
+    It identifies eligible targets, not a shared stat multiplier or a promise that every status effect
+    works on a boss.
+  scope: In-game Help explicitly describes gear and boon target eligibility. It does not establish that
+    all Traits use the same rule.
+  table:
+    heading: Named enemy modifiers
+    cols:
+    - Modifier
+    - Effect
+    rows:
+    - - Lifesteal
+      - Heals the enemy when it damages the player.
+    - - Berserk
+      - Increases enemy Attack at 50% HP or below.
+    - - Command
+      - More other enemies nearby increase its attack damage.
+    - - Reflect
+      - Returns part of damage taken, including physical damage, to the player.
+    - - Sturdy
+      - Caps damage from each individual hit.
+    - - Ironclad
+      - Greatly reduces player weapon critical-hit chance.
+    - - Grudge
+      - Gains Attack when another nearby enemy dies, up to 4 stacks.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus
+    scope: In-game Help explicitly describes gear and boon target eligibility. It does not establish that
+      all Traits use the same rule.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - term/measurement-scope
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/endless-dungeon
+  name: When can you safely leave Endless Dungeon?
+  kind: mechanic
+  category: Dungeons
+  description: Safe returns appear on Floors 2, 5, 7 and 10 of every ten-floor cycle. Endless unlocks
+    after defeating the Zone 4 boss and opening Zone 5. It costs 1 Beer to enter and each new challenge
+    starts at Floor 1.
+  scope: Endless Dungeon only. Safe-return floors are not the Normal dungeon's Extract rule.
+  table:
+    heading: Recurring Endless checkpoints
+    cols:
+    - Where
+    - What happens
+    rows:
+    - - Floors 2, 5, 7, 10 each cycle
+      - Safely return, exchange Echoes or continue
+    - - Floors 3 and 8 each cycle
+      - Boon Workshop
+    - - Floors 5, 15, 25…
+      - Miniboss rewards one regular-boon temporary upgrade slot
+    - - Floors 10, 20, 30…
+      - Boss defeat offers a lasting boon upgrade
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon
+    scope: Endless Dungeon only. Safe-return floors are not the Normal dungeon's Extract rule.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - mechanic/deep-and-deep-plus
+  - mechanic/extraction
+  - term/echo
+  - term/evasion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/enemy-hp-scaling
+  name: Does Stalwart reveal how enemy HP scales?
+  kind: mechanic
+  category: Dungeons
+  description: Stalwart caps damage per hit, not per action. On matched Sticky Slimes in standard Path
+    of Elite+, the cap was about 2.1× higher in 1-2 than 1-1 at Floors 8 and 10. That suggests the same
+    HP ratio only if the cap fraction is unchanged.
+  scope: Matched Sticky Slime variants only. These are per-hit damage caps, not HP totals or a universal
+    stage multiplier.
+  table:
+    heading: Matched Sticky Slime damage caps
+    cols:
+    - Floor
+    - Stage 1-1
+    - Stage 1-2
+    - Stage 1-3A
+    rows:
+    - - '8'
+      - '80'
+      - '169'
+      - Not listed
+    - - '9'
+      - '101'
+      - Not listed
+      - '397'
+    - - '10'
+      - '136'
+      - '288'
+      - Not listed
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Matched Sticky Slime variants only. These are per-hit damage caps, not HP totals or a universal
+      stage multiplier.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - enemy/imp
+  - enemy/sticky-slime
+  - term/echo
+  - term/elite-plus
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/extraction
+  name: How does extraction work in a normal dungeon?
+  kind: mechanic
+  category: Progression
+  description: Pressing Extract mid-run creates an Escape Route on the next floor. Reach it to keep your
+    gear and Gold. You can't use mid-run Extract on the final floor; leaving after a successful clear
+    is a separate choice.
+  scope: Standard dungeon rules. Boss Run and Endless have their own extraction windows.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction
+    scope: Standard dungeon rules. Boss Run and Endless have their own extraction windows.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - mechanic/boss-run
+  - mechanic/endless-dungeon
+  - mechanic/gear-recovery
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/gear-recovery
+  name: Which lost gear can you recover at the Cathedral?
+  kind: mechanic
+  category: Progression
+  description: Gear Recovery can recover Epic-or-higher items that were equipped when you entered and
+    were later lost. Items first acquired during that run are not eligible. The Cathedral tracks up to
+    10 eligible items; you can pin up to 3.
+  scope: Cathedral → Gear Recovery. The location requirement follows the item's original tier, not its
+    infused tier.
+  table:
+    heading: What the three quest types require
+    cols:
+    - Quest type
+    - How it counts
+    rows:
+    - - Cumulative
+      - Eligible progress carries over across runs.
+    - - Instant Completion
+      - Meet the requirement within one run; no stage clear required.
+    - - Clear Required
+      - Meet the requirement and clear Floor 10 of the specified Normal stage.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery
+    scope: Cathedral → Gear Recovery. The location requirement follows the item's original tier, not its
+      infused tier.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - mechanic/deep-and-deep-plus
+  - mechanic/extraction
+  - term/echo
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/gear-tier-affixes
+  name: What's the difference between gear tier, rarity and stars?
+  kind: mechanic
+  category: Equipment
+  description: Tier determines the baseline item strength; rarity is a separate classification. An affix
+    is a stat rolled when qualifying gear is found. A ★ marks a Greater Affix or strengthened eligible
+    gear trait; it isn't an infusion level.
+  scope: The ordinary run-affix rules apply to Epic and higher gear. Town shop gear does not receive those
+    affixes.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes
+    scope: The ordinary run-affix rules apply to Epic and higher gear. Town shop gear does not receive
+      those affixes.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - term/echo
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/golden-hunger
+  name: How does Golden Hunger turn Gold into damage?
+  kind: mechanic
+  category: Equipment
+  description: Golden Hunger's Greed Eater converts Gold into Luck and stops gaining Luck at 200, but
+    still consumes Gold at the cap. T2 gives +0.5% Final Damage per Luck, so 200 Luck is +100% Final Damage
+    from that effect.
+  scope: T2 Greed Eater is the +0.5% rate. T1 lists +0.36% per Luck.
+  table:
+    heading: Greed Eater by tier
+    cols:
+    - Card
+    - Bonus per Luck
+    - Bonus at 200 Luck
+    rows:
+    - - T1
+      - +0.36% Final Damage
+      - +72% Final Damage
+    - - T2
+      - +0.5% Final Damage
+      - +100% Final Damage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: T2 Greed Eater is the +0.5% rate. T1 lists +0.36% per Luck.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - armor-item/emperor-armor
+  - term/final-damage
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/ice-vortex
+  name: How do Ice Vortex, Freeze and Break interact?
+  kind: mechanic
+  category: Equipment
+  description: T3 Ice Vortex costs 18 MP and lists +100 percentage points of crit vulnerability and −50%
+    DEF for 3 turns. It can freeze ordinary enemies. Against the Stage 3-5 Retreat ↑↑ Vampire Lord, it
+    reduces Break by 15 rather than freezing the main body.
+  scope: Ring values refer to the T3 card. The −15 Break behavior is specific to the listed Vampire Lord
+    encounter.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex
+    scope: Ring values refer to the T3 card. The −15 Break behavior is specific to the listed Vampire
+      Lord encounter.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - enemy/vampire-lord
+  - enemy/vampire-lords-bats
+  - mechanic/vampire-lord-healing
+  - term/break
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/ring-activation
+  name: What determines when Ring skills activate?
+  kind: mechanic
+  category: Equipment
+  description: A Ring can auto-cast when you have enough MP, its cooldown is ready, and its individual
+    trigger and activation conditions are met. MP alone does not guarantee a cast. INT affects activation
+    chance, MP recovery and listed Ring scaling.
+  scope: General Ring rules; cost, cooldown, bonus activation and targeting depend on the individual card.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: General Ring rules; cost, cooldown, bonus activation and targeting depend on the individual
+      card.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/burning-hand
+  - boon/ring-feedback
+  - term/break
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/stat-reset
+  name: How much does a Stat Reset cost?
+  kind: mechanic
+  category: Progression
+  description: A Stat Reset refunds every allocated stat point. Cost is allocated points multiplied by
+    the Gold-per-point rate for the highest Zone reached. Unspent points are free and resetting Traits
+    is a different action.
+  scope: Permanent character stats in the lobby; does not describe Trait refunds.
+  table:
+    heading: Gold per allocated point
+    cols:
+    - Highest Zone reached
+    - Gold per point
+    rows:
+    - - '1'
+      - '20'
+    - - '2'
+      - '40'
+    - - '3'
+      - '60'
+    - - '4'
+      - '80'
+    - - '5'
+      - '100'
+    - - '6'
+      - '120'
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset
+    scope: Permanent character stats in the lobby; does not describe Trait refunds.
+    upstream_class: codex_explanation
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/vampire-lord-healing
+  name: How do you deal with Vampire Lord's healing?
+  kind: mechanic
+  category: Dungeons
+  description: Clear Vampire Lord's summoned bats before they merge. In the Stage 3-5, Floor 10 Retreat
+    ↑↑ encounter, a single surviving bat restored 162,640 HP. A complete bat-wave clear prevents that
+    merge heal and weakens the boss.
+  scope: Numerical values apply to Stage 3-5 Floor 10, Path of Elite+, Retreat ↑↑. Other awakenings and
+    Boss Run can differ.
+  table:
+    heading: Drain healing per event
+    cols:
+    - Phase
+    - Life Siphon
+    - Blood Drain
+    rows:
+    - - '1'
+      - 2,440
+      - 4,880
+    - - '2'
+      - 3,660
+      - 7,320
+    - - '3'
+      - 4,880
+      - 9,760
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing
+    scope: Numerical values apply to Stage 3-5 Floor 10, Path of Elite+, Retreat ↑↑. Other awakenings
+      and Boss Run can differ.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - enemy/vampire-lord
+  - enemy/vampire-lords-bats
+  - mechanic/ice-vortex
+  - term/break
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/vital-drain-breath-of-life
+  name: 'Vital Drain or Breath of Life: which heals more?'
+  kind: mechanic
+  category: Combat
+  description: Vital Drain restores 5% of eligible critical-hit damage as HP. Breath of Life regenerates
+    2% of max HP per turn. Before overhealing and other limits, Vital Drain heals more if you deal eligible
+    crit damage greater than 40% of max HP per turn.
+  scope: This is a break-even comparison of the listed effects, not a guarantee of actual healing in a
+    fight.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: This is a break-even comparison of the listed effects, not a guarantee of actual healing in
+      a fight.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/breath-of-life
+  - boon/vital-drain
+  - term/evasion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/weapon-classes
+  name: How do the four weapon classes attack?
+  kind: mechanic
+  category: Combat
+  description: Daggers make two separately rolled 45% strikes, Longswords normally attack one target,
+    Greatswords trade accuracy for critical damage, and Axes attack up to eight adjacent tiles at 80%
+    Weapon Damage. Named gear and Traits can change the standard patterns.
+  scope: Standard weapon-class rules, before item and Trait exceptions.
+  table:
+    heading: Standard class patterns
+    cols:
+    - Class
+    - Attack pattern
+    - Important modifier
+    rows:
+    - - Dagger
+      - Two separately rolled strikes, 45% each
+      - +10% Crit Chance on the class guide
+    - - Longsword
+      - Single target
+      - Named traits and equipment can change the action
+    - - Greatsword
+      - Standard weapon strike
+      - Accuracy −10%; Crit Damage 200%; 85% listed Accuracy cap
+    - - Axe
+      - Up to eight adjacent tiles
+      - 80% Weapon Damage
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
+    scope: Standard weapon-class rules, before item and Trait exceptions.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - trait/flowing-edge
+  - trait/quick-recovery
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: mechanic/weapon-damage
+  name: What does Estimated Weapon Damage include?
+  kind: mechanic
+  category: Combat
+  description: Estimated Weapon Damage is the character panel's estimate for one normal weapon attack.
+    It includes current applicable bonuses, but not the target's Defense or target-specific effects. It
+    is not a prediction of a final combat hit.
+  scope: Character Info panel; hit chance, crit, target damage factors and final in-combat triggers still
+    matter.
+  table: null
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
+    scope: Character Info panel; hit chance, crit, target damage factors and final in-combat triggers
+      still matter.
+    upstream_class: codex_explanation
+  related_entity_ids:
+  - boon/destructive-instinct
+  - formula/crit-chain-finite-cap
+  - term/dexterity

@@ -1,0 +1,248 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/broken-luck-panel-atk
+  name: Broken Luck T3 panel ATK fit
+  kind: formula
+  description: round((1.6 × STR + 0.4 × DEX) × 2.56)
+  expression: round((1.6 × STR + 0.4 × DEX) × 2.56)
+  parameters:
+    STR: Displayed Strength including gear
+    DEX: Displayed Dexterity including gear
+  example:
+    inputs:
+      STR: 116
+      DEX: 116
+    expected: 594
+    example_scope: Illustrative arithmetic from displayed en-US inputs, not a new screenshot measurement.
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: T3 Broken Luck +156% ATK. Lobby pre-target-defense panel; not a general Longsword formula.
+  related_entity_ids:
+  - weapon/broken-luck
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/crit-chain
+  name: Expected Crit Chain attempts and hits
+  kind: formula
+  description: q = 0.75 × p × c; E(attempts) = 1/(1−q); E(hits) = p/(1−q)
+  expression: q = 0.75 × p × c; E(attempts) = 1/(1−q); E(hits) = p/(1−q)
+  parameters:
+    p: Hit probability
+    c: Crit probability on hit
+    q: Continuation probability
+  example:
+    inputs:
+      p: 0.75
+      c: 1
+    expected_attempts: 2.2857142857142856
+    expected_hits: 1.7142857142857142
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Identical independent recursive attempts without a cap. The 75% on-crit effect is documented
+      in the game card; a universal in-game cap is unknown.
+  related_entity_ids:
+  - boon/crit-chain
+  - formula/crit-chain-finite-cap
+  - synergy/broken-luck-crit-chain
+  - synergy/dagger-crit-chain
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/crit-chain-finite-cap
+  name: Crit Chain with a hypothetical cap
+  kind: formula
+  description: E(attempts) = Σ(q^i), i from 0 through k; E(hits) = p × E(attempts)
+  expression: E(attempts) = Σ(q^i), i from 0 through k; E(hits) = p × E(attempts)
+  parameters:
+    q: Same as uncapped Crit Chain; continuation probability
+    k: Maximum extra attempts assumed, not a discovered game cap
+    p: Hit probability
+  example:
+    inputs:
+      p: 0.75
+      c: 1
+      k: 2
+    expected_attempts: 1.87890625
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71
+    scope: One initial attempt and a user-selected cap; extra attacks use the same parameters.
+  related_entity_ids:
+  - formula/crit-chain
+  - mechanic/weapon-damage
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/dagger-weapon-atk
+  name: Calibrated dagger Weapon ATK
+  kind: formula
+  description: round((1.6 × STR + 0.8 × DEX) × 0.45 × (1 + ATK_percent/100))
+  expression: round((1.6 × STR + 0.8 × DEX) × 0.45 × (1 + ATK_percent/100))
+  parameters:
+    ATK_percent: Selected item bonus percent, e.g. 102
+    STR: Displayed STR
+    DEX: Displayed DEX
+  example:
+    inputs:
+      STR: 62
+      DEX: 49
+      ATK_percent: 102
+    expected: 126
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2
+    scope: Calibrated for T2 Golden Hunger +102% and T3 Gambler's Notch +161%, not all dagger procs or
+      all weapons.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/greed-eater
+  name: Golden Hunger Final Damage factor
+  kind: formula
+  description: factor = 1 + rate × min(max(Luck, 0), 200)
+  expression: factor = 1 + rate × min(max(Luck, 0), 200)
+  parameters:
+    rate: 0.0036 for T1; 0.005 for T2
+    Luck: Current Greed Eater Luck; do not substitute gold
+  example:
+    inputs:
+      Luck: 200
+      rate: 0.005
+    expected: 2
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: Derived from listed per-Luck card bonuses; acts on Final Damage, not lobby raw ATK.
+  related_entity_ids:
+  - build/long-fight-gold
+  - synergy/golden-hunger-emperor
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/healing-break-even
+  name: Vital Drain and Breath of Life nominal break-even
+  kind: formula
+  description: 0.05 × eligible_crit_damage = 0.02 × max_HP; eligible_crit_damage = 0.4 × max_HP
+  expression: 0.05 × eligible_crit_damage = 0.02 × max_HP; eligible_crit_damage = 0.4 × max_HP
+  parameters:
+    eligible_crit_damage: Eligible critical damage during one comparison turn
+    max_HP: Max HP pool
+  example:
+    inputs:
+      max_HP: 500
+    expected: 200
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Compare nominal healing over one turn; ignores overheal, caps and recovery timing.
+  related_entity_ids:
+  - boon/breath-of-life
+  - boon/vital-drain
+  - synergy/vital-drain-crit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/independent-evade
+  name: Probability of at least one evade
+  kind: formula
+  description: P(at least one) = 1 − (1−e)^n
+  expression: P(at least one) = 1 − (1−e)^n
+  parameters:
+    e: Per-attack evade probability under chosen conditions
+    n: Number of eligible independent attacks
+  example:
+    inputs:
+      e: 0.6
+      n: 3
+    expected: 0.936
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion
+    scope: Independence and identical per-attack chance are mathematical assumptions. Not a guaranteed
+      counter or boon uptime.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/matched-stalwart-ratio
+  name: Conditional HP ratio from matched Stalwart caps
+  kind: formula
+  description: HP_B / HP_A = cap_B / cap_A only if cap fraction is identical and rounding negligible
+  expression: HP_B / HP_A = cap_B / cap_A only if cap fraction is identical and rounding negligible
+  parameters:
+    cap_A: First matched per-hit cap
+    cap_B: Second matched per-hit cap
+  example:
+    inputs:
+      cap_A: 80
+      cap_B: 169
+    approx: 2.1125
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling
+    scope: Same enemy and floor; same modifier and unknown common fraction. Not a universal scaling law
+      or HP estimate.
+  related_entity_ids:
+  - term/stalwart
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/single-strike-expectation
+  name: Expected damage per ordinary strike
+  kind: formula
+  description: E = p × B × [1 + c × (C − 1)]
+  expression: E = p × B × [1 + c × (C − 1)]
+  parameters:
+    p: Probability a strike hits, 0–1
+    B: Normal landed strike damage under a fixed target scenario
+    c: Critical probability conditional on a hit, 0–1
+    C: Total crit multiplier; 150% means 1.5
+  example:
+    inputs:
+      p: 0.75
+      B: 100
+      c: 0.2
+      C: 1.5
+    expected: 82.5
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/4
+    scope: No Crit Lotto, cap, or chain; multipliers and probabilities fixed.
+  related_entity_ids:
+  - build/dagger-crit
+  - term/accuracy
+  - term/critical-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: formula/stat-reset
+  name: Stat reset Gold cost
+  kind: formula
+  description: Gold = allocated_points × rate_for_highest_zone
+  expression: Gold = allocated_points × rate_for_highest_zone
+  parameters:
+    allocated_points: Spent stat points; unspent points not charged
+    rates: 'Zones 1–6: 20, 40, 60, 80, 100, 120'
+  example:
+    inputs:
+      allocated_points: 100
+      highest_zone: 3
+    expected: 6000
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset
+    scope: Lobby stat reset, not trait refunds.
+  related_entity_ids: []

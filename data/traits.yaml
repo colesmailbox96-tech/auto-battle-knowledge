@@ -1,0 +1,474 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/blade-chain
+  name: Blade Chain
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 1/1
+    rarity: null
+    unlock_status: Stage 3-3A or 3-3B clear required
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/blade-chain#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/blade-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/blade-chain
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/crisis-sense
+  name: Crisis Sense
+  kind: trait
+  category: Always Active
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Rank 1
+    rarity: null
+    unlock_status: Always Active
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/crisis-sense#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/crisis-sense
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/crisis-sense
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/dagger-mastery
+  name: Dagger Mastery
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/1
+    rarity: null
+    unlock_status: Stage 4-5 Clear Required
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/dagger-mastery#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/dagger-mastery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/dagger-mastery
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/elite-recognition
+  name: Elite+ Recognition
+  kind: trait
+  category: Always Active
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Rank 2 · ×2
+    rarity: null
+    unlock_status: Always Active
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/elite-recognition#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/elite-recognition
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/elite-recognition
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/expedition-instinct
+  name: Expedition Instinct
+  kind: trait
+  category: Always Active
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Rank 1
+    rarity: null
+    unlock_status: Always Active
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/expedition-instinct#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/expedition-instinct
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/expedition-instinct
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/flowing-edge
+  name: Flowing Edge
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: If the first Dagger strike lands, the second gains +10 Accuracy at Rank 2, or +15 at Rank
+    3.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 3/3
+    rarity: null
+    unlock_status: Stage 2-5 clear required for Rank 3
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - mechanic/weapon-classes
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/offensive-breath
+  name: Offensive Breath
+  kind: trait
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Rank 1
+    rarity: null
+    unlock_status: Weapon trait
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/offensive-breath#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/offensive-breath
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/offensive-breath
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/opening-lock
+  name: Opening Lock
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/1
+    rarity: null
+    unlock_status: Prerequisite; Stage 3-3A or 3-3B clear required
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/opening-lock#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/opening-lock
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/opening-lock
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/pinpoint-aim
+  name: Pinpoint Aim
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/3
+    rarity: null
+    unlock_status: Prerequisite
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/pinpoint-aim#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/pinpoint-aim
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/pinpoint-aim
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/polar-edge
+  name: Polar Edge
+  kind: trait
+  category: Dagger / Greatsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/1
+    rarity: null
+    unlock_status: Stage 3-5 Clear Required
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/polar-edge#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/polar-edge
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/polar-edge
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/quick-hands
+  name: Quick Hands
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 1/1
+    rarity: null
+    unlock_status: Ranked effect
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-hands#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-hands
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-hands
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/quick-recovery
+  name: Quick Recovery
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: Rank 3 adds +12% damage to the second Dagger strike.
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 3/3
+    rarity: null
+    unlock_status: Ranked effect
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery
+    scope: Listed roll and in-game scope apply; see the cited entry.
+  related_entity_ids:
+  - mechanic/weapon-classes
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/read-the-wobble
+  name: Read the Wobble
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/3
+    rarity: null
+    unlock_status: Other Path Chosen
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/read-the-wobble#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/read-the-wobble
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/read-the-wobble
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/shadow-double
+  name: Shadow Double
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/1
+    rarity: null
+    unlock_status: Stage 5-5 Clear Required
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/shadow-double#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/shadow-double
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/shadow-double
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/single-opening
+  name: Single Opening
+  kind: trait
+  category: Dagger
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: 0/1
+    rarity: null
+    unlock_status: Stage 5-5 Clear Required
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/single-opening#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/single-opening
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/single-opening
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/strong-stomach
+  name: Strong Stomach
+  kind: trait
+  category: Always Active
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Ranks 1 and 2
+    rarity: null
+    unlock_status: Always Active
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/strong-stomach#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/strong-stomach
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/strong-stomach
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/sword-path
+  name: Sword Path
+  kind: trait
+  category: Longsword
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Rank 1 · ×2
+    rarity: null
+    unlock_status: Listed value includes ×2
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/sword-path#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/sword-path
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/sword-path
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: trait/waste-not
+  name: Waste Not
+  kind: trait
+  category: Always Active
+  aliases: []
+  description: null
+  base_stats: null
+  variants:
+  - id: effect-1
+    rank: Rank 1
+    rarity: null
+    unlock_status: Always Active
+    effect_name: null
+    stats: null
+    listed_stats: null
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/waste-not#roll-effect-1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/waste-not
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/waste-not
+    scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
+      no unqualified effect inference is made.
+    upstream_class: catalog_snapshot
+  related_entity_ids: []

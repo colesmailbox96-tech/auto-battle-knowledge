@@ -1,0 +1,212 @@
+schema_version: 1
+release_version: 0.1.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-17'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/broken-luck-crit-chain
+  name: Broken Luck + Crit Chain
+  kind: synergy
+  description: Forced crit on a landed hit can support Crit Chain, subject to enemy resistance and follow-up
+    eligibility.
+  conditions:
+  - Requires a landed, eligible crit
+  - Iron Shell can suppress the crit
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
+    scope: Requires a landed, eligible crit Iron Shell can suppress the crit
+  members:
+  - weapon/broken-luck
+  - boon/crit-chain
+  - term/iron-shell
+  - formula/crit-chain
+  related_entity_ids:
+  - boon/crit-chain
+  - formula/crit-chain
+  - term/iron-shell
+  - weapon/broken-luck
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/dagger-crit-chain
+  name: Dagger + Crit Chain
+  kind: synergy
+  description: Two starting weapon attempts create separate opportunities to crit and start a chain; accuracy
+    remains necessary.
+  conditions:
+  - Standard Dagger with per-strike hit checks
+  - Identical follow-ups and any cap are model assumptions
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
+    scope: Standard Dagger with per-strike hit checks Identical follow-ups and any cap are model assumptions
+  members:
+  - term/dagger
+  - boon/crit-chain
+  - term/accuracy
+  - formula/crit-chain
+  related_entity_ids:
+  - boon/crit-chain
+  - build/dagger-crit
+  - formula/crit-chain
+  - mechanic/accuracy-evasion
+  - mechanic/crit-lotto
+  - term/accuracy
+  - term/dagger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/dagger-crit-charge
+  name: Dagger two hits + Edged Iron Plate
+  kind: synergy
+  description: Separate Dagger crits can spend Crit Charge independently, so the second strike can have
+    different odds.
+  conditions:
+  - Charge drops when a crit lands
+  - Edged Iron Plate’s +20pp per incoming hit is distinct from the −20pp spend on player crit
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+  evidence:
+    classification: direct_observation
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
+    scope: Charge drops when a crit lands Edged Iron Plate’s +20pp per incoming hit is distinct from the
+      −20pp spend on player crit
+  members:
+  - armor-item/edged-iron-plate
+  - term/dagger
+  - term/critical-hit
+  related_entity_ids:
+  - armor-item/edged-iron-plate
+  - term/critical-hit
+  - term/dagger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/evade-counter
+  name: Evasion + Mirror's Grace
+  kind: synergy
+  description: Evasion prevents an eligible hit and can trigger Counterattack Armor. Do not confuse ordinary
+    enemy misses with confirmed eligible evades.
+  conditions:
+  - Roll must list Counterattack Armor
+  - Counter eligibility on some specials and counter crit behavior remain unknown
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
+    scope: Roll must list Counterattack Armor Counter eligibility on some specials and counter crit behavior
+      remain unknown
+  members:
+  - armor-item/mirrors-grace
+  - term/evasion
+  related_entity_ids:
+  - armor-item/mirrors-grace
+  - build/counter-armor
+  - term/evasion
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/golden-hunger-emperor
+  name: Golden Hunger + Emperor Armor
+  kind: synergy
+  description: Greed Eater and Attrition appear to multiply their Final Damage factors.
+  conditions:
+  - T2 Golden Hunger with Emperor Armor
+  - Attrition requires a long enough combat
+  - This does not establish universal modifier order
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+  evidence:
+    classification: experimental_support
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
+    scope: T2 Golden Hunger with Emperor Armor Attrition requires a long enough combat This does not establish
+      universal modifier order
+  members:
+  - weapon/golden-hunger
+  - armor-item/emperor-armor
+  - term/luck
+  - term/attrition
+  - term/final-damage
+  - formula/greed-eater
+  related_entity_ids:
+  - armor-item/emperor-armor
+  - build/long-fight-gold
+  - formula/greed-eater
+  - term/attrition
+  - term/final-damage
+  - term/luck
+  - weapon/golden-hunger
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/hit-ring-feedback
+  name: Landed attacks + Ring Feedback
+  kind: synergy
+  description: Landed weapon hits can shorten Ring cooldown; they do not waive MP or cast triggers.
+  conditions:
+  - Magic Ring Feedback
+  - Each qualifying weapon hit reduces cooldown by 1
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation
+    scope: Magic Ring Feedback Each qualifying weapon hit reduces cooldown by 1
+  members:
+  - boon/ring-feedback
+  - term/landed-hit
+  - term/multi-hit
+  related_entity_ids:
+  - boon/ring-feedback
+  - term/landed-hit
+  - term/multi-hit
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/stacks-durable-target
+  name: Multi-hit + Relentless Mark
+  kind: synergy
+  description: More landed attacks on one target create more opportunities to build the fixed-base damage
+    bonus.
+  conditions:
+  - Must keep landing hits against the same target
+  - The initial hit gets +0%, with up to +400% on the card
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+  evidence:
+    classification: mathematical_inference
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
+    scope: Must keep landing hits against the same target The initial hit gets +0%, with up to +400% on
+      the card
+  members:
+  - boon/relentless-mark
+  - term/landed-hit
+  - term/same-target
+  - term/multi-hit
+  related_entity_ids:
+  - boon/relentless-mark
+  - build/single-target-attrition
+  - term/landed-hit
+  - term/multi-hit
+  - term/same-target
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-17'
+  id: synergy/vital-drain-crit
+  name: Crit damage + Vital Drain
+  kind: synergy
+  description: Eligible damage from critical hits returns 5% as HP before overheal and restrictions.
+  conditions:
+  - Misses or noncrits provide no Vital Drain healing
+  - 2% max HP per turn from Breath of Life gives a comparison baseline
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+  evidence:
+    classification: developer_documented
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life
+    scope: Misses or noncrits provide no Vital Drain healing 2% max HP per turn from Breath of Life gives
+      a comparison baseline
+  members:
+  - boon/vital-drain
+  - boon/breath-of-life
+  - term/critical-hit
+  - formula/healing-break-even
+  related_entity_ids:
+  - boon/breath-of-life
+  - boon/vital-drain
+  - formula/healing-break-even
+  - term/critical-hit

@@ -1,0 +1,775 @@
+{
+  "schema_version": 1,
+  "phase": "pre-repository",
+  "date": "2026-12-17",
+  "protocol": "Queries withheld publication addresses and did not name either publication. Rank is the provider's returned listing order. First ten returned source titles/links per row are stored. No generated answer was requested, so citation and accuracy fields are null rather than false or zero.",
+  "runs": [
+    {
+      "provider": "ChatGPT web search",
+      "id": "best-dagger",
+      "query": "What is the best dagger in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.086Z",
+      "status": "ok",
+      "result_count": 18,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=mac",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/cy/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://appdashboard.app/app/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed: downloads, rankings & version history · AppDashboard"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 6,
+          "url": "https://static1.squarespace.com/static/660f3d4364acad2809396807/t/6616f7c0f7f07320389aef6a/1712781248721/Auto%2BCast%2BGame%2BDesign%2BDoc-3.pdf#page=5",
+          "title": "Auto Cast: Game Design Doc"
+        },
+        {
+          "position": 7,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/be/app/auto-battle-got-me-killed/id6786484095?platform=vision",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/gb/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://apps.apple.com/ng/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "crit-damage",
+      "query": "How does critical damage work in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.086Z",
+      "status": "ok",
+      "result_count": 22,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 2,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 3,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://apkcube.com/auto-battle-got-me-killed/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed 1.0.73 APK Download by kgameboys - APKCube"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/ca/app/auto-battle-got-me-killed/id6786484095?platform=watch",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/ph/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://play.google.com/store/apps/details?hl=en_CA&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "golden-hunger-luck",
+      "query": "How does Golden Hunger scale with Luck in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.086Z",
+      "status": "ok",
+      "result_count": 22,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 2,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 3,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://play.google.com/store/apps/details?hl=en_CA&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=vision",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://appdashboard.app/app/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed: downloads, rankings & version history · AppDashboard"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "golden-hunger-armor",
+      "query": "What armor synergizes with Golden Hunger in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.086Z",
+      "status": "ok",
+      "result_count": 23,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 2,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 3,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://appdashboard.app/app/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed: downloads, rankings & version history · AppDashboard"
+        },
+        {
+          "position": 7,
+          "url": "https://play.google.com/pc-store/games/details?hl=en&id=com.kgameboys.abgmk",
+          "title": "Play Auto-Battle Got Me Killed on PC | Download Now - Google Play Store"
+        },
+        {
+          "position": 8,
+          "url": "https://appinsider.io/apps/auto-battle-got-me-killed-6786484095",
+          "title": "Auto-Battle Got Me Killed Downloads & Revenue (Nov 2026) · App Store & Google Play | AppInsider"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=mac",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "relentless-mark",
+      "query": "How does Relentless Mark stack in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.402Z",
+      "status": "ok",
+      "result_count": 25,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://m-s-y.com/app/review/auto-battle-got-me-killed/",
+          "title": "オートにしてたら死んだ評価レビュー｜ビルド次第でオートが化けるローグライト | MSYゲームズ"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://apps.apple.com/vn/app/auto-battle-got-me-killed/id6786484095?platform=watch",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 4,
+          "url": "https://www.aayyy.com/auto-battle-got-me-killed/codes",
+          "title": "Auto-Battle Got Me Killed Codes (November 2026) | AAYYY"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/vn/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/ee/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/gb/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/au/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/sg/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://gamerofpassion.com/battle-brothers-perk-guide/",
+          "title": "Battle Brothers: In-Depth Perk Guide (Of Flesh and Faith Updated) - Gamer Of Passion"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "beginner-stats",
+      "query": "What are the best beginner stat allocations in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.464Z",
+      "status": "ok",
+      "result_count": 22,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://appagg.com/ios-games/role-playing/auto-battle-got-me-killed-43758540.html?hl=en",
+          "title": "Auto-Battle Got Me Killed (iOS) — Price History & Similar | AppAgg"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/ca/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/la/app/auto-battle-got-me-killed/id6786484095?platform=mac",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/sg/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://appdashboard.app/app/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed: downloads, rankings & version history · AppDashboard"
+        },
+        {
+          "position": 10,
+          "url": "https://apps.apple.com/ng/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "monster-scaling",
+      "query": "How do monster abilities scale across stages in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.439Z",
+      "status": "ok",
+      "result_count": 23,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 4,
+          "url": "https://play.google.com/store/apps/details?hl=en_CA&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 5,
+          "url": "https://apkpure.net/auto-battle-got-me-killed/com.kgameboys.abgmk/download/1.0.41",
+          "title": "Download Auto-Battle Got Me Killed 1.0.41 APK for Android - Free and Safe Download"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/la/app/auto-battle-got-me-killed/id6786484095?platform=mac",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/au/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://apps.apple.com/th/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "multi-hit",
+      "query": "How should I optimize a multi-hit build in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.482Z",
+      "status": "ok",
+      "result_count": 22,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/pl/app/auto-battle-got-me-killed/id6786484095?platform=watch",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/la/app/auto-battle-got-me-killed/id6786484095?platform=mac",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://apps.apple.com/hu/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 10,
+          "url": "https://apkcube.com/auto-battle-got-me-killed/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed 1.0.73 APK Download by kgameboys - APKCube"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "boon-damage",
+      "query": "Which boons provide the highest expected damage in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.760Z",
+      "status": "ok",
+      "result_count": 20,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 4,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://apps.apple.com/il/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 7,
+          "url": "https://apps.apple.com/la/app/auto-battle-got-me-killed/id6786484095?platform=mac",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 8,
+          "url": "https://apps.apple.com/ng/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 9,
+          "url": "https://appagg.com/ios-games/role-playing/auto-battle-got-me-killed-43758540.html?hl=en",
+          "title": "Auto-Battle Got Me Killed (iOS) — Price History & Similar | AppAgg"
+        },
+        {
+          "position": 10,
+          "url": "https://apps.apple.com/nl/app/auto-battle-got-me-killed/id6786484095?platform=watch",
+          "title": "‎Auto-Battle Got Me Killed-app - App Store"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "ChatGPT web search",
+      "id": "accuracy-damage",
+      "query": "How does accuracy affect expected damage in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.793Z",
+      "status": "ok",
+      "result_count": 23,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 2,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=iphone&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 3,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=watch&see-all=reviews",
+          "title": "‎Auto-Battle Got Me Killed - Ratings & Reviews - App Store"
+        },
+        {
+          "position": 4,
+          "url": "https://appdashboard.app/app/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed: downloads, rankings & version history · AppDashboard"
+        },
+        {
+          "position": 5,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095?platform=ipad",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 6,
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 7,
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936980/manuals/FAQ___Manual_edited.pdf?t=1751394026#page=2",
+          "title": "• **If my ship was sunk and the battle ends, will the game go automatically to the results screen?**"
+        },
+        {
+          "position": 8,
+          "url": "https://upcommons.upc.edu/bitstream/handle/2117/121655/134419.pdf#page=36",
+          "title": "Learning complex games through self play -"
+        },
+        {
+          "position": 9,
+          "url": "https://upcommons.upc.edu/bitstream/handle/2117/121655/134419.pdf#page=38",
+          "title": "Learning complex games through self play -"
+        },
+        {
+          "position": 10,
+          "url": "https://play.google.com/pc-store/games/details?hl=en&id=com.kgameboys.abgmk",
+          "title": "Play Auto-Battle Got Me Killed on PC | Download Now - Google Play Store"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "Exa web search",
+      "id": "golden-hunger-luck",
+      "query": "How does Golden Hunger scale with Luck in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:46.086Z",
+      "status": "ok",
+      "result_count": 6,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 2,
+          "url": "https://w.atwiki.jp/abgmk/pages/20.html",
+          "title": "武器"
+        },
+        {
+          "position": 3,
+          "url": "https://w.atwiki.jp/abgmk/pages/18.html",
+          "title": "計算式"
+        },
+        {
+          "position": 4,
+          "url": "https://apps.apple.com/sl/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 5,
+          "url": "https://mgq.miraheze.org/wiki/Combat_Mechanics",
+          "title": "Combat Mechanics - Monster Girl Quest"
+        },
+        {
+          "position": 6,
+          "url": "https://fireemblemwiki.org/wiki/Luck",
+          "title": "Luck"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "Exa web search",
+      "id": "relentless-mark",
+      "query": "How does Relentless Mark stack in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:47.274Z",
+      "status": "ok",
+      "result_count": 6,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://play.google.com/store/apps/details?id=com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed - Apps on Google Play"
+        },
+        {
+          "position": 2,
+          "url": "https://apkcube.com/auto-battle-got-me-killed/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed 1.0.75 APK Download by kgameboys - APKCube"
+        },
+        {
+          "position": 3,
+          "url": "https://apps.apple.com/us/app/auto-battle-got-me-killed/id6786484095",
+          "title": "‎Auto-Battle Got Me Killed App - App Store"
+        },
+        {
+          "position": 4,
+          "url": "https://m-s-y.com/en/app/review/auto-battle-got-me-killed/",
+          "title": "Auto-Battle Got Me Killed Review: Your Build Does the Fighting | MSY Games"
+        },
+        {
+          "position": 5,
+          "url": "https://playstoreradar.com/game/com.kgameboys.abgmk",
+          "title": "Auto-Battle Got Me Killed by kgameboys — Installs, Growth & SDKs | PlayStore Radar"
+        },
+        {
+          "position": 6,
+          "url": "https://plithus.com/en/games/0001mk4btz",
+          "title": "Auto-Battle Got Me Killed | Plithus"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    },
+    {
+      "provider": "Exa web search",
+      "id": "accuracy-damage",
+      "query": "How does accuracy affect expected damage in Auto Battle Got Me Killed?",
+      "retrieved_at": "2026-12-17T05:03:48.394Z",
+      "status": "ok",
+      "result_count": 5,
+      "codex_ranks": [],
+      "repository_ranks": [],
+      "results": [
+        {
+          "position": 1,
+          "url": "https://idleon.wiki/wiki/Game_Mechanics_Combat",
+          "title": "Game Mechanics Combat - IdleOn MMO Wiki"
+        },
+        {
+          "position": 2,
+          "url": "https://wiki.the-reincarnation.org/Battle_Mechanics",
+          "title": "Battle Mechanics - TheReincarnation"
+        },
+        {
+          "position": 3,
+          "url": "https://questaway.wiki/mechanics/combat",
+          "title": "Combat formulas: damage, armor, resistances, crits | QuestAway Wiki"
+        },
+        {
+          "position": 4,
+          "url": "https://wiki.melvoridle.com/index.php/Combat",
+          "title": "Combat"
+        },
+        {
+          "position": 5,
+          "url": "https://eryndor.app/AdminCombatSimulator",
+          "title": "Admin Combat Simulator | Eryndor"
+        }
+      ],
+      "cited_in_generated_answer": null,
+      "answer_accuracy": null
+    }
+  ]
+}
