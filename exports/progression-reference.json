@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "game_version": "1.0.75",
+  "scope": "Dungeon generation inputs and verified component rules, not guaranteed spawn, drop or reward probabilities.",
+  "route_profiles": [
+    {
+      "type": "SwarmTrial",
+      "archetypeBias": "{\"chaff\":1.8,\"brute\":0.8,\"elite\":0.6}",
+      "rewardBias": "{\"gold\":1.1,\"exp\":1.15,\"chests\":1.5,\"recovery\":1.0}",
+      "riskIntent": "Lets area, kill-chain, and sustain builds overperform."
+    },
+    {
+      "type": "ElitePressure",
+      "archetypeBias": "{\"brute\":1.3,\"elite\":1.7,\"chaff\":0.7}",
+      "rewardBias": "{\"gold\":1.3,\"exp\":1.35,\"chests\":1.5,\"recovery\":0.95}",
+      "riskIntent": "Tests focus damage, burst windows, shields, and boss-readiness."
+    }
+  ],
+  "floor_bands": [
+    {
+      "id": "opening",
+      "floors": "[1,2,3]",
+      "intent": "Teach stage threats and establish a build direction.",
+      "threatBudgetMultiplier": "1.05",
+      "complexityBudget": "1",
+      "lootBudgetMultiplier": "1.05",
+      "recoveryBudgetMultiplier": "1.15",
+      "preferredEncounterPatterns": "[\"frontline\",\"single_backline\"]",
+      "specialFloorWeightMultiplier": "0.45"
+    },
+    {
+      "id": "build_definition",
+      "floors": "[4,5,6]",
+      "intent": "Let early build choices start paying off while adding risk-reward forks.",
+      "threatBudgetMultiplier": "1.0",
+      "complexityBudget": "2",
+      "lootBudgetMultiplier": "1.15",
+      "recoveryBudgetMultiplier": "1.0",
+      "preferredEncounterPatterns": "[\"frontline_backline\",\"cluster\",\"protected_caster\"]",
+      "specialFloorWeightMultiplier": "1.15"
+    },
+    {
+      "id": "route_pressure",
+      "floors": "[7,8]",
+      "intent": "Stress-test the chosen build through the selected route pressure.",
+      "threatBudgetMultiplier": "1.12",
+      "complexityBudget": "3",
+      "lootBudgetMultiplier": "1.0",
+      "recoveryBudgetMultiplier": "0.85",
+      "preferredEncounterPatterns": "[\"cluster\",\"flank\",\"pressure_screen\"]",
+      "specialFloorWeightMultiplier": "1.0"
+    },
+    {
+      "id": "resolution",
+      "floors": "[9,10]",
+      "intent": "Resolve the run with lower new-build injection and higher commitment.",
+      "threatBudgetMultiplier": "1.15",
+      "complexityBudget": "3",
+      "lootBudgetMultiplier": "0.85",
+      "recoveryBudgetMultiplier": "1.0",
+      "preferredEncounterPatterns": "[\"pressure_screen\",\"gauntlet\",\"boss_or_finale\"]",
+      "specialFloorWeightMultiplier": "0.7"
+    }
+  ],
+  "floor_threat_curve": [
+    {
+      "floor": "1",
+      "threatBudgetMultiplier": "1.12"
+    },
+    {
+      "floor": "2",
+      "threatBudgetMultiplier": "1.09"
+    },
+    {
+      "floor": "3",
+      "threatBudgetMultiplier": "1.05"
+    },
+    {
+      "floor": "4",
+      "threatBudgetMultiplier": "1.07"
+    },
+    {
+      "floor": "5",
+      "threatBudgetMultiplier": "1.06"
+    },
+    {
+      "floor": "6",
+      "threatBudgetMultiplier": "1.05"
+    },
+    {
+      "floor": "7",
+      "threatBudgetMultiplier": "1.04"
+    },
+    {
+      "floor": "8",
+      "threatBudgetMultiplier": "1.04"
+    },
+    {
+      "floor": "9",
+      "threatBudgetMultiplier": "1.16"
+    },
+    {
+      "floor": "10",
+      "threatBudgetMultiplier": "1.7"
+    }
+  ],
+  "zone_pacing_profiles": [
+    {
+      "zone": "1",
+      "identity": "basic_combat_readability",
+      "primaryArchetypes": "[\"chaff\",\"brute\"]",
+      "secondaryArchetypes": "[\"ranged\",\"hazard\"]",
+      "layoutWeights": "{\"openRooms\":1.1,\"corridors\":0.9,\"chokes\":0.6}",
+      "hazardWeights": "{\"spikes\":1.0,\"swamp\":0.7,\"water\":0.0,\"ice\":0.0,\"lava\":0.0,\"void\":0.0}",
+      "firstFloorThreatBudgetMultiplier": ""
+    },
+    {
+      "zone": "2",
+      "identity": "movement_and_attrition",
+      "primaryArchetypes": "[\"brute\",\"disruptor\"]",
+      "secondaryArchetypes": "[\"chaff\",\"support\"]",
+      "layoutWeights": "{\"openRooms\":0.9,\"corridors\":1.0,\"chokes\":1.1}",
+      "hazardWeights": "{\"spikes\":0.6,\"swamp\":1.3,\"water\":1.2,\"ice\":0.0,\"lava\":0.0,\"void\":0.0}",
+      "firstFloorThreatBudgetMultiplier": ""
+    },
+    {
+      "zone": "3",
+      "identity": "debuff_and_target_pressure",
+      "primaryArchetypes": "[\"ranged\",\"disruptor\"]",
+      "secondaryArchetypes": "[\"hazard\",\"brute\"]",
+      "layoutWeights": "{\"openRooms\":0.8,\"corridors\":1.1,\"chokes\":1.0}",
+      "hazardWeights": "{\"spikes\":1.1,\"swamp\":0.0,\"water\":0.0,\"ice\":0.0,\"lava\":0.0,\"void\":0.0,\"curse\":1.4}",
+      "firstFloorThreatBudgetMultiplier": ""
+    },
+    {
+      "zone": "4",
+      "identity": "control_and_slippery_positioning",
+      "primaryArchetypes": "[\"disruptor\",\"ranged\"]",
+      "secondaryArchetypes": "[\"brute\",\"support\"]",
+      "layoutWeights": "{\"openRooms\":1.0,\"corridors\":0.9,\"chokes\":1.0}",
+      "hazardWeights": "{\"spikes\":0.5,\"swamp\":0.0,\"water\":0.0,\"ice\":1.5,\"lava\":0.0,\"void\":0.0}",
+      "firstFloorThreatBudgetMultiplier": ""
+    },
+    {
+      "zone": "5",
+      "identity": "burst_and_environment_damage",
+      "primaryArchetypes": "[\"hazard\",\"brute\"]",
+      "secondaryArchetypes": "[\"chaff\",\"ranged\"]",
+      "layoutWeights": "{\"openRooms\":1.1,\"corridors\":0.8,\"chokes\":1.2}",
+      "hazardWeights": "{\"spikes\":0.8,\"swamp\":0.0,\"water\":0.0,\"ice\":0.0,\"lava\":1.6,\"void\":0.0}",
+      "firstFloorThreatBudgetMultiplier": "0.85"
+    },
+    {
+      "zone": "6",
+      "identity": "stacked_constraints_and_final_exam",
+      "primaryArchetypes": "[\"elite\",\"disruptor\"]",
+      "secondaryArchetypes": "[\"ranged\",\"hazard\",\"support\"]",
+      "layoutWeights": "{\"openRooms\":0.9,\"corridors\":1.0,\"chokes\":1.3}",
+      "hazardWeights": "{\"spikes\":0.7,\"swamp\":0.0,\"water\":0.0,\"ice\":0.0,\"lava\":0.0,\"void\":1.6,\"curse\":1.2}",
+      "firstFloorThreatBudgetMultiplier": "0.85"
+    }
+  ],
+  "boss_run_global_vectors": [
+    {
+      "parameter": "tierHpBalanceMultipliers",
+      "index": "1",
+      "value": "0.85"
+    },
+    {
+      "parameter": "tierHpBalanceMultipliers",
+      "index": "2",
+      "value": "0.9"
+    },
+    {
+      "parameter": "tierHpBalanceMultipliers",
+      "index": "3",
+      "value": "0.95"
+    },
+    {
+      "parameter": "tierHpBalanceMultipliers",
+      "index": "4",
+      "value": "1"
+    },
+    {
+      "parameter": "tierHpBalanceMultipliers",
+      "index": "5",
+      "value": "1"
+    },
+    {
+      "parameter": "tierHpBalanceMultipliers",
+      "index": "6",
+      "value": "1"
+    },
+    {
+      "parameter": "tierIncomingDamageMultipliers",
+      "index": "1",
+      "value": "0.9"
+    },
+    {
+      "parameter": "tierIncomingDamageMultipliers",
+      "index": "2",
+      "value": "0.93"
+    },
+    {
+      "parameter": "tierIncomingDamageMultipliers",
+      "index": "3",
+      "value": "0.95"
+    },
+    {
+      "parameter": "tierIncomingDamageMultipliers",
+      "index": "4",
+      "value": "1"
+    },
+    {
+      "parameter": "tierIncomingDamageMultipliers",
+      "index": "5",
+      "value": "1"
+    },
+    {
+      "parameter": "tierIncomingDamageMultipliers",
+      "index": "6",
+      "value": "1"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "1",
+      "value": "0.85"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "2",
+      "value": "1.12"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "3",
+      "value": "2.24"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "4",
+      "value": "2.96"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "5",
+      "value": "5.867143"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "6",
+      "value": "8.096657"
+    },
+    {
+      "parameter": "roundHpGrowthMultipliers",
+      "index": "7",
+      "value": "11.173387"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "1",
+      "value": "0.8075"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "2",
+      "value": "1.15"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "3",
+      "value": "1.55"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "4",
+      "value": "1.9"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "5",
+      "value": "2.6"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "6",
+      "value": "2.99"
+    },
+    {
+      "parameter": "roundCombatGrowthMultipliers",
+      "index": "7",
+      "value": "3.4385"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "1",
+      "value": "1.1"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "2",
+      "value": "1.2"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "3",
+      "value": "1.3"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "4",
+      "value": "1.4"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "5",
+      "value": "1.5"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "6",
+      "value": "1.5"
+    },
+    {
+      "parameter": "roundHpLiveTuningMultipliers",
+      "index": "7",
+      "value": "1.5"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "1",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "2",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "3",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "4",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "5",
+      "value": "1.1"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "6",
+      "value": "1.1"
+    },
+    {
+      "parameter": "roundHpFinalTuningMultipliers",
+      "index": "7",
+      "value": "1.1"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "1",
+      "value": "1.04"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "2",
+      "value": "1.08"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "3",
+      "value": "1.12"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "4",
+      "value": "1.16"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "5",
+      "value": "1.2"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "6",
+      "value": "1.2"
+    },
+    {
+      "parameter": "roundCombatLiveTuningMultipliers",
+      "index": "7",
+      "value": "1.2"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "1",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "2",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "3",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "4",
+      "value": "1.0"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "5",
+      "value": "1.05"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "6",
+      "value": "1.05"
+    },
+    {
+      "parameter": "roundCombatFinalTuningMultipliers",
+      "index": "7",
+      "value": "1.05"
+    },
+    {
+      "parameter": "tierHpLiveTuningMultipliers",
+      "index": "1",
+      "value": "1.0"
+    },
+    {
+      "parameter": "tierHpLiveTuningMultipliers",
+      "index": "2",
+      "value": "1.03"
+    },
+    {
+      "parameter": "tierHpLiveTuningMultipliers",
+      "index": "3",
+      "value": "1.06"
+    },
+    {
+      "parameter": "tierHpLiveTuningMultipliers",
+      "index": "4",
+      "value": "1.09"
+    },
+    {
+      "parameter": "tierHpLiveTuningMultipliers",
+      "index": "5",
+      "value": "1.12"
+    },
+    {
+      "parameter": "tierHpLiveTuningMultipliers",
+      "index": "6",
+      "value": "1.15"
+    },
+    {
+      "parameter": "tierCombatLiveTuningMultipliers",
+      "index": "1",
+      "value": "1.0"
+    },
+    {
+      "parameter": "tierCombatLiveTuningMultipliers",
+      "index": "2",
+      "value": "1.01"
+    },
+    {
+      "parameter": "tierCombatLiveTuningMultipliers",
+      "index": "3",
+      "value": "1.02"
+    },
+    {
+      "parameter": "tierCombatLiveTuningMultipliers",
+      "index": "4",
+      "value": "1.03"
+    },
+    {
+      "parameter": "tierCombatLiveTuningMultipliers",
+      "index": "5",
+      "value": "1.04"
+    },
+    {
+      "parameter": "tierCombatLiveTuningMultipliers",
+      "index": "6",
+      "value": "1.05"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "1",
+      "value": "0.7"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "2",
+      "value": "1.2"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "3",
+      "value": "1.44"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "4",
+      "value": "1.728"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "5",
+      "value": "2.0736"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "6",
+      "value": "2.48832"
+    },
+    {
+      "parameter": "roundRewardMultipliers",
+      "index": "7",
+      "value": "2.985984"
+    }
+  ],
+  "floor_scaling_components": {
+    "Initial spawn rounding": "Nearest integer, with exact halves rounded to the even integer. Campaign multipliers retain the separate second rounding step.",
+    "Floor stat multiplier": "1.10 + 0.035 × max(f, 0), where f is a zero-based floor index.",
+    "Boss floor HP component": "0.92 + 0.055 × max(f, 0); not total boss HP.",
+    "Normal floor HP component": "Zone anchor × zone growth^i × wave[i], where i is the floor index clamped to 0–9. The available table does not establish all zone growth constants."
+  },
+  "variant_attack_defense_multipliers": [
+    {
+      "variant": "Normal",
+      "attack": "1×",
+      "defense": "1×"
+    },
+    {
+      "variant": "Mutant",
+      "attack": "2×",
+      "defense": "2×"
+    },
+    {
+      "variant": "Elite",
+      "attack": "3×",
+      "defense": "3×"
+    },
+    {
+      "variant": "Super Elite",
+      "attack": "4.5×",
+      "defense": "4×"
+    }
+  ],
+  "generic_promotion": [
+    {
+      "outcome": "Elite",
+      "chance": "e = min(0.02 + 0.005 × (D−1), 0.08)",
+      "depth_1": "2.00%"
+    },
+    {
+      "outcome": "Mutant",
+      "chance": "(1−e) × m, with m = min(0.06 + 0.02 × (D−1), 0.30)",
+      "depth_1": "5.88%"
+    },
+    {
+      "outcome": "Normal",
+      "chance": "(1−e) × (1−m)",
+      "depth_1": "92.12%"
+    }
+  ],
+  "eligible_numeric_affix": {
+    "uniform_integer_bounds": [
+      -15,
+      15
+    ],
+    "jackpot_input": 15,
+    "jackpot_bonus_pct": 25,
+    "probability": 0.03225806451612903
+  }
+}
