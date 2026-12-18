@@ -34,3 +34,5 @@ python simulations/boon_comparison.py --check
 ```
 
 Use `python validation/check.py --check-live` to detect drift against the live Codex. Use `python validation/sync.py` to regenerate from the public website, or `--source-dir PATH` for a coherent offline snapshot of the four source JSON files. The repository doesn't maintain a competing copy of the research.
+
+[Advanced reference JSON](exports/advanced-reference.json) mirrors the [Codex release](https://auto-battle-codex.beautifulend535.chatgpt.site/advanced-reference.json): boss configuration, Boss Run cards and rewards, named Trait records, Special Potions, and base monster rewards and behavior. Configuration values are not final encounter outcomes.
