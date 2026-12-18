@@ -30,3 +30,7 @@ Initial iOS v1.0.75 snapshot, sourced from Codex data revision 25. Adds generate
 ## 2026-12-17 — Advanced reference expansion
 
 Mirrored the Codex v1.0.75 advanced-reference export: six boss configurations, seven Special Potions, named Traits, Boss Run cards and tier-round rewards, and base metadata for 47 monsters. The canonical site also added references for floor types, enemy spawn scaling, and equipment rolls.
+
+## 2026-12-17 — Dungeon progression reference
+
+Added the progression export covering route profiles, floor bands, zone pacing, Boss Run tuning vectors, enemy variant promotion, and eligible numeric equipment rolls. These are configuration inputs, not guaranteed gameplay outcomes.
