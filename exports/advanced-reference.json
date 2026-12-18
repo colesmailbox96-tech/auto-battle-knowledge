@@ -1,0 +1,2387 @@
+{
+  "schema_version": 1,
+  "game_version": "1.0.75",
+  "scope": "Public v1.0.75 game configuration. Raw settings do not represent final outcomes.",
+  "boss_fights": {
+    "Goblin King": [
+      [
+        "Fireball cooldown",
+        "3"
+      ],
+      [
+        "Melee turns before fleeing",
+        "3"
+      ],
+      [
+        "Maximum flee turns",
+        "5"
+      ],
+      [
+        "Trap interval while fleeing",
+        "3"
+      ],
+      [
+        "Traps placed while fleeing",
+        "2"
+      ],
+      [
+        "Blink cooldown",
+        "7"
+      ],
+      [
+        "Blink target distance",
+        "3-6"
+      ],
+      [
+        "Blink trap count",
+        "3"
+      ],
+      [
+        "Goblin Throw cooldown",
+        "16"
+      ],
+      [
+        "Goblin Throw burst size",
+        "3"
+      ],
+      [
+        "Goblin Throw ATK multiplier",
+        "0.6429"
+      ],
+      [
+        "Goblin Throw HP multiplier",
+        "0.4774"
+      ],
+      [
+        "Minion Break damage",
+        "17"
+      ]
+    ],
+    "Orc Chieftain": [
+      [
+        "Normal-turn cadence P0",
+        "3"
+      ],
+      [
+        "Normal-turn cadence P1",
+        "1"
+      ],
+      [
+        "Normal knockback P0",
+        "3"
+      ],
+      [
+        "Charge knockback P0",
+        "5"
+      ],
+      [
+        "Wall-damage ratio",
+        "0.12"
+      ],
+      [
+        "Charge recovery",
+        "2 turns"
+      ],
+      [
+        "Rock Throw minimum distance",
+        "4"
+      ],
+      [
+        "Rock Throw cooldown P0",
+        "4"
+      ],
+      [
+        "Rock Throw cooldown P1",
+        "3"
+      ],
+      [
+        "Rock Throw damage ratio",
+        "0.96"
+      ],
+      [
+        "Sandstorm radius",
+        "2"
+      ],
+      [
+        "Sandstorm count",
+        "1"
+      ],
+      [
+        "Dodge Break damage",
+        "10"
+      ],
+      [
+        "Charge-dodge Break damage",
+        "20"
+      ]
+    ],
+    "Vampire Lord": [
+      [
+        "Stalking turns by phase",
+        "[2,2,1]"
+      ],
+      [
+        "Frenzy turns by phase",
+        "[3,3,3]"
+      ],
+      [
+        "Blood Pool cap by phase",
+        "[20,30,36]"
+      ],
+      [
+        "Blood Pool added per turn",
+        "12"
+      ],
+      [
+        "Blood Pool detonation time",
+        "4 turns"
+      ],
+      [
+        "Blood Pool detonation attack multiplier",
+        "0.408"
+      ],
+      [
+        "Life Siphon interval by phase",
+        "[2,1,1]"
+      ],
+      [
+        "Life Siphon configured damage range",
+        "139-196"
+      ],
+      [
+        "Frenzy lifesteal ratio",
+        "0.5"
+      ],
+      [
+        "Vampire heal multiplier by phase",
+        "[2,3,4]"
+      ],
+      [
+        "Life Siphon heal ratio",
+        "0.0018"
+      ],
+      [
+        "Frenzy heal ratio",
+        "0.0036"
+      ],
+      [
+        "Bat count",
+        "5"
+      ],
+      [
+        "Bat HP template",
+        "5000"
+      ],
+      [
+        "Bat attack multiplier",
+        "0.33"
+      ],
+      [
+        "Bat swarm duration",
+        "10 turns"
+      ],
+      [
+        "Bat reform heal per surviving bat",
+        "0.06"
+      ],
+      [
+        "Bat swarm cooldown",
+        "14"
+      ],
+      [
+        "Body-damage Break threshold ratio",
+        "0.05"
+      ],
+      [
+        "Body-damage Break damage",
+        "10"
+      ]
+    ],
+    "Ice Fiend": [
+      [
+        "Icicle count by phase",
+        "[0,6,6]"
+      ],
+      [
+        "Icicle damage ratio",
+        "0.368"
+      ],
+      [
+        "Freeze counter max",
+        "3"
+      ],
+      [
+        "Freeze Strike multiplier",
+        "5.5"
+      ],
+      [
+        "Ice Mist radius",
+        "1"
+      ],
+      [
+        "Ice Mist DoT ratio",
+        "0.025"
+      ],
+      [
+        "Ice Mist cooldown by phase",
+        "[99,6,6]"
+      ],
+      [
+        "Charge turns by phase",
+        "[99,4,4]"
+      ],
+      [
+        "Exposure window",
+        "7 turns"
+      ],
+      [
+        "Exposure-window Break damage",
+        "20"
+      ],
+      [
+        "Sword Slam multiplier",
+        "5.5"
+      ]
+    ],
+    "Red Dragon": [
+      [
+        "Fireball minimum range",
+        "3"
+      ],
+      [
+        "Fireball maximum range",
+        "8"
+      ],
+      [
+        "Fireball trail lifetime",
+        "3"
+      ],
+      [
+        "Fireball cooldown",
+        "3"
+      ],
+      [
+        "Tri-breath shot count",
+        "5"
+      ],
+      [
+        "Tri-breath damage multiplier",
+        "1.6"
+      ],
+      [
+        "Charged Breath cooldown",
+        "7"
+      ],
+      [
+        "Charged Breath shot count",
+        "6"
+      ],
+      [
+        "Charged Breath damage multiplier",
+        "2.6"
+      ],
+      [
+        "Roar lava tiles",
+        "5"
+      ],
+      [
+        "Roar cooldown by phase",
+        "[7,6,5]"
+      ],
+      [
+        "Dragon Charge cooldown",
+        "8"
+      ],
+      [
+        "Charge telegraph",
+        "2 turns"
+      ],
+      [
+        "Charge max distance",
+        "7"
+      ],
+      [
+        "Tail Whip cooldown",
+        "6"
+      ],
+      [
+        "Tail Whip damage multiplier",
+        "0.3"
+      ],
+      [
+        "Heat Wind damage multiplier",
+        "0.4"
+      ],
+      [
+        "Body-damage Break threshold ratio",
+        "0.03"
+      ],
+      [
+        "Body-damage Break damage",
+        "12"
+      ]
+    ],
+    "Cosmic Void": [
+      [
+        "Eye Bolt damage multiplier",
+        "0.46"
+      ],
+      [
+        "Homing Eye Missile damage multiplier",
+        "1.0"
+      ],
+      [
+        "Tracking Beam damage multiplier",
+        "0.138"
+      ],
+      [
+        "Sweep damage multiplier",
+        "1.2"
+      ],
+      [
+        "Debris damage multiplier",
+        "0.5"
+      ],
+      [
+        "Core Beam damage multiplier",
+        "1.705"
+      ],
+      [
+        "Tentacle Slam damage multiplier",
+        "0.9"
+      ],
+      [
+        "Abyss spawn count",
+        "2"
+      ],
+      [
+        "Abyss spawn HP multiplier",
+        "0.075"
+      ],
+      [
+        "Abyss spawn attack multiplier",
+        "0.5"
+      ],
+      [
+        "Living Tentacle hits",
+        "4"
+      ],
+      [
+        "Tentacle intermission count",
+        "6"
+      ],
+      [
+        "Intermission heal per surviving tentacle",
+        "0.03"
+      ],
+      [
+        "Intermission heal cap",
+        "0.18"
+      ],
+      [
+        "Pattern rest turns",
+        "1"
+      ],
+      [
+        "Eye Bolt cooldown",
+        "5"
+      ],
+      [
+        "Sweep cooldown",
+        "9"
+      ],
+      [
+        "Debris cooldown",
+        "8"
+      ],
+      [
+        "Core Beam cooldown",
+        "10"
+      ],
+      [
+        "Pattern idle chance",
+        "25%"
+      ],
+      [
+        "Break on pattern evade",
+        "4"
+      ],
+      [
+        "Break on beam evade",
+        "5"
+      ]
+    ]
+  },
+  "boss_run_rewards": [
+    {
+      "tier": "1",
+      "roundGoldRewards": "[571,589,625,660,768,883,998]",
+      "roundExpRewards": "[2262,2332,2474,2615,3039,3495,3951]"
+    },
+    {
+      "tier": "2",
+      "roundGoldRewards": "[1552,1600,1698,1795,2085,2398,2710]",
+      "roundExpRewards": "[4999,5155,5467,5780,6717,7725,8732]"
+    },
+    {
+      "tier": "3",
+      "roundGoldRewards": "[3867,3988,4230,4471,5197,5977,6756]",
+      "roundExpRewards": "[9800,10107,10719,11332,13169,15144,17120]"
+    },
+    {
+      "tier": "4",
+      "roundGoldRewards": "[6229,6424,6813,7202,8371,9627,10882]",
+      "roundExpRewards": "[15012,15481,16419,17357,20173,23199,26225]"
+    },
+    {
+      "tier": "5",
+      "roundGoldRewards": "[8960,9240,9800,10360,12040,13846,15652]",
+      "roundExpRewards": "[19520,20130,21350,22570,26230,30164,34099]"
+    },
+    {
+      "tier": "6",
+      "roundGoldRewards": "[12160,12540,13300,14060,16340,18791,21242]",
+      "roundExpRewards": "[24960,25740,27300,28860,33540,38571,43602]"
+    }
+  ],
+  "boss_run_cards": [
+    {
+      "stableId": "7024",
+      "cardKey": "cos_abyss_bloom",
+      "bossId": "CosmicBoss",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"abyssCooldownDelta\",\"value\":-2},{\"key\":\"abyssActiveBonus\",\"value\":2},{\"key\":\"abyssSpawnCountBonus\",\"value\":2}]"
+    },
+    {
+      "stableId": "7046",
+      "cardKey": "cos_debris_feast",
+      "bossId": "CosmicBoss",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"feastBonusPctPerDebris\",\"value\":50},{\"key\":\"feastBonusCapPct\",\"value\":100},{\"key\":\"feastUnlockPhase\",\"value\":1}]"
+    },
+    {
+      "stableId": "7044",
+      "cardKey": "cos_devour_shards",
+      "bossId": "CosmicBoss",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"shardHealPct\",\"value\":3},{\"key\":\"shardHealTotalCapPct\",\"value\":9},{\"key\":\"shardAttackPctPerStack\",\"value\":1}]"
+    },
+    {
+      "stableId": "7045",
+      "cardKey": "cos_rooted_tentacle",
+      "bossId": "CosmicBoss",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"tentacleSpawnCount\",\"value\":2},{\"key\":\"tentacleMaxConcurrent\",\"value\":4},{\"key\":\"boltTelegraphTurns\",\"value\":1},{\"key\":\"boltDamageMul\",\"value\":0.6},{\"key\":\"boltCooldown\",\"value\":3},{\"key\":\"boltEvadeBreak\",\"value\":4}]"
+    },
+    {
+      "stableId": "7028",
+      "cardKey": "cos_sky_barrage",
+      "bossId": "CosmicBoss",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"beamShots\",\"value\":3},{\"key\":\"beamSpread\",\"value\":2},{\"key\":\"beamTotalDamageMul\",\"value\":1.5}]"
+    },
+    {
+      "stableId": "7047",
+      "cardKey": "cos_stardust_trail",
+      "bossId": "CosmicBoss",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"trailLifetimeTurns\",\"value\":15},{\"key\":\"trailDamageMul\",\"value\":0.35},{\"key\":\"trailMaxTiles\",\"value\":30},{\"key\":\"trailUnlockPhase\",\"value\":1}]"
+    },
+    {
+      "stableId": "7048",
+      "cardKey": "cos_twin_eyes",
+      "bossId": "CosmicBoss",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"missileCount\",\"value\":2},{\"key\":\"missileDamageMul\",\"value\":1},{\"key\":\"missileUnlockPhase\",\"value\":1}]"
+    },
+    {
+      "stableId": "7042",
+      "cardKey": "drg_blazing_trail",
+      "bossId": "red_dragon",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"fireballTrailLifetime\",\"value\":5},{\"key\":\"fireballCooldown\",\"value\":1}]"
+    },
+    {
+      "stableId": "7021",
+      "cardKey": "drg_ember_sowing",
+      "bossId": "red_dragon",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"emberLimitBonus\",\"value\":2},{\"key\":\"emberLifetimeBonus\",\"value\":2}]"
+    },
+    {
+      "stableId": "7019",
+      "cardKey": "drg_fan_breath",
+      "bossId": "red_dragon",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"breathDirections\",\"value\":5},{\"key\":\"breathCooldownDelta\",\"value\":-1}]"
+    },
+    {
+      "stableId": "7040",
+      "cardKey": "drg_lava_vent",
+      "bossId": "red_dragon",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"ventTiles\",\"value\":2},{\"key\":\"ventIntervalTurns\",\"value\":3},{\"key\":\"ventDamageMul\",\"value\":0.5}]"
+    },
+    {
+      "stableId": "7041",
+      "cardKey": "drg_scorching_roar",
+      "bossId": "red_dragon",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"heatwaveRadius\",\"value\":5},{\"key\":\"heatwaveDamageMul\",\"value\":0.7},{\"key\":\"heatwaveStunTurns\",\"value\":1}]"
+    },
+    {
+      "stableId": "7020",
+      "cardKey": "drg_triple_charge",
+      "bossId": "red_dragon",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"chargeChain\",\"value\":3},{\"key\":\"chargeCooldownDelta\",\"value\":-1}]"
+    },
+    {
+      "stableId": "7043",
+      "cardKey": "drg_volcanic_spire",
+      "bossId": "red_dragon",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"spireCount\",\"value\":4},{\"key\":\"spireMaxConcurrent\",\"value\":4},{\"key\":\"spireDamageBonusPct\",\"value\":10},{\"key\":\"spireHitsToDestroy\",\"value\":2}]"
+    },
+    {
+      "stableId": "7016",
+      "cardKey": "ice_dense_mist",
+      "bossId": "ice_fiend",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"mistRadiusBonus\",\"value\":0},{\"key\":\"mistCooldownDelta\",\"value\":-1},{\"key\":\"mistDamageMul\",\"value\":1.5}]"
+    },
+    {
+      "stableId": "7039",
+      "cardKey": "ice_frozen_arena",
+      "bossId": "ice_fiend",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"maxFrozenTiles\",\"value\":24}]"
+    },
+    {
+      "stableId": "7012",
+      "cardKey": "ice_hasty_freeze",
+      "bossId": "ice_fiend",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"freezeCounterMax\",\"value\":2}]"
+    },
+    {
+      "stableId": "7014",
+      "cardKey": "ice_restless_blink",
+      "bossId": "ice_fiend",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"exchangesBeforeBlink\",\"value\":1},{\"key\":\"p0ExchangesBeforeBlink\",\"value\":2},{\"key\":\"skirmishBlinkCooldownDelta\",\"value\":-1}]"
+    },
+    {
+      "stableId": "7027",
+      "cardKey": "ice_snow_ambush",
+      "bossId": "ice_fiend",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"ambushCount\",\"value\":2},{\"key\":\"maxConcurrent\",\"value\":6}]"
+    },
+    {
+      "stableId": "7015",
+      "cardKey": "ice_storm_icicles",
+      "bossId": "ice_fiend",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"icicleBonus\",\"value\":6}]"
+    },
+    {
+      "stableId": "7013",
+      "cardKey": "ice_sure_triple",
+      "bossId": "ice_fiend",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"tripleChance\",\"value\":100},{\"key\":\"finalHitDamageMul\",\"value\":3}]"
+    },
+    {
+      "stableId": "7002",
+      "cardKey": "kg_crowded_throw",
+      "bossId": "king_goblin",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"throwCooldown\",\"value\":11},{\"key\":\"maxGoblins\",\"value\":12},{\"key\":\"burstBonus\",\"value\":3}]"
+    },
+    {
+      "stableId": "7030",
+      "cardKey": "kg_detonator_traps",
+      "bossId": "king_goblin",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"fuseTurns\",\"value\":3},{\"key\":\"blastDamagePct\",\"value\":0.3}]"
+    },
+    {
+      "stableId": "7001",
+      "cardKey": "kg_hasty_blink",
+      "bossId": "king_goblin",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"blinkCooldown\",\"value\":3}]"
+    },
+    {
+      "stableId": "7029",
+      "cardKey": "kg_royal_guard",
+      "bossId": "king_goblin",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"guardCount\",\"value\":2},{\"key\":\"guardHpMultiplier\",\"value\":3},{\"key\":\"guardAttackMultiplier\",\"value\":3},{\"key\":\"guardDefenseMultiplier\",\"value\":3},{\"key\":\"downTurns\",\"value\":8}]"
+    },
+    {
+      "stableId": "7026",
+      "cardKey": "kg_split_minions",
+      "bossId": "king_goblin",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"splitCount\",\"value\":2},{\"key\":\"splitOnDeath\",\"value\":1},{\"key\":\"splitChildHpRatio\",\"value\":0.5},{\"key\":\"splitGraceTurns\",\"value\":1}]"
+    },
+    {
+      "stableId": "7003",
+      "cardKey": "kg_trap_gardener",
+      "bossId": "king_goblin",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"trapCountMul\",\"value\":4}]"
+    },
+    {
+      "stableId": "7004",
+      "cardKey": "kg_venom_traps",
+      "bossId": "king_goblin",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"poisonTurns\",\"value\":3},{\"key\":\"poisonMaxHpRatio\",\"value\":0.05}]"
+    },
+    {
+      "stableId": "7005",
+      "cardKey": "orc_angry_rhythm",
+      "bossId": "orc_chieftain",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"normalTurnsReduction\",\"value\":2},{\"key\":\"chargeRecoveryTurns\",\"value\":1}]"
+    },
+    {
+      "stableId": "7032",
+      "cardKey": "orc_ceiling_collapse",
+      "bossId": "orc_chieftain",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"rockCount\",\"value\":2},{\"key\":\"radius\",\"value\":2},{\"key\":\"delayTurns\",\"value\":1},{\"key\":\"activeCap\",\"value\":4},{\"key\":\"damageRatio\",\"value\":0.5}]"
+    },
+    {
+      "stableId": "7034",
+      "cardKey": "orc_chain_smash",
+      "bossId": "orc_chieftain",
+      "difficulty": "3",
+      "cardParams": "[{\"key\":\"maxHits\",\"value\":3},{\"key\":\"hookedMaxHits\",\"value\":2}]"
+    },
+    {
+      "stableId": "7033",
+      "cardKey": "orc_chieftain_hook",
+      "bossId": "orc_chieftain",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"hookRange\",\"value\":6}]"
+    },
+    {
+      "stableId": "7006",
+      "cardKey": "orc_meteor_volley",
+      "bossId": "orc_chieftain",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"rockCooldownReduction\",\"value\":1},{\"key\":\"burstBonus\",\"value\":2}]"
+    },
+    {
+      "stableId": "7007",
+      "cardKey": "orc_sand_hell",
+      "bossId": "orc_chieftain",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"sandstormRadiusBonus\",\"value\":1},{\"key\":\"sandstormCount\",\"value\":3}]"
+    },
+    {
+      "stableId": "7031",
+      "cardKey": "orc_warband_call",
+      "bossId": "orc_chieftain",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"summonCount\",\"value\":4},{\"key\":\"graceTurns\",\"value\":1},{\"key\":\"maxConcurrent\",\"value\":4},{\"key\":\"reinforceDelayTurns\",\"value\":8}]"
+    },
+    {
+      "stableId": "7008",
+      "cardKey": "vamp_bat_legion",
+      "bossId": "vampire_lord",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"batCooldownReduction\",\"value\":2},{\"key\":\"batRepeatCooldownFloor\",\"value\":6},{\"key\":\"batBonus\",\"value\":1}]"
+    },
+    {
+      "stableId": "7038",
+      "cardKey": "vamp_blood_curse",
+      "bossId": "vampire_lord",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"curseSeverity\",\"value\":0.6},{\"key\":\"curseTurns\",\"value\":6}]"
+    },
+    {
+      "stableId": "7036",
+      "cardKey": "vamp_blood_echo",
+      "bossId": "vampire_lord",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"echoTiles\",\"value\":3},{\"key\":\"echoDamageMul\",\"value\":1}]"
+    },
+    {
+      "stableId": "7011",
+      "cardKey": "vamp_chronic_mist",
+      "bossId": "vampire_lord",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"mistCooldownReduction\",\"value\":2},{\"key\":\"escapeThresholdMul\",\"value\":0.3}]"
+    },
+    {
+      "stableId": "7035",
+      "cardKey": "vamp_clot_spawn",
+      "bossId": "vampire_lord",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"leechCount\",\"value\":2},{\"key\":\"leechMaxConcurrent\",\"value\":4},{\"key\":\"leechTotalCap\",\"value\":8},{\"key\":\"leechHpRatio\",\"value\":0.04},{\"key\":\"leechAttackRatio\",\"value\":0.07814761}]"
+    },
+    {
+      "stableId": "7010",
+      "cardKey": "vamp_crimson_feast",
+      "bossId": "vampire_lord",
+      "difficulty": "2",
+      "cardParams": "[{\"key\":\"lifestealMul\",\"value\":2}]"
+    },
+    {
+      "stableId": "7037",
+      "cardKey": "vamp_mist_afterimage",
+      "bossId": "vampire_lord",
+      "difficulty": "1",
+      "cardParams": "[{\"key\":\"arrowDamageMul\",\"value\":1},{\"key\":\"arrowRange\",\"value\":6}]"
+    }
+  ],
+  "boss_run_profiles": [
+    {
+      "stageId": "s1_5",
+      "baseCombatDifficultyMultiplier": "1.0725",
+      "baseBossCombatDifficultyMultiplier": "1.03",
+      "nativeTier": "1",
+      "nativePreBossRunHp": "75028.5714",
+      "nativePreBossRunAttack": "95",
+      "roundOneTargetHp": "12397.5",
+      "bossHpBaselineMultiplier": "0.81",
+      "roundOneCombatMultiplier": "0.81225",
+      "roundLiveTuningScale": "1.0",
+      "tierLiveTuningScale": "1.0",
+      "tierHpCorrectionMultipliers": "[1.0,0.945,0.99,1.035,1.08,1.125]",
+      "tierCombatCorrectionMultipliers": "[1.0,1.552631579,0.871578947,1.225263158,0.624210526,0.395789474]",
+      "roundHpGrowthMultipliers": "[0.85,1.219555556,2.613333333,3.683555556,7.431714466,11.512726,28.175428]",
+      "promotedRoundHpMultipliers": "[1.0,1.25,1.3,1.3,1.4,1.4,1.4]",
+      "roundCombatGrowthMultipliers": "[0.8075,1.1615,1.581,1.9665,2.73,3.605771,5.478562]",
+      "tierRoundHpMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.332,1.332,1.332,1.332,1.332,1.332,1.332],[1.061,1.061,1.061,1.061,1.061,1.061,1.061],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.3,1.3,1.3,1.3,1.3,1.3,1.3],[1.0,1.0,1.0,1.0,1.0,1.0,1.0]]",
+      "tierRoundCombatMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.222,1.222,1.222,1.222,1.222,1.222,1.222]]"
+    },
+    {
+      "stageId": "s2_5",
+      "baseCombatDifficultyMultiplier": "0.836",
+      "baseBossCombatDifficultyMultiplier": "0.77",
+      "nativeTier": "2",
+      "nativePreBossRunHp": "548571.4286",
+      "nativePreBossRunAttack": "150",
+      "roundOneTargetHp": "28350",
+      "bossHpBaselineMultiplier": "1.2",
+      "roundOneCombatMultiplier": "0.53675",
+      "roundLiveTuningScale": "0.5",
+      "tierLiveTuningScale": "1.0",
+      "tierHpCorrectionMultipliers": "[1.0,1.0,1.1,1.1,1.1,1.1]",
+      "tierCombatCorrectionMultipliers": "[1.0,1.0,0.58,0.861,0.443,0.289]",
+      "roundHpGrowthMultipliers": "[0.85,1.658101921,3.656567455,5.484999303,12.807679812,22.05208,59.001748]",
+      "promotedRoundHpMultipliers": "",
+      "roundCombatGrowthMultipliers": "[0.8075,1.155368421,1.664210526,2.226,3.34828421,4.791224,7.707292]",
+      "tierRoundHpMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.299,1.299,1.299,1.299,1.299,1.299,1.299]]",
+      "tierRoundCombatMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.078,1.078,1.078,1.078,1.078,1.078,1.078],[1.011,1.011,1.011,1.011,1.011,1.011,1.011],[1.241,1.241,1.241,1.241,1.241,1.241,1.241],[1.311,1.311,1.311,1.311,1.311,1.311,1.311]]"
+    },
+    {
+      "stageId": "s3_5",
+      "baseCombatDifficultyMultiplier": "0.63525",
+      "baseBossCombatDifficultyMultiplier": "0.58",
+      "nativeTier": "3",
+      "nativePreBossRunHp": "797260.0",
+      "nativePreBossRunAttack": "496",
+      "roundOneTargetHp": "69000",
+      "bossHpBaselineMultiplier": "0.828",
+      "roundOneCombatMultiplier": "0.5643171762",
+      "roundLiveTuningScale": "1.0",
+      "tierLiveTuningScale": "1.0",
+      "tierHpCorrectionMultipliers": "[1.0,1.0,1.0,1.0,1.0,1.0]",
+      "tierCombatCorrectionMultipliers": "[1.0,1.0,1.0,1.406,0.716,0.452]",
+      "roundHpGrowthMultipliers": "[0.8415,1.943030421,4.134824004,5.557476734,13.661525133,19.774454,57.29041]",
+      "promotedRoundHpMultipliers": "",
+      "roundCombatGrowthMultipliers": "[0.767125,1.12,1.6275,1.773333333,2.290749999,2.585158,3.627329]",
+      "tierRoundHpMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.004,1.004,1.004,1.004,1.004,1.004,1.004],[1.23,1.23,1.23,1.23,1.23,1.23,1.23]]",
+      "tierRoundCombatMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.203,1.203,1.203,1.203,1.203,1.203,1.203],[1.165,1.165,1.165,1.165,1.165,1.165,1.165]]"
+    },
+    {
+      "stageId": "s4_5",
+      "baseCombatDifficultyMultiplier": "0.803784",
+      "baseBossCombatDifficultyMultiplier": "0.98761",
+      "nativeTier": "4",
+      "nativePreBossRunHp": "2352005.7143",
+      "nativePreBossRunAttack": "537",
+      "roundOneTargetHp": "210000",
+      "bossHpBaselineMultiplier": "0.7269230769230769",
+      "roundOneCombatMultiplier": "0.38595576923076924",
+      "roundLiveTuningScale": "1.0",
+      "tierLiveTuningScale": "1.0",
+      "tierHpCorrectionMultipliers": "[1.0,1.0,1.0,1.0,1.05,1.05]",
+      "tierCombatCorrectionMultipliers": "[1.0,1.0,1.0,1.0,0.522,0.34]",
+      "roundHpGrowthMultipliers": "[0.80325,1.658549816,3.453065304,4.733447705,10.18407681,16.537575,41.934533]",
+      "promotedRoundHpMultipliers": "",
+      "roundCombatGrowthMultipliers": "[0.767125,1.12,1.55,1.95,2.835,3.693992,5.83347]",
+      "tierRoundHpMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.269,1.269,1.269,1.269,1.269,1.269,1.269],[1.564,1.564,1.564,1.564,1.564,1.564,1.564]]",
+      "tierRoundCombatMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0]]"
+    },
+    {
+      "stageId": "s5_5",
+      "baseCombatDifficultyMultiplier": "0.80785",
+      "baseBossCombatDifficultyMultiplier": "0.95172",
+      "nativeTier": "5",
+      "nativePreBossRunHp": "3698722.8571",
+      "nativePreBossRunAttack": "1504",
+      "roundOneTargetHp": "270000",
+      "bossHpBaselineMultiplier": "0.9642857142857143",
+      "roundOneCombatMultiplier": "0.30857142857142855",
+      "roundLiveTuningScale": "1.0",
+      "tierLiveTuningScale": "1.0",
+      "tierHpCorrectionMultipliers": "[1.0,1.0,1.0,1.0,1.0,0.95]",
+      "tierCombatCorrectionMultipliers": "[1.0,1.0,1.0,1.0,1.0,0.636]",
+      "roundHpGrowthMultipliers": "[0.85,1.865202908,3.944423912,6.562832034,16.19331468,32.60483,91.081613]",
+      "promotedRoundHpMultipliers": "",
+      "roundCombatGrowthMultipliers": "[0.8075,1.155,1.566,2.1175,3.0912,4.167971,6.274675]",
+      "tierRoundHpMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.5,1.5,1.5,1.5,1.5,1.5,1.5]]",
+      "tierRoundCombatMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.119,1.119,1.119,1.119,1.119,1.119,1.119]]"
+    },
+    {
+      "stageId": "s6_5",
+      "baseCombatDifficultyMultiplier": "0.828929",
+      "baseBossCombatDifficultyMultiplier": "0.85284",
+      "nativeTier": "6",
+      "nativePreBossRunHp": "5793408.5714",
+      "nativePreBossRunAttack": "3320",
+      "roundOneTargetHp": "375000",
+      "bossHpBaselineMultiplier": "0.8666666666666667",
+      "roundOneCombatMultiplier": "0.40184444444444445",
+      "roundLiveTuningScale": "1.0",
+      "tierLiveTuningScale": "1.0",
+      "tierHpCorrectionMultipliers": "[1.0,1.0,1.0,1.0,1.0,1.0]",
+      "tierCombatCorrectionMultipliers": "[1.0,1.0,1.0,1.0,1.0,1.0]",
+      "roundHpGrowthMultipliers": "[0.85,1.207261816,2.86290929,4.485670903,10.455248826,17.641637,48.462047]",
+      "promotedRoundHpMultipliers": "",
+      "roundCombatGrowthMultipliers": "[0.928625,1.21,1.51525,2.011625,3.0153,4.146038,6.750397]",
+      "tierRoundHpMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0]]",
+      "tierRoundCombatMultipliers": "[[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0],[1.0,1.0,1.0,1.0,1.0,1.0,1.0]]"
+    }
+  ],
+  "special_potions": [
+    {
+      "stableId": "8004",
+      "englishName": "Advanced Regeneration Potion",
+      "englishDescription": "Restore 15% of max HP each turn for 12 turns",
+      "englishUnlockHint": "Clear a Boss Run to unlock",
+      "maxCharge": "30",
+      "useCharge": "30",
+      "rangeTiles": "0",
+      "durationTurns": "12",
+      "healMaxHpRatio": "0.15",
+      "damageMaxHpRatio": "0",
+      "damageReductionRatio": "0",
+      "freezeTurns": "0",
+      "strongTargetScale": "1",
+      "bossTargetScale": "1",
+      "dotMaxHpRatio": "0",
+      "dotTurns": "0",
+      "companionDamageRatio": "0"
+    },
+    {
+      "stableId": "8001",
+      "englishName": "Bomb Potion",
+      "englishDescription": "Explosion attack on all enemies within 10 tiles",
+      "englishUnlockHint": "Available by default",
+      "maxCharge": "99",
+      "useCharge": "99",
+      "rangeTiles": "10",
+      "durationTurns": "0",
+      "healMaxHpRatio": "0",
+      "damageMaxHpRatio": "0",
+      "damageReductionRatio": "0",
+      "freezeTurns": "0",
+      "strongTargetScale": "1",
+      "bossTargetScale": "1",
+      "dotMaxHpRatio": "0",
+      "dotTurns": "0",
+      "companionDamageRatio": "0"
+    },
+    {
+      "stableId": "8005",
+      "englishName": "Ice Missile Potion",
+      "englishDescription": "Strongest enemy in 7 tiles: Max HP-based damage, 3-turn Freeze (non-Boss)",
+      "englishUnlockHint": "Clear a Boss Run to unlock",
+      "maxCharge": "20",
+      "useCharge": "10",
+      "rangeTiles": "7",
+      "durationTurns": "0",
+      "healMaxHpRatio": "0",
+      "damageMaxHpRatio": "0.5",
+      "damageReductionRatio": "0",
+      "freezeTurns": "3",
+      "strongTargetScale": "1",
+      "bossTargetScale": "0.1",
+      "dotMaxHpRatio": "0",
+      "dotTurns": "0",
+      "companionDamageRatio": "0"
+    },
+    {
+      "stableId": "8003",
+      "englishName": "Stone Skin Potion",
+      "englishDescription": "Damage Taken -50% for 10 turns",
+      "englishUnlockHint": "Clear a Boss Run to unlock",
+      "maxCharge": "30",
+      "useCharge": "30",
+      "rangeTiles": "0",
+      "durationTurns": "10",
+      "healMaxHpRatio": "0",
+      "damageMaxHpRatio": "0",
+      "damageReductionRatio": "0.5",
+      "freezeTurns": "0",
+      "strongTargetScale": "1",
+      "bossTargetScale": "1",
+      "dotMaxHpRatio": "0",
+      "dotTurns": "0",
+      "companionDamageRatio": "0"
+    },
+    {
+      "stableId": "8002",
+      "englishName": "Teleport Potion",
+      "englishDescription": "Move to the safest spot within 7 tiles and restore 50% of max HP",
+      "englishUnlockHint": "Clear a Boss Run to unlock",
+      "maxCharge": "20",
+      "useCharge": "20",
+      "rangeTiles": "7",
+      "durationTurns": "0",
+      "healMaxHpRatio": "0.5",
+      "damageMaxHpRatio": "0",
+      "damageReductionRatio": "0",
+      "freezeTurns": "0",
+      "strongTargetScale": "1",
+      "bossTargetScale": "1",
+      "dotMaxHpRatio": "0",
+      "dotTurns": "0",
+      "companionDamageRatio": "0"
+    },
+    {
+      "stableId": "8007",
+      "englishName": "Tentacle Summon Potion",
+      "englishDescription": "Add 50% of actual direct Damage to the attack target for 20 turns",
+      "englishUnlockHint": "Clear a Boss Run to unlock",
+      "maxCharge": "60",
+      "useCharge": "30",
+      "rangeTiles": "0",
+      "durationTurns": "20",
+      "healMaxHpRatio": "0",
+      "damageMaxHpRatio": "0",
+      "damageReductionRatio": "0",
+      "freezeTurns": "0",
+      "strongTargetScale": "1",
+      "bossTargetScale": "1",
+      "dotMaxHpRatio": "0",
+      "dotTurns": "0",
+      "companionDamageRatio": "0.5"
+    },
+    {
+      "stableId": "8006",
+      "englishName": "Trapped Breath Potion",
+      "englishDescription": "Unleash fire breath toward the target, 3 tiles wide and 10 tiles long. Deal INT-scaling damage to enemies hit, plus damage over time for 5 turns equal to 2% of each enemy's Max HP per turn.",
+      "englishUnlockHint": "Clear a Boss Run to unlock",
+      "maxCharge": "30",
+      "useCharge": "30",
+      "rangeTiles": "10",
+      "durationTurns": "0",
+      "healMaxHpRatio": "0",
+      "damageMaxHpRatio": "0.5",
+      "damageReductionRatio": "0",
+      "freezeTurns": "0",
+      "strongTargetScale": "0.5",
+      "bossTargetScale": "0.1",
+      "dotMaxHpRatio": "0.02",
+      "dotTurns": "5",
+      "companionDamageRatio": "0"
+    }
+  ],
+  "traits": [
+    {
+      "stableId": "6001",
+      "nodeKey": "trait.explorer.swarm.dagger.root",
+      "clusterId": "dagger",
+      "boardX": "3",
+      "boardY": "0",
+      "incomingNodeKeys": "[]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[500]",
+      "totalCost": "500",
+      "englishName": "Quick Hands",
+      "englishDescription": "'If the first Dagger attack kills, perform an Extra Attack against the adjacent enemy with the lowest HP. Extra Attack Damage vs. a normal 2-hit attack: {{followupMultiplier}}.'"
+    },
+    {
+      "stableId": "6002",
+      "nodeKey": "trait.explorer.swarm.dagger.minor.quick_recovery",
+      "clusterId": "dagger",
+      "boardX": "1",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.dagger.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Quick Recovery",
+      "englishDescription": "Second Dagger attack Damage {{damage}}."
+    },
+    {
+      "stableId": "6003",
+      "nodeKey": "trait.explorer.swarm.dagger.minor.flowing_edge",
+      "clusterId": "dagger",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.minor.quick_recovery\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Flowing Edge",
+      "englishDescription": "If the first Dagger attack hits, the second attack gains Accuracy {{hit}}."
+    },
+    {
+      "stableId": "6004",
+      "nodeKey": "trait.explorer.swarm.dagger.minor.read_wobble",
+      "clusterId": "dagger",
+      "boardX": "5",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.dagger.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Read the Wobble",
+      "englishDescription": "When a Dagger attack misses, the next Dagger attack gains Accuracy {{hit}}."
+    },
+    {
+      "stableId": "6005",
+      "nodeKey": "trait.explorer.swarm.dagger.minor.pin_opening",
+      "clusterId": "dagger",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.minor.read_wobble\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Pinpoint Aim",
+      "englishDescription": "When the second Dagger attack targets the enemy hit by the first, it ignores {{armorIgnore}} Defense."
+    },
+    {
+      "stableId": "6006",
+      "nodeKey": "trait.explorer.swarm.dagger.notable.blade_chain",
+      "clusterId": "dagger",
+      "boardX": "1",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.minor.flowing_edge\"]",
+      "exclusiveSlotKeys": "[\"swarm.dagger.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Blade Chain",
+      "englishDescription": "If there is a killable enemy within {{range}} tiles of the first target, prioritize it for the second attack."
+    },
+    {
+      "stableId": "6007",
+      "nodeKey": "trait.explorer.swarm.dagger.notable.gap_lock",
+      "clusterId": "dagger",
+      "boardX": "5",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.minor.pin_opening\"]",
+      "exclusiveSlotKeys": "[\"swarm.dagger.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Opening Lock",
+      "englishDescription": "When the second attack targets the enemy hit by the first, it gains Crit Chance {{crit}} and ignores {{armorIgnore}} Defense."
+    },
+    {
+      "stableId": "6008",
+      "nodeKey": "trait.explorer.swarm.dagger.mastery",
+      "clusterId": "dagger",
+      "boardX": "3",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.notable.blade_chain\",\"trait.explorer.swarm.dagger.notable.gap_lock\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[5000]",
+      "totalCost": "5000",
+      "englishName": "Dagger Mastery",
+      "englishDescription": "Freely switch between Chase, Dismantle, and Survival."
+    },
+    {
+      "stableId": "6009",
+      "nodeKey": "trait.explorer.swarm.dagger.keystone.shadow_double",
+      "clusterId": "dagger",
+      "boardX": "1",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.dagger.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Shadow Double",
+      "englishDescription": "After 2 Dagger attacks, strike 1 other enemy near the primary target for {{damage}} of the combined power of 2 Dagger hits."
+    },
+    {
+      "stableId": "6010",
+      "nodeKey": "trait.explorer.swarm.dagger.keystone.single_opening",
+      "clusterId": "dagger",
+      "boardX": "5",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.dagger.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.dagger.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Single Opening",
+      "englishDescription": "If there is no chain target, combine both attacks into one Precision Thrust. Combined Damage {{damageBonus}}, Accuracy {{hit}}, Crit Damage {{critDamage}}."
+    },
+    {
+      "stableId": "6011",
+      "nodeKey": "trait.explorer.swarm.longsword.root",
+      "clusterId": "longsword",
+      "boardX": "3",
+      "boardY": "0",
+      "incomingNodeKeys": "[]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[500]",
+      "totalCost": "500",
+      "englishName": "Sword Path",
+      "englishDescription": "Consecutive attacks against the same primary target grant 1 Sword Path, up to 2. Resets when changing targets or killing the target. Accuracy {{hit}} per Sword Path."
+    },
+    {
+      "stableId": "6012",
+      "nodeKey": "trait.explorer.swarm.longsword.minor.fixed_gaze",
+      "clusterId": "longsword",
+      "boardX": "1",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.longsword.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Fixed Gaze",
+      "englishDescription": "Longsword primary-target Damage {{damage}} per Sword Path."
+    },
+    {
+      "stableId": "6013",
+      "nodeKey": "trait.explorer.swarm.longsword.minor.calculate_opening",
+      "clusterId": "longsword",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.minor.fixed_gaze\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Calculated Opening",
+      "englishDescription": "After being hit by the Sword Path target, the next Longsword primary-target attack ignores {{armorIgnore}} Defense."
+    },
+    {
+      "stableId": "6014",
+      "nodeKey": "trait.explorer.swarm.longsword.minor.offense_breath",
+      "clusterId": "longsword",
+      "boardX": "5",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.longsword.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Offensive Breath",
+      "englishDescription": "After hitting the primary target, the next Longsword attack gains {{damage}} primary-target Damage."
+    },
+    {
+      "stableId": "6015",
+      "nodeKey": "trait.explorer.swarm.longsword.minor.guard_breath",
+      "clusterId": "longsword",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.minor.offense_breath\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Guarding Breath",
+      "englishDescription": "After a Longsword attack, Direct Damage Taken from the next attack {{damageReduction}}."
+    },
+    {
+      "stableId": "6016",
+      "nodeKey": "trait.explorer.swarm.longsword.notable.duel_oath",
+      "clusterId": "longsword",
+      "boardX": "1",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.minor.calculate_opening\"]",
+      "exclusiveSlotKeys": "[\"swarm.longsword.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Duel Challenge",
+      "englishDescription": "Designates the highest-threat enemy in sight as the Duel Target. Swap places with other enemies while moving toward the Duel Target. Direct Damage Taken from other enemies {{damageReduction}}."
+    },
+    {
+      "stableId": "6017",
+      "nodeKey": "trait.explorer.swarm.longsword.notable.form_shift",
+      "clusterId": "longsword",
+      "boardX": "5",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.minor.guard_breath\"]",
+      "exclusiveSlotKeys": "[\"swarm.longsword.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Form Shift",
+      "englishDescription": "'Enter Guard on a primary-target hit. Guard: Direct Damage Taken from the next attack {{defense}}, then enter Offense. Offense: primary-target attack Damage {{offense}}; enter Guard on hit.'"
+    },
+    {
+      "stableId": "6018",
+      "nodeKey": "trait.explorer.swarm.longsword.mastery",
+      "clusterId": "longsword",
+      "boardX": "3",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.notable.duel_oath\",\"trait.explorer.swarm.longsword.notable.form_shift\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[5000]",
+      "totalCost": "5000",
+      "englishName": "Longsword Mastery",
+      "englishDescription": "Freely switch between Initiative, Riposte, and Finisher."
+    },
+    {
+      "stableId": "6019",
+      "nodeKey": "trait.explorer.swarm.longsword.keystone.perfect_riposte",
+      "clusterId": "longsword",
+      "boardX": "1",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.longsword.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Perfect Riposte",
+      "englishDescription": "'When hit by a melee attack, take reduced damage ({{damageReduction}}) and deal {{counterDamage}} of Weapon Damage to the attacker. Cooldown: 4 turns.'"
+    },
+    {
+      "stableId": "6020",
+      "nodeKey": "trait.explorer.swarm.longsword.keystone.flowing_forms",
+      "clusterId": "longsword",
+      "boardX": "5",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.longsword.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.longsword.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Flowing Forms",
+      "englishDescription": "Cycle through Open Form→Guard Form→Flash Slash. Accuracy {{openingHit}}→reduce Direct Damage Taken from the next hit by {{storedDamage}} and store the amount prevented→launch a 3-tile sword wave dealing the stored damage plus {{flashPrimaryDamage}} of the damage dealt to the primary target."
+    },
+    {
+      "stableId": "6021",
+      "nodeKey": "trait.explorer.swarm.axe.root",
+      "clusterId": "axe",
+      "boardX": "3",
+      "boardY": "0",
+      "incomingNodeKeys": "[]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[500]",
+      "totalCost": "500",
+      "englishName": "Steady Center",
+      "englishDescription": "'After damaging at least 2 enemies with an Axe: Knockback immunity and Direct Damage Taken {{damageReduction}} until the next move.'"
+    },
+    {
+      "stableId": "6022",
+      "nodeKey": "trait.explorer.swarm.axe.minor.crowd_sense",
+      "clusterId": "axe",
+      "boardX": "1",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.axe.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Crowd Sense",
+      "englishDescription": "If Sweep hits at least 2 enemies, Damage {{damage}} per target, up to 4 targets."
+    },
+    {
+      "stableId": "6023",
+      "nodeKey": "trait.explorer.swarm.axe.minor.rotation_axis",
+      "clusterId": "axe",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.minor.crowd_sense\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Axis of Rotation",
+      "englishDescription": "'After damaging at least 3 enemies: Direct Damage Taken {{damageReduction}} and forced movement distance {{forcedMoveReduction}} until the next Axe attack.'"
+    },
+    {
+      "stableId": "6024",
+      "nodeKey": "trait.explorer.swarm.axe.minor.chief_sense",
+      "clusterId": "axe",
+      "boardX": "5",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.axe.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Chieftain Sense",
+      "englishDescription": "Damage {{damage}} if the primary target is Elite+ or the highest-threat enemy in sight."
+    },
+    {
+      "stableId": "6025",
+      "nodeKey": "trait.explorer.swarm.axe.minor.impact_store",
+      "clusterId": "axe",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.minor.chief_sense\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Impact Stockpile",
+      "englishDescription": "Gain 1 Impact per secondary target damaged, up to 3. The next Axe attack deals {{damage}} Damage to its primary target per Impact, then consumes all Impact."
+    },
+    {
+      "stableId": "6026",
+      "nodeKey": "trait.explorer.swarm.axe.notable.driving_circle",
+      "clusterId": "axe",
+      "boardX": "1",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.minor.rotation_axis\"]",
+      "exclusiveSlotKeys": "[\"swarm.axe.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Driving Circle",
+      "englishDescription": "When attacking 3+ enemies with an Axe, also attack up to {{additionalTargets}} additional enemies that are exactly 2 tiles from the player and adjacent to an original target."
+    },
+    {
+      "stableId": "6027",
+      "nodeKey": "trait.explorer.swarm.axe.notable.chief_pressure",
+      "clusterId": "axe",
+      "boardX": "5",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.minor.impact_store\"]",
+      "exclusiveSlotKeys": "[\"swarm.axe.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Chieftain Pressure",
+      "englishDescription": "Prioritizes the highest-threat enemy. Gain 1 Impact when hitting a secondary target. At max Impact, the next 2 Axe attacks ignore {{armorIgnore}} of the primary target's Defense."
+    },
+    {
+      "stableId": "6028",
+      "nodeKey": "trait.explorer.swarm.axe.mastery",
+      "clusterId": "axe",
+      "boardX": "3",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.notable.driving_circle\",\"trait.explorer.swarm.axe.notable.chief_pressure\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[5000]",
+      "totalCost": "5000",
+      "englishName": "Axe Mastery",
+      "englishDescription": "Freely switch between Density, Chieftain, and Retreat."
+    },
+    {
+      "stableId": "6029",
+      "nodeKey": "trait.explorer.swarm.axe.keystone.storm_rotation",
+      "clusterId": "axe",
+      "boardX": "1",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.axe.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Storm Spin",
+      "englishDescription": "When damaging 3+ enemies with an Axe, deal an additional {{damage}} of the damage just dealt to each target."
+    },
+    {
+      "stableId": "6030",
+      "nodeKey": "trait.explorer.swarm.axe.keystone.eye_of_storm",
+      "clusterId": "axe",
+      "boardX": "5",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.axe.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.axe.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Eye of the Storm",
+      "englishDescription": "'Sweep Damage: {{primaryDamageModifier}} to the primary target, {{secondaryDamageModifier}} to all others. After hitting {{minimumHits}} enemies or reaching max Impact, Direct Damage Taken from the primary target''s next attack {{damageReduction}}.'"
+    },
+    {
+      "stableId": "6031",
+      "nodeKey": "trait.explorer.swarm.greatsword.root",
+      "clusterId": "greatsword",
+      "boardX": "3",
+      "boardY": "0",
+      "incomingNodeKeys": "[]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[500]",
+      "totalCost": "500",
+      "englishName": "Weight's Trace",
+      "englishDescription": "When a Greatsword primary-target attack misses, gain 1 Resolve, up to 2. Greatsword Accuracy {{hit}} per Resolve; consume all Resolve on hit."
+    },
+    {
+      "stableId": "6032",
+      "nodeKey": "trait.explorer.swarm.greatsword.minor.load_weight",
+      "clusterId": "greatsword",
+      "boardX": "1",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.greatsword.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Weighted Blow",
+      "englishDescription": "Dealing Damage equal to 15% of the primary target's Max HP (5% for Bosses) inflicts Fissure for 2 attacks. Greatsword Damage to Fissured targets {{damage}}."
+    },
+    {
+      "stableId": "6033",
+      "nodeKey": "trait.explorer.swarm.greatsword.minor.foresee_crack",
+      "clusterId": "greatsword",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.minor.load_weight\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Foreseen Fissure",
+      "englishDescription": "Greatsword attacks against Fissured targets ignore an additional {{armorIgnore}} Defense. Crits extend Fissure by 1 attack, up to 3 attacks."
+    },
+    {
+      "stableId": "6034",
+      "nodeKey": "trait.explorer.swarm.greatsword.minor.hold_target",
+      "clusterId": "greatsword",
+      "boardX": "5",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.root\"]",
+      "exclusiveSlotKeys": "[\"swarm.greatsword.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[300,500,700]",
+      "totalCost": "1500",
+      "englishName": "Hold Target",
+      "englishDescription": "While you have Resolve, prioritize the last primary target you missed. Greatsword Damage {{damage}} per Resolve."
+    },
+    {
+      "stableId": "6035",
+      "nodeKey": "trait.explorer.swarm.greatsword.minor.missed_trace",
+      "clusterId": "greatsword",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.minor.hold_target\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[600,900,1300]",
+      "totalCost": "2800",
+      "englishName": "Trace of a Miss",
+      "englishDescription": "While you have Resolve, Greatsword attacks gain Crit Chance {{crit}} per Resolve."
+    },
+    {
+      "stableId": "6036",
+      "nodeKey": "trait.explorer.swarm.greatsword.notable.overwhelm",
+      "clusterId": "greatsword",
+      "boardX": "1",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.minor.foresee_crack\"]",
+      "exclusiveSlotKeys": "[\"swarm.greatsword.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Overwhelm",
+      "englishDescription": "'Landing a Crit or dealing Damage equal to 15% of the primary target''s Max HP inflicts Shatter for 2 attacks: ignore {{armorIgnore}} Defense and gain Boss Stagger Damage {{poiseDamage}}. Cooldown: 4 Greatsword attacks.'"
+    },
+    {
+      "stableId": "6037",
+      "nodeKey": "trait.explorer.swarm.greatsword.notable.unbroken_resolve",
+      "clusterId": "greatsword",
+      "boardX": "5",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.minor.missed_trace\"]",
+      "exclusiveSlotKeys": "[\"swarm.greatsword.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3000]",
+      "totalCost": "3000",
+      "englishName": "Unbroken Resolve",
+      "englishDescription": "'Resolve: max 3. Greatsword Damage {{damage}} and Accuracy {{hit}} per Resolve.'"
+    },
+    {
+      "stableId": "6038",
+      "nodeKey": "trait.explorer.swarm.greatsword.mastery",
+      "clusterId": "greatsword",
+      "boardX": "3",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.notable.overwhelm\",\"trait.explorer.swarm.greatsword.notable.unbroken_resolve\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[5000]",
+      "totalCost": "5000",
+      "englishName": "Greatsword Mastery",
+      "englishDescription": "Freely switch between Giant, Sunder, and Resolve."
+    },
+    {
+      "stableId": "6039",
+      "nodeKey": "trait.explorer.swarm.greatsword.keystone.split_earth",
+      "clusterId": "greatsword",
+      "boardX": "1",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.greatsword.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Split the Earth",
+      "englishDescription": "When a Greatsword hits its primary target, all enemies in the 3 tiles behind the target take {{damage}} of that hit's actual damage."
+    },
+    {
+      "stableId": "6040",
+      "nodeKey": "trait.explorer.swarm.greatsword.keystone.missed_meteor",
+      "clusterId": "greatsword",
+      "boardX": "5",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.swarm.greatsword.mastery\"]",
+      "exclusiveSlotKeys": "[\"swarm.greatsword.keystone\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[8000]",
+      "totalCost": "8000",
+      "englishName": "Wayward Meteor",
+      "englishDescription": "If a Greatsword attack misses its primary target, deal {{damage}} of Weapon Damage to that target and enemies within 1 tile of it."
+    },
+    {
+      "stableId": "6045",
+      "nodeKey": "trait.explorer.elite.expedition.root",
+      "clusterId": "expedition",
+      "boardX": "3",
+      "boardY": "0",
+      "incomingNodeKeys": "[]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[400]",
+      "totalCost": "400",
+      "englishName": "Expedition Instinct",
+      "englishDescription": "Base Sight {{vision}}."
+    },
+    {
+      "stableId": "6046",
+      "nodeKey": "trait.explorer.elite.expedition.minor.safe_step",
+      "clusterId": "expedition",
+      "boardX": "1",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.root\"]",
+      "exclusiveSlotKeys": "[\"elite.expedition.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[250,400,600]",
+      "totalCost": "1250",
+      "englishName": "Safe Step",
+      "englishDescription": "Damage Taken from Spikes, Lava, Void, and Curses {{damageReduction}}."
+    },
+    {
+      "stableId": "6047",
+      "nodeKey": "trait.explorer.elite.expedition.minor.balance",
+      "clusterId": "expedition",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.minor.safe_step\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[500,750,1100]",
+      "totalCost": "2350",
+      "englishName": "Balance",
+      "englishDescription": "After being Slowed by Swamp or sliding on Ice, immediately attack an enemy in range for {{damage}} of a normal weapon attack's Damage."
+    },
+    {
+      "stableId": "6048",
+      "nodeKey": "trait.explorer.elite.expedition.minor.danger_sense",
+      "clusterId": "expedition",
+      "boardX": "1",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.minor.balance\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[900,1400,2100]",
+      "totalCost": "4400",
+      "englishName": "Danger Sense",
+      "englishDescription": "'Once per Floor: {{effectReduction}} to the first hazardous terrain Damage or movement-impairing effect taken.'"
+    },
+    {
+      "stableId": "6049",
+      "nodeKey": "trait.explorer.elite.expedition.minor.strong_stomach",
+      "clusterId": "expedition",
+      "boardX": "5",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.root\"]",
+      "exclusiveSlotKeys": "[\"elite.expedition.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[250,400,600]",
+      "totalCost": "1250",
+      "englishName": "Strong Stomach",
+      "englishDescription": "HP restored by Food {{healing}}."
+    },
+    {
+      "stableId": "6050",
+      "nodeKey": "trait.explorer.elite.expedition.minor.no_waste",
+      "clusterId": "expedition",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.minor.strong_stomach\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[500,750,1100]",
+      "totalCost": "2350",
+      "englishName": "Waste Not",
+      "englishDescription": "Converts {{conversion}} of Food overhealing into a Barrier, up to {{shieldCap}} of Max HP."
+    },
+    {
+      "stableId": "6051",
+      "nodeKey": "trait.explorer.elite.expedition.minor.field_maintenance",
+      "clusterId": "expedition",
+      "boardX": "5",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.minor.no_waste\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[900,1400,2100]",
+      "totalCost": "4400",
+      "englishName": "Field Maintenance",
+      "englishDescription": "Opening a normal chest restores {{hpRecovery}} of Max HP and {{mpRecovery}} of Max MP."
+    },
+    {
+      "stableId": "6052",
+      "nodeKey": "trait.explorer.elite.expedition.notable.guide",
+      "clusterId": "expedition",
+      "boardX": "1",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.minor.danger_sense\"]",
+      "exclusiveSlotKeys": "[\"elite.expedition.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3500]",
+      "totalCost": "3500",
+      "englishName": "Veteran Guide",
+      "englishDescription": "Hazardous terrain Damage Taken and movement-impairing effects {{effectReduction}}."
+    },
+    {
+      "stableId": "6053",
+      "nodeKey": "trait.explorer.elite.expedition.notable.travel_pack",
+      "clusterId": "expedition",
+      "boardX": "5",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.minor.field_maintenance\"]",
+      "exclusiveSlotKeys": "[\"elite.expedition.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3500]",
+      "totalCost": "3500",
+      "englishName": "Traveler's Pack",
+      "englishDescription": "Food Barrier is capped at {{shieldCap}} of Max HP. Opening a normal chest restores {{hpRecovery}} of Max HP and {{mpRecovery}} of Max MP."
+    },
+    {
+      "stableId": "6054",
+      "nodeKey": "trait.explorer.elite.expedition.keystone.prepared_expedition",
+      "clusterId": "expedition",
+      "boardX": "3",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.elite.expedition.notable.guide\",\"trait.explorer.elite.expedition.notable.travel_pack\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[7000]",
+      "totalCost": "7000",
+      "englishName": "Prepared Expedition",
+      "englishDescription": "After triggering hazardous terrain, your next move has {{movePoints}} Move Points and ignores hazardous terrain."
+    },
+    {
+      "stableId": "6055",
+      "nodeKey": "trait.explorer.elite.survival.root",
+      "clusterId": "survival",
+      "boardX": "3",
+      "boardY": "0",
+      "incomingNodeKeys": "[]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[400]",
+      "totalCost": "400",
+      "englishName": "Crisis Sense",
+      "englishDescription": "Direct Damage Taken {{damageReduction}} while at 50% HP or below."
+    },
+    {
+      "stableId": "6056",
+      "nodeKey": "trait.explorer.elite.survival.minor.hardy_body",
+      "clusterId": "survival",
+      "boardX": "1",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.root\"]",
+      "exclusiveSlotKeys": "[\"elite.survival.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[250,400,600]",
+      "totalCost": "1250",
+      "englishName": "Hardy Body",
+      "englishDescription": "Max HP {{maxHp}}."
+    },
+    {
+      "stableId": "6057",
+      "nodeKey": "trait.explorer.elite.survival.minor.wound_care",
+      "clusterId": "survival",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.minor.hardy_body\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[500,750,1100]",
+      "totalCost": "2350",
+      "englishName": "Wound Care",
+      "englishDescription": "All HP Recovery {{healing}}."
+    },
+    {
+      "stableId": "6058",
+      "nodeKey": "trait.explorer.elite.survival.minor.crisis_guard",
+      "clusterId": "survival",
+      "boardX": "1",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.minor.wound_care\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[900,1400,2100]",
+      "totalCost": "4400",
+      "englishName": "Crisis Guard",
+      "englishDescription": "At {{hpThreshold}} HP or below, gain a Barrier equal to {{conversion}} of instant healing, up to {{shieldCap}} of Max HP."
+    },
+    {
+      "stableId": "6059",
+      "nodeKey": "trait.explorer.elite.survival.minor.identify_strong",
+      "clusterId": "survival",
+      "boardX": "5",
+      "boardY": "1",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.root\"]",
+      "exclusiveSlotKeys": "[\"elite.survival.branch\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[250,400,600]",
+      "totalCost": "1250",
+      "englishName": "Elite+ Recognition",
+      "englishDescription": "Weapon Damage dealt to Elite+ enemies {{weaponDamage}}."
+    },
+    {
+      "stableId": "6060",
+      "nodeKey": "trait.explorer.elite.survival.minor.bear_pressure",
+      "clusterId": "survival",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.minor.identify_strong\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[500,750,1100]",
+      "totalCost": "2350",
+      "englishName": "Withstand Pressure",
+      "englishDescription": "Direct Damage Taken from Elite+ enemies {{damageReduction}}."
+    },
+    {
+      "stableId": "6061",
+      "nodeKey": "trait.explorer.elite.survival.minor.accurate_response",
+      "clusterId": "survival",
+      "boardX": "5",
+      "boardY": "3",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.minor.bear_pressure\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "3",
+      "rankCosts": "[900,1400,2100]",
+      "totalCost": "4400",
+      "englishName": "Accurate Response",
+      "englishDescription": "Accuracy against Elite+ enemies {{hit}}."
+    },
+    {
+      "stableId": "6062",
+      "nodeKey": "trait.explorer.elite.survival.notable.second_wind",
+      "clusterId": "survival",
+      "boardX": "1",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.minor.crisis_guard\"]",
+      "exclusiveSlotKeys": "[\"elite.survival.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3500]",
+      "totalCost": "3500",
+      "englishName": "Second Wind",
+      "englishDescription": "Once per Floor, when HP falls to 30% or below, restore {{healing}} of Max HP and remove status effects ×{{statusCount}}."
+    },
+    {
+      "stableId": "6063",
+      "nodeKey": "trait.explorer.elite.survival.notable.strong_hunter",
+      "clusterId": "survival",
+      "boardX": "5",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.minor.accurate_response\"]",
+      "exclusiveSlotKeys": "[\"elite.survival.notable\"]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[3500]",
+      "totalCost": "3500",
+      "englishName": "Elite+ Hunter",
+      "englishDescription": "Prioritizes Elite+ enemies in sight, allowing paths up to {{pathSlack}} tiles longer than the shortest route. Weapon Damage dealt to Elite+ enemies {{weaponDamage}}."
+    },
+    {
+      "stableId": "6064",
+      "nodeKey": "trait.explorer.elite.survival.keystone.adapt_to_adversity",
+      "clusterId": "survival",
+      "boardX": "3",
+      "boardY": "5",
+      "incomingNodeKeys": "[\"trait.explorer.elite.survival.notable.second_wind\",\"trait.explorer.elite.survival.notable.strong_hunter\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[7000]",
+      "totalCost": "7000",
+      "englishName": "Adapt to Adversity",
+      "englishDescription": "Once per Floor, the first time HP falls to 50% or below, gain Weapon Damage {{weaponDamage}}, Direct Damage Taken {{damageReduction}}, and HP Recovery {{healing}} for the rest of the Floor."
+    },
+    {
+      "stableId": "6072",
+      "nodeKey": "trait.barbarian.spirit.frenzy.minor.undying_flame",
+      "clusterId": "frenzy",
+      "boardX": "1",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.barbarian.spirit.frenzy.minor.enduring_body\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[5000]",
+      "totalCost": "5000",
+      "englishName": "Undying Flame",
+      "englishDescription": ""
+    },
+    {
+      "stableId": "6077",
+      "nodeKey": "trait.barbarian.spirit.frenzy.minor.chain_leap",
+      "clusterId": "frenzy",
+      "boardX": "5",
+      "boardY": "4",
+      "incomingNodeKeys": "[\"trait.barbarian.spirit.frenzy.minor.long_leap\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[5000]",
+      "totalCost": "5000",
+      "englishName": "Chain Leap",
+      "englishDescription": ""
+    },
+    {
+      "stableId": "6083",
+      "nodeKey": "trait.barbarian.spirit.wolf.minor.takedown",
+      "clusterId": "wolf",
+      "boardX": "1",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.barbarian.spirit.wolf.minor.ankle_bite\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[2350]",
+      "totalCost": "2350",
+      "englishName": "Takedown",
+      "englishDescription": ""
+    },
+    {
+      "stableId": "6082",
+      "nodeKey": "trait.barbarian.spirit.wolf.minor.maul",
+      "clusterId": "wolf",
+      "boardX": "5",
+      "boardY": "2",
+      "incomingNodeKeys": "[\"trait.barbarian.spirit.wolf.minor.hungry_pack\"]",
+      "exclusiveSlotKeys": "[]",
+      "linkedClusterIds": "[]",
+      "rankCount": "1",
+      "rankCosts": "[2350]",
+      "totalCost": "2350",
+      "englishName": "Maul",
+      "englishDescription": ""
+    }
+  ],
+  "monster_templates": {
+    "monster/1001": {
+      "baseExp": "384",
+      "goldMin": "134",
+      "goldMax": "223",
+      "specialBehaviorLabel": "StoneForm",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1003": {
+      "baseExp": "79",
+      "goldMin": "34",
+      "goldMax": "55",
+      "specialBehaviorLabel": "SlimeSlow",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1004": {
+      "baseExp": "63",
+      "goldMin": "12",
+      "goldMax": "26",
+      "specialBehaviorLabel": "TailWhip",
+      "reactiveTraitLabel": "Fury",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1005": {
+      "baseExp": "236",
+      "goldMin": "81",
+      "goldMax": "146",
+      "specialBehaviorLabel": "SelfDestruct",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1042": {
+      "baseExp": "750",
+      "goldMin": "120",
+      "goldMax": "200",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1006": {
+      "baseExp": "38",
+      "goldMin": "12",
+      "goldMax": "20",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1007": {
+      "baseExp": "153",
+      "goldMin": "38",
+      "goldMax": "77",
+      "specialBehaviorLabel": "Coward",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1008": {
+      "baseExp": "173",
+      "goldMin": "50",
+      "goldMax": "92",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "Fury",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1009": {
+      "baseExp": "375",
+      "goldMin": "127",
+      "goldMax": "211",
+      "specialBehaviorLabel": "HeavyStrike",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1010": {
+      "baseExp": "114",
+      "goldMin": "29",
+      "goldMax": "55",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "Fury",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1012": {
+      "baseExp": "244",
+      "goldMin": "85",
+      "goldMax": "143",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1011": {
+      "baseExp": "251",
+      "goldMin": "91",
+      "goldMax": "156",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1013": {
+      "baseExp": "123",
+      "goldMin": "33",
+      "goldMax": "59",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "Hardening",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1014": {
+      "baseExp": "86",
+      "goldMin": "29",
+      "goldMax": "50",
+      "specialBehaviorLabel": "HeavyStrike",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1045": {
+      "baseExp": "0",
+      "goldMin": "0",
+      "goldMax": "0",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1015": {
+      "baseExp": "56",
+      "goldMin": "18",
+      "goldMax": "28",
+      "specialBehaviorLabel": "StoneForm",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1043": {
+      "baseExp": "0",
+      "goldMin": "0",
+      "goldMax": "0",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "PhysicalProjectile",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1024": {
+      "baseExp": "125",
+      "goldMin": "30",
+      "goldMax": "50",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1046": {
+      "baseExp": "0",
+      "goldMin": "0",
+      "goldMax": "0",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1017": {
+      "baseExp": "118",
+      "goldMin": "29",
+      "goldMax": "55",
+      "specialBehaviorLabel": "FireCharge",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1044": {
+      "baseExp": "0",
+      "goldMin": "0",
+      "goldMax": "0",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1018": {
+      "baseExp": "189",
+      "goldMin": "65",
+      "goldMax": "109",
+      "specialBehaviorLabel": "HeavyStrike",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1019": {
+      "baseExp": "86",
+      "goldMin": "22",
+      "goldMax": "42",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "Hardening",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1020": {
+      "baseExp": "178",
+      "goldMin": "69",
+      "goldMax": "114",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1021": {
+      "baseExp": "500",
+      "goldMin": "80",
+      "goldMax": "120",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1023": {
+      "baseExp": "13",
+      "goldMin": "3",
+      "goldMax": "7",
+      "specialBehaviorLabel": "Coward",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1025": {
+      "baseExp": "40",
+      "goldMin": "7",
+      "goldMax": "14",
+      "specialBehaviorLabel": "Leech",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1022": {
+      "baseExp": "81",
+      "goldMin": "20",
+      "goldMax": "38",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "Fury",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1026": {
+      "baseExp": "130",
+      "goldMin": "43",
+      "goldMax": "76",
+      "specialBehaviorLabel": "Coward",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1027": {
+      "baseExp": "120",
+      "goldMin": "46",
+      "goldMax": "81",
+      "specialBehaviorLabel": "SlimeSlow",
+      "reactiveTraitLabel": "Hardening",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1028": {
+      "baseExp": "164",
+      "goldMin": "46",
+      "goldMax": "84",
+      "specialBehaviorLabel": "ReflectShell",
+      "reactiveTraitLabel": "Hardening",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1029": {
+      "baseExp": "250",
+      "goldMin": "50",
+      "goldMax": "80",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1030": {
+      "baseExp": "35",
+      "goldMin": "10",
+      "goldMax": "18",
+      "specialBehaviorLabel": "HeavyStrike",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1002": {
+      "baseExp": "345",
+      "goldMin": "134",
+      "goldMax": "223",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1031": {
+      "baseExp": "31",
+      "goldMin": "7",
+      "goldMax": "18",
+      "specialBehaviorLabel": "Coward",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1033": {
+      "baseExp": "625",
+      "goldMin": "80",
+      "goldMax": "150",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1034": {
+      "baseExp": "36",
+      "goldMin": "10",
+      "goldMax": "18",
+      "specialBehaviorLabel": "PackStrike",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1035": {
+      "baseExp": "139",
+      "goldMin": "46",
+      "goldMax": "81",
+      "specialBehaviorLabel": "ArcaneBurst",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1036": {
+      "baseExp": "58",
+      "goldMin": "14",
+      "goldMax": "30",
+      "specialBehaviorLabel": "Poison",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1037": {
+      "baseExp": "15",
+      "goldMin": "4",
+      "goldMax": "8",
+      "specialBehaviorLabel": "Kiting",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "PhysicalProjectile",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1038": {
+      "baseExp": "78",
+      "goldMin": "20",
+      "goldMax": "35",
+      "specialBehaviorLabel": "FrostMist",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1039": {
+      "baseExp": "199",
+      "goldMin": "69",
+      "goldMax": "114",
+      "specialBehaviorLabel": "StoneForm",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1016": {
+      "baseExp": "18",
+      "goldMin": "2",
+      "goldMax": "5",
+      "specialBehaviorLabel": "SlimeSlow",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1040": {
+      "baseExp": "101",
+      "goldMin": "32",
+      "goldMax": "55",
+      "specialBehaviorLabel": "StoneForm",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1041": {
+      "baseExp": "375",
+      "goldMin": "60",
+      "goldMax": "100",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "MagicProjectile",
+      "specialAttackTypeLabel": "MagicInstant"
+    },
+    "monster/1032": {
+      "baseExp": "61",
+      "goldMin": "14",
+      "goldMax": "30",
+      "specialBehaviorLabel": "PoisonCloud",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    },
+    "monster/1047": {
+      "baseExp": "0",
+      "goldMin": "0",
+      "goldMax": "0",
+      "specialBehaviorLabel": "None",
+      "reactiveTraitLabel": "None",
+      "rangedAttackTypeLabel": "None",
+      "specialAttackTypeLabel": "None"
+    }
+  }
+}
