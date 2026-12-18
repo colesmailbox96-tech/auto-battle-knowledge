@@ -26,3 +26,7 @@ Added a retrospective test on two historical fights, three formulas, exact strik
 ## 0.1.0 · 2026-12-17
 
 Initial iOS v1.0.75 snapshot, sourced from Codex data revision 25. Adds generated YAML sets, JSON and JSON-LD, scoped relationships, schema/consistency/privacy checks, reproducible combat model fixtures and the pre-repository retrieval baseline. No ranking change established.
+
+## 2026-12-17 — Advanced reference expansion
+
+Mirrored the Codex v1.0.75 advanced-reference export: six boss configurations, seven Special Potions, named Traits, Boss Run cards and tier-round rewards, and base metadata for 47 monsters. The canonical site also added references for floor types, enemy spawn scaling, and equipment rolls.
