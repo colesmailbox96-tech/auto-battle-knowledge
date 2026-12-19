@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/amber-ring
   name: Amber Ring
   kind: ring
@@ -37,9 +37,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2139
+    rarity: Common
+    effect_name: Amber
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/amethyst-ring
   name: Amethyst Ring
   kind: ring
@@ -73,9 +79,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2140
+    rarity: Rare
+    effect_name: Amethyst
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/blast-ring
   name: Blast Ring
   kind: ring
@@ -106,9 +118,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2154
+    rarity: Magic
+    effect_name: Blast
+    natural_drop_pool: true
+    unlock_clear_count: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/blinding-poison-ring
   name: Blinding Poison Ring
   kind: ring
@@ -139,9 +157,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2113
+    rarity: Epic
+    effect_name: Blinding Poison Coating
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: ring/blood-sigil
+  kind: ring
+  name: Blood Sigil
+  category: Ring
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blood-sigil
+  aliases: []
+  variants:
+  - id: equipment/2303
+    rarity: Unique
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blood-sigil#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/blood-sigil
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2303
+    rarity: Unique
+    effect_name: Fresh Blood Wave
+    natural_drop_pool: false
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: ring/deadly-poison-ring
   name: Deadly Poison Ring
   kind: ring
@@ -187,9 +236,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2114
+    rarity: Legend
+    effect_name: Deadly Poison Coating
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/devastation-ring
   name: Devastation Ring
   kind: ring
@@ -220,9 +275,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2152
+    rarity: Legend
+    effect_name: Devastation
+    natural_drop_pool: true
+    unlock_clear_count: 30
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/earthstone-ring
   name: Earthstone Ring
   kind: ring
@@ -268,9 +329,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2142
+    rarity: Common
+    effect_name: Earthstone
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/empower-ring
   name: Empower Ring
   kind: ring
@@ -301,9 +368,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2165
+    rarity: Common
+    effect_name: Empower
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/fire-ice-ring
   name: Fire-Ice Ring
   kind: ring
@@ -334,9 +407,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2089
+    rarity: Legend
+    effect_name: Fire-Ice Ring
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/fire-ring
   name: Fire Ring
   kind: ring
@@ -367,9 +446,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2022
+    rarity: Epic
+    effect_name: Fire Wave
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/fireball-ring
   name: Fireball Ring
   kind: ring
@@ -400,9 +485,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2155
+    rarity: Common
+    effect_name: Fireball
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/frostbolt-ring
   name: Frostbolt Ring
   kind: ring
@@ -433,9 +524,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2157
+    rarity: Common
+    effect_name: Frostbolt
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/haste-ring
   name: Haste Ring
   kind: ring
@@ -466,9 +563,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2164
+    rarity: Common
+    effect_name: Haste
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/heal-ring
   name: Heal Ring
   kind: ring
@@ -499,9 +602,19 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  templates:
+  - id: equipment/2156
+    rarity: Magic
+    effect_name: Heal
+    natural_drop_pool: true
+    unlock_clear_count: 3
+  related_entity_ids:
+  - build-guide/cosmic-void
+  - build-guide/goblin-king
+  - build-guide/ice-fiend
+  - build-guide/red-dragon
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/healing-spirit-ring
   name: Healing Spirit Ring
   kind: ring
@@ -532,9 +645,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2100
+    rarity: Legend
+    effect_name: Healing Spirit
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/hydra-ring
   name: Hydra Ring
   kind: ring
@@ -580,9 +699,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2093
+    rarity: Legend
+    effect_name: Hydra
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/ice-spirit-ring
   name: Ice Spirit Ring
   kind: ring
@@ -613,9 +738,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2095
+    rarity: Legend
+    effect_name: Ice Spirit
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: ring/ice-vortex-ring
+  kind: ring
+  name: Ice Vortex Ring
+  category: Ring
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ice-vortex-ring
+  aliases: []
+  variants:
+  - id: equipment/2020
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ice-vortex-ring#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ice-vortex-ring
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2020
+    rarity: Legend
+    effect_name: Ice Vortex
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: ring/iron-wall-ring
   name: Iron Wall Ring
   kind: ring
@@ -646,9 +802,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2159
+    rarity: Magic
+    effect_name: Iron Wall
+    natural_drop_pool: true
+    unlock_clear_count: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/jade-ring
   name: Jade Ring
   kind: ring
@@ -682,9 +844,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2143
+    rarity: Magic
+    effect_name: Jade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/leap-sigil
   name: Leap Sigil
   kind: ring
@@ -754,9 +922,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2302
+    rarity: Unique
+    effect_name: Leap Shockwave
+    natural_drop_pool: false
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/lightning-ring
   name: Lightning Ring
   kind: ring
@@ -787,9 +961,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2160
+    rarity: Magic
+    effect_name: Lightning Spear
+    natural_drop_pool: true
+    unlock_clear_count: 3
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/magic-missile-ring
   name: Magic Missile Ring
   kind: ring
@@ -820,9 +1000,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2161
+    rarity: Rare
+    effect_name: Magic Missile
+    natural_drop_pool: true
+    unlock_clear_count: 7
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/moonstone-ring
   name: Moonstone Ring
   kind: ring
@@ -856,9 +1042,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2144
+    rarity: Legend
+    effect_name: Moonstone
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/obsidian-ring
   name: Obsidian Ring
   kind: ring
@@ -892,9 +1084,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2145
+    rarity: Common
+    effect_name: Obsidian
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: ring/overflow-clock
+  kind: ring
+  name: Overflow Clock
+  category: Ring
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overflow-clock
+  aliases: []
+  variants:
+  - id: equipment/2013
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overflow-clock#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/overflow-clock
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2013
+    rarity: Legend
+    effect_name: Overflow Clock
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: ring/overheat-core
   name: Overheat Core
   kind: ring
@@ -940,9 +1163,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2016
+    rarity: Legend
+    effect_name: Heat Core
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/prism-ring
   name: Prism Ring
   kind: ring
@@ -973,9 +1202,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2146
+    rarity: Magic
+    effect_name: Prism
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/rage-ring
   name: Rage Ring
   kind: ring
@@ -1006,9 +1241,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2162
+    rarity: Rare
+    effect_name: Rage
+    natural_drop_pool: true
+    unlock_clear_count: 7
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/rainbow-stone-ring
   name: Rainbow Stone Ring
   kind: ring
@@ -1042,9 +1283,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2147
+    rarity: Magic
+    effect_name: Rainbow Stone
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/rebirth-ring
   name: Rebirth Ring
   kind: ring
@@ -1075,9 +1322,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2158
+    rarity: Legend
+    effect_name: Rebirth
+    natural_drop_pool: true
+    unlock_clear_count: 30
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/regeneration-ring
   name: Regeneration Ring
   kind: ring
@@ -1123,9 +1376,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2163
+    rarity: Epic
+    effect_name: Regeneration
+    natural_drop_pool: true
+    unlock_clear_count: 15
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/ring-of-chaos
   name: Ring of Chaos
   kind: ring
@@ -1156,9 +1415,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2153
+    rarity: Rare
+    effect_name: Chaos Storm
+    natural_drop_pool: true
+    unlock_clear_count: 10
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: ring/ring-of-discord
+  kind: ring
+  name: Ring of Discord
+  category: Ring
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-discord
+  aliases: []
+  variants:
+  - id: equipment/2017
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-discord#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/ring-of-discord
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2017
+    rarity: Legend
+    effect_name: Discord
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: ring/ring-of-twin-strike
   name: Ring of Twin Strike
   kind: ring
@@ -1189,9 +1479,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2136
+    rarity: Legend
+    effect_name: Twin Strike
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/ruby-ring
   name: Ruby Ring
   kind: ring
@@ -1222,9 +1518,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2148
+    rarity: Common
+    effect_name: Ruby
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/sapphire-ring
   name: Sapphire Ring
   kind: ring
@@ -1255,9 +1557,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2149
+    rarity: Rare
+    effect_name: Sapphire
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/shieldstone-ring
   name: Shieldstone Ring
   kind: ring
@@ -1291,9 +1599,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2138
+    rarity: Legend
+    effect_name: Shieldstone
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/skystone-ring
   name: Skystone Ring
   kind: ring
@@ -1324,9 +1638,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2141
+    rarity: Rare
+    effect_name: Skystone
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: ring/solar-ray-ring
+  kind: ring
+  name: Solar Ray Ring
+  category: Ring
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/solar-ray-ring
+  aliases: []
+  variants:
+  - id: equipment/2119
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/solar-ray-ring#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/ring/solar-ray-ring
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2119
+    rarity: Legend
+    effect_name: Solar Ray
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: ring/swiftness-ring
   name: Swiftness Ring
   kind: ring
@@ -1357,9 +1702,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2166
+    rarity: Rare
+    effect_name: Swiftness
+    natural_drop_pool: true
+    unlock_clear_count: 7
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/typhoon-ring
   name: Typhoon Ring
   kind: ring
@@ -1405,9 +1756,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2167
+    rarity: Epic
+    effect_name: Typhoon
+    natural_drop_pool: true
+    unlock_clear_count: 15
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: ring/wave-ring
   name: Wave Ring
   kind: ring
@@ -1468,4 +1825,10 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2008
+    rarity: Legend
+    effect_name: Wave Line
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []

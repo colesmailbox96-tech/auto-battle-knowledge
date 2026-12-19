@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/broken-luck-crit-chain
   name: Broken Luck + Crit Chain
   kind: synergy
@@ -31,7 +31,7 @@ entries:
   - term/iron-shell
   - weapon/broken-luck
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/dagger-crit-chain
   name: Dagger + Crit Chain
   kind: synergy
@@ -57,7 +57,7 @@ entries:
   - term/accuracy
   - term/dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/dagger-crit-charge
   name: Dagger two hits + Edged Iron Plate
   kind: synergy
@@ -81,7 +81,7 @@ entries:
   - term/critical-hit
   - term/dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/evade-counter
   name: Evasion + Mirror's Grace
   kind: synergy
@@ -104,7 +104,7 @@ entries:
   - build/counter-armor
   - term/evasion
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/golden-hunger-emperor
   name: Golden Hunger + Emperor Armor
   kind: synergy
@@ -135,7 +135,7 @@ entries:
   - term/luck
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/hit-ring-feedback
   name: Landed attacks + Ring Feedback
   kind: synergy
@@ -157,7 +157,7 @@ entries:
   - term/landed-hit
   - term/multi-hit
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/stacks-durable-target
   name: Multi-hit + Relentless Mark
   kind: synergy
@@ -184,7 +184,7 @@ entries:
   - term/multi-hit
   - term/same-target
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: synergy/vital-drain-crit
   name: Crit damage + Vital Drain
   kind: synergy

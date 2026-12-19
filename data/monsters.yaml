@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/abyssal-monster
   name: Abyssal Monster
   kind: monster
@@ -45,7 +45,7 @@ entries:
   earliest_eligible_zone: 6
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/anaconda
   name: Anaconda
   kind: monster
@@ -139,7 +139,7 @@ entries:
   - stage/2-3a
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/ancient-lizard
   name: Ancient Lizard
   kind: monster
@@ -259,7 +259,7 @@ entries:
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/bomb-slime
   name: Bomb Slime
   kind: monster
@@ -298,7 +298,7 @@ entries:
   earliest_eligible_zone: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/dark-mage
   name: Dark Mage
   kind: monster
@@ -376,7 +376,7 @@ entries:
   - enemy/skeleton-archer
   - stage/zone-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/dark-wisp
   name: Dark Wisp
   kind: monster
@@ -415,7 +415,7 @@ entries:
   earliest_eligible_zone: 6
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/elite-dark-mage
   name: Elite Dark Mage
   kind: monster
@@ -454,7 +454,7 @@ entries:
   earliest_eligible_zone: 6
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/fallen-angel
   name: Fallen Angel
   kind: monster
@@ -493,7 +493,7 @@ entries:
   earliest_eligible_zone: 6
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/fire-ant
   name: Fire Ant
   kind: monster
@@ -532,7 +532,7 @@ entries:
   earliest_eligible_zone: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/fire-dragon-hatchling
   name: Fire Dragon Hatchling
   kind: monster
@@ -571,7 +571,7 @@ entries:
   earliest_eligible_zone: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/fire-elemental
   name: Fire Elemental
   kind: monster
@@ -610,7 +610,7 @@ entries:
   earliest_eligible_zone: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/fire-lizard
   name: Fire Lizard
   kind: monster
@@ -649,7 +649,7 @@ entries:
   earliest_eligible_zone: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/forest-orc
   name: Forest Orc
   kind: monster
@@ -716,7 +716,7 @@ entries:
   - enemy/tree-spirit
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/frost-spirit-totem
   name: Frost Spirit Totem
   kind: monster
@@ -754,7 +754,7 @@ entries:
   template_zone_gate: 99
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/gargoyle
   name: Gargoyle
   kind: monster
@@ -830,7 +830,7 @@ entries:
   - enemy/orc-warrior
   - stage/zone-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/goblin-grenadier
   name: Goblin Grenadier
   kind: monster
@@ -868,7 +868,7 @@ entries:
   template_zone_gate: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/healing-spirit-totem
   name: Healing Spirit Totem
   kind: monster
@@ -906,7 +906,7 @@ entries:
   template_zone_gate: 99
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/hellhound
   name: Hellhound
   kind: monster
@@ -945,7 +945,7 @@ entries:
   earliest_eligible_zone: 5
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/hydra-totem
   name: Hydra Totem
   kind: monster
@@ -983,7 +983,7 @@ entries:
   template_zone_gate: 99
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/ice-demon
   name: Ice Demon
   kind: monster
@@ -1022,7 +1022,7 @@ entries:
   earliest_eligible_zone: 4
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/ice-dwarf
   name: Ice Dwarf
   kind: monster
@@ -1061,7 +1061,7 @@ entries:
   earliest_eligible_zone: 4
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/ice-elemental
   name: Ice Elemental
   kind: monster
@@ -1100,7 +1100,7 @@ entries:
   earliest_eligible_zone: 4
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/imp
   name: Imp
   kind: monster
@@ -1259,7 +1259,7 @@ entries:
   - stage/1-5
   - stage/zone-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/leech
   name: Leech
   kind: monster
@@ -1367,7 +1367,7 @@ entries:
   - stage/2-3a
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/little-ice-demon
   name: Little Ice Demon
   kind: monster
@@ -1406,7 +1406,7 @@ entries:
   earliest_eligible_zone: 4
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/magic-imp
   name: Magic Imp
   kind: monster
@@ -1492,7 +1492,7 @@ entries:
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/mummy
   name: Mummy
   kind: monster
@@ -1576,7 +1576,7 @@ entries:
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/mystic-lizard
   name: Mystic Lizard
   kind: monster
@@ -1615,7 +1615,7 @@ entries:
   earliest_eligible_zone: 6
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/orc-warrior
   name: Orc Warrior
   kind: monster
@@ -1682,7 +1682,7 @@ entries:
   - enemy/orc-chieftain
   - stage/zone-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/otherworldly-mage
   name: Otherworldly Mage
   kind: monster
@@ -1721,7 +1721,7 @@ entries:
   earliest_eligible_zone: 6
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/pixie
   name: Pixie
   kind: monster
@@ -1809,7 +1809,7 @@ entries:
   - stage/2-3a
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/red-goblin
   name: Red Goblin
   kind: monster
@@ -1937,7 +1937,7 @@ entries:
   - stage/boss-run
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/rot-mage
   name: Rot Mage
   kind: monster
@@ -2031,7 +2031,7 @@ entries:
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/scorpion
   name: Scorpion
   kind: monster
@@ -2168,7 +2168,7 @@ entries:
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/skeleton-archer
   name: Skeleton Archer
   kind: monster
@@ -2287,7 +2287,7 @@ entries:
   - stage/1-2
   - stage/zone-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/snow-cloud
   name: Snow Cloud
   kind: monster
@@ -2326,7 +2326,7 @@ entries:
   earliest_eligible_zone: 4
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/snowball-monster
   name: Snowball Monster
   kind: monster
@@ -2365,7 +2365,7 @@ entries:
   earliest_eligible_zone: 4
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/sticky-slime
   name: Sticky Slime
   kind: monster
@@ -2594,7 +2594,7 @@ entries:
   - stage/zone-1
   - term/stalwart
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/tree-spirit
   name: Tree Spirit
   kind: monster
@@ -2671,7 +2671,7 @@ entries:
   - enemy/forest-orc
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/vampire-lords-bats
   name: Vampire Lord’s bats
   kind: summon
@@ -2743,7 +2743,7 @@ entries:
   - mechanic/vampire-lord-healing
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/venomous-skeleton
   name: Venomous Skeleton
   kind: monster
@@ -2850,7 +2850,7 @@ entries:
   - stage/3-5
   - stage/zone-3
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/void-tentacle
   name: Void Tentacle
   kind: monster

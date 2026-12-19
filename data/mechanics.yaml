@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/accuracy-evasion
   name: What are the Accuracy and Evasion caps?
   kind: mechanic
@@ -57,7 +57,7 @@ entries:
   - stage/4-5
   - stage/5-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/beginner-stats
   name: Which stats should a beginner raise first?
   kind: mechanic
@@ -143,7 +143,7 @@ entries:
   - weapon/broken-luck
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/best-dagger
   name: Which dagger should you use?
   kind: mechanic
@@ -223,7 +223,7 @@ entries:
   - weapon/plain-dagger
   - weapon/returning-mark
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/boss-run
   name: What carries over into Boss Run?
   kind: mechanic
@@ -242,7 +242,7 @@ entries:
   related_entity_ids:
   - mechanic/extraction
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/broken-luck
   name: How does Broken Luck's forced critical hit work?
   kind: mechanic
@@ -264,7 +264,7 @@ entries:
   - mechanic/critical-damage
   - weapon/broken-luck
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/counterattack-armor
   name: How does Mirror's Grace counterattack?
   kind: mechanic
@@ -298,14 +298,14 @@ entries:
   - mechanic/accuracy-evasion
   - mechanic/crit-charge
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/crit-chain
   name: How does Crit Chain work?
   kind: mechanic
   category: Combat
   description: Crit Chain is a Keystone boon that gives a 75% chance of an extra attack after a critical
-    hit. Extra attacks can trigger more attacks. A miss can end the chain; a universal in-game cap has
-    not been established.
+    hit. Extra attacks can trigger more attacks. A miss can end the chain; the base card lists a limit
+    of three.
   scope: The 75% is the chance after an eligible crit, not the chance per attempted swing.
   table: null
   canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
@@ -321,7 +321,7 @@ entries:
   - mechanic/critical-damage
   - mechanic/damage-boons
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/crit-charge
   name: How does Crit Charge work on Edged Iron Plate?
   kind: mechanic
@@ -344,7 +344,7 @@ entries:
   - mechanic/weapon-classes
   - term/attrition
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/crit-lotto
   name: What does Crit Lotto do on Gambler's Notch?
   kind: mechanic
@@ -383,7 +383,7 @@ entries:
   - mechanic/critical-damage
   - weapon/gamblers-notch
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/critical-damage
   name: How does critical damage work?
   kind: mechanic
@@ -430,7 +430,7 @@ entries:
   - trait/flowing-edge
   - trait/quick-recovery
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/damage-boons
   name: Which boons give the most damage?
   kind: mechanic
@@ -486,7 +486,7 @@ entries:
   - mechanic/relentless-mark
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/deep-and-deep-plus
   name: How do you unlock Deep+ and use Echoes?
   kind: mechanic
@@ -522,7 +522,7 @@ entries:
   - mechanic/gear-tier-affixes
   - term/echo
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/elite-plus
   name: Which enemies count as Elite+?
   kind: mechanic
@@ -563,7 +563,7 @@ entries:
   - mechanic/damage-boons
   - mechanic/enemy-hp-scaling
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/endless-dungeon
   name: When can you safely leave Endless Dungeon?
   kind: mechanic
@@ -597,7 +597,7 @@ entries:
   - mechanic/deep-and-deep-plus
   - mechanic/extraction
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/enemy-hp-scaling
   name: Does Stalwart reveal how enemy HP scales?
   kind: mechanic
@@ -640,7 +640,7 @@ entries:
   - mechanic/deep-and-deep-plus
   - mechanic/elite-plus
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/extraction
   name: How does extraction work in a normal dungeon?
   kind: mechanic
@@ -697,7 +697,7 @@ entries:
   - stage/6-3b
   - stage/6-4
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/gear-recovery
   name: Which lost gear can you recover at the Cathedral?
   kind: mechanic
@@ -730,7 +730,7 @@ entries:
   - mechanic/deep-and-deep-plus
   - mechanic/extraction
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/gear-tier-affixes
   name: What's the difference between gear tier, rarity and stars?
   kind: mechanic
@@ -751,7 +751,7 @@ entries:
   related_entity_ids:
   - mechanic/deep-and-deep-plus
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/golden-hunger
   name: How does Golden Hunger turn Gold into damage?
   kind: mechanic
@@ -786,7 +786,7 @@ entries:
   - mechanic/weapon-damage
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/ice-vortex
   name: How do Ice Vortex, Freeze and Break interact?
   kind: mechanic
@@ -811,7 +811,7 @@ entries:
   - mechanic/vampire-lord-healing
   - term/break
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/relentless-mark
   name: Does Relentless Mark stack per dagger strike?
   kind: mechanic
@@ -859,7 +859,7 @@ entries:
   - stage/1-5
   - stage/2-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/ring-activation
   name: What determines when Ring skills activate?
   kind: mechanic
@@ -884,7 +884,7 @@ entries:
   - mechanic/ice-vortex
   - stage/2-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/stat-reset
   name: How much does a Stat Reset cost?
   kind: mechanic
@@ -920,7 +920,7 @@ entries:
   related_entity_ids:
   - mechanic/beginner-stats
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/vampire-lord-healing
   name: How do you deal with Vampire Lord's healing?
   kind: mechanic
@@ -960,7 +960,7 @@ entries:
   - mechanic/ice-vortex
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/vital-drain-breath-of-life
   name: 'Vital Drain or Breath of Life: which heals more?'
   kind: mechanic
@@ -983,7 +983,7 @@ entries:
   - boon/vital-drain
   - mechanic/accuracy-evasion
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/weapon-classes
   name: How do the four weapon classes attack?
   kind: mechanic
@@ -1029,7 +1029,7 @@ entries:
   - trait/flowing-edge
   - trait/quick-recovery
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: mechanic/weapon-damage
   name: What does Estimated Weapon Damage include?
   kind: mechanic
@@ -1049,7 +1049,6 @@ entries:
     upstream_class: codex_explanation
   related_entity_ids:
   - boon/destructive-instinct
-  - formula/crit-chain-finite-cap
   - formula/dagger-weapon-atk
   - mechanic/beginner-stats
   - mechanic/critical-damage

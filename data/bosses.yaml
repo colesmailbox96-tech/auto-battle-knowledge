@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/cosmic-void
   name: Cosmic Void
   kind: boss
@@ -72,7 +72,7 @@ entries:
   related_entity_ids:
   - stage/6-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/goblin-king
   name: Goblin King
   kind: boss
@@ -189,7 +189,7 @@ entries:
   - stage/boss-run
   - stage/zone-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/ice-fiend
   name: Ice Fiend
   kind: boss
@@ -252,7 +252,7 @@ entries:
   related_entity_ids:
   - stage/4-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/orc-chieftain
   name: Orc Chieftain
   kind: boss
@@ -387,7 +387,7 @@ entries:
   - stage/boss-run
   - stage/zone-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/red-dragon
   name: Red Dragon
   kind: boss
@@ -450,7 +450,7 @@ entries:
   related_entity_ids:
   - stage/5-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: enemy/vampire-lord
   name: Vampire Lord
   kind: boss

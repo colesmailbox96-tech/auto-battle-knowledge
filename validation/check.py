@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate public evidence, relation closure, publication privacy, and formulas."""
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -34,7 +35,7 @@ def run():
         assert set(e["related_entity_ids"])<=ids and e["id"] not in e["related_entity_ids"]
         assert safe_cite(e["canonical_url"]), e["canonical_url"]
         assert e["game_version"]==data["game_version"] and e["last_verified"]==data["last_verified"]
-        if e["kind"] in ("weapon","armor","ring","boon","trait"):
+        if e["kind"] in ("weapon","armor","ring","boon","curse","trait"):
             assert "icon" not in e and e["variants"], e["id"]
             for variant in e["variants"]:
                 assert "effect" not in variant and safe_cite(variant["canonical_url"])
@@ -79,10 +80,19 @@ def run():
     for folder in ("exports","data","research"):
         for file in (ROOT/folder).rglob("*"):
             if file.is_file():
-                assert file.suffix in (".json",".jsonld",".yaml",".md",".csv"),file
+                assert file.suffix in (".json",".jsonld",".yaml",".md",".csv") or file.relative_to(ROOT).as_posix() in {"exports/player-guide/verify.py", "exports/build-guides/verify.py"},file
                 assert not secret.search(file.read_text()),file
     manifest=json.loads((ROOT/"exports/manifest.json").read_text())
     assert manifest["sources"]==data["sources"]
+    final=json.loads((ROOT/"exports/codex-manifest.json").read_bytes())
+    for name,info in final["files"].items():
+        source=(ROOT/info["mirror"]).resolve()
+        assert source.is_relative_to(ROOT/"exports"), name
+        raw=source.read_bytes()
+        assert len(raw)==info["bytes"] and hashlib.sha256(raw).hexdigest()==info["sha256"],name
+        if args.source_dir:
+            assert (args.source_dir/name).read_bytes()==raw,name
+    assert len(final["files"])==17
     if args.source_dir or args.check_live:
         snapshots, addresses=load_snapshots(args.source_dir)
         assert make(snapshots,addresses)==data,"canonical data changed; regenerate this release before publishing"

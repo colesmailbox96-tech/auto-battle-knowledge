@@ -13,12 +13,13 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "https://auto-battle-codex.beautifulend535.chatgpt.site"
 INPUTS = ("catalog.json", "bestiary.json", "mechanics.json", "knowledge.json")
-SUPPLEMENTS = ("campaign.json", "build-guides.json", "bestiary-templates.json")
+SUPPLEMENTS = ("campaign.json", "build-guides.json", "bestiary-templates.json",
+               "equipment-tiers.json", "boons-index.json", "traits-reference.json")
 EVIDENCE = {
     "developer_documented", "direct_observation", "experimental_support",
     "mathematical_inference", "unverified_hypothesis",
 }
-KINDS = {"weapon": "weapons", "armor": "armor", "ring": "rings", "boon": "boons",
+KINDS = {"weapon": "weapons", "armor": "armor", "ring": "rings", "boon": "boons", "curse": "curses",
          "trait": "traits", "monster": "monsters", "summon": "monsters", "boss": "bosses",
          "stage": "stages", "mechanic": "mechanics", "formula": "formulas",
          "synergy": "synergies", "build": "builds", "terminology": "terminology"}
@@ -31,7 +32,7 @@ ENEMY_EVIDENCE = {"observed": "direct_observation", "estimated": "mathematical_i
                   "roster": "developer_documented", "unverified": "unverified_hypothesis"}
 
 def json_dump(obj):
-    return json.dumps(obj, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
+    return json.dumps(obj, ensure_ascii=False, separators=(",",":"), allow_nan=False) + "\n"
 
 def safe_cite(url):
     parsed = urlsplit(url)
@@ -114,8 +115,7 @@ def make(snap, manifest):
                 "listed_stats": roll.get("stats"),
                 "canonical_url": roll["citation_url"],
             }
-            # Text of individual game tooltips is not redistributed. The game fact annotations
-            # above are original summaries, with the specific Codex roll as source of detail.
+            # Preserve observed card fields separately from the effect index.
             variants.append(r)
         push({
             "id": e["id"], "name": e["name"], "kind": e["kind"], "category": e["category"],
@@ -125,13 +125,55 @@ def make(snap, manifest):
                 None, e["citation_url"], "Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative; no unqualified effect inference is made.",
                 "catalog_snapshot"),
         })
+    # Join by permanent page, preserving the original card IDs even for same-name variants.
+    tiers, effects, traits = (snap[k] for k in SUPPLEMENTS[3:])
+    assert all(x['game_version'] in version for x in (tiers,effects,traits))
+    by_url = {e['canonical_url']: e for e in out.values() if e['kind'] in ('weapon','armor','ring','boon','trait')}
+    def register(u, key, kind, name, category, scope):
+        if u not in by_url:
+            push(dict(id=key, kind=kind, name=name, category=category, canonical_url=u, aliases=aliases(name),
+                      variants=[], evidence=fact(None,u,scope,'published_reference')))
+            by_url[u] = out[key]
+        assert by_url[u]['kind']==kind
+        return by_url[u]
+    for t in tiers['entries']:
+        url=t['canonical_url']
+        row=register(url,url.split('/entries/')[1],t['kind'],t['name'],t.get('weapon_class',t['kind'].title()),
+                     'Base tiers and eligibility only. A tier does not guarantee a drop or a roll.')
+        row.setdefault('templates',[]).append(fields(t,'id','rarity','effect_name','natural_drop_pool','unlock_clear_count'))
+        if not row['variants']:
+            row['variants']=[dict(id=t['id'],rarity=t['rarity'],canonical_url=url+'#tier-stats',source='tier table')]
+    for e in effects['entries']:
+        url=e['canonical_url']
+        row=register(url,url.split('/entries/')[1],e['kind'],e['name'],e['category'],
+                     'Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.')
+        row.update(fields(e,'rarity','category','can_stack','passive','resonance'))
+        row['effect_id']=e['id']
+        row['description']=e['effect']
+        if not row['variants']:
+            row['variants']=[dict(id=e['id'],rarity=e['rarity'],canonical_url=url+'#roll-effect-1',source='effect index')]
+    by_name={}
+    for t in traits['entries']:
+        url=t['url']
+        row=register(url,t['id'],'trait',t['name'],t['tree'],'Named trait. Costs refer to individual ranks. Missing values are unknown.')
+        row.update(fields(t,'tree','rank_costs','total_cost','effect_scope'))
+        row['description']=t['effect']
+        if not row['variants']:
+            row['variants']=[dict(id=t['id'],canonical_url=url,source='trait tree')]
+        by_name[t['name']]=row['id']
+    for t in traits['entries']:
+        for parent in t['incoming'] or ():
+            if parent:
+                all_edges.append(dict(subject=by_name[parent],object=by_name[t['name']],predicate='related_reference',
+                                      evidence=fact(None,t['url'],'Incoming tree connection. A branch may have additional requirements.','trait_tree')))
+
     for st in best["stages"]:
         keyed = "stage/" + st["id"]
         stage_scope = "Zone roster, stage or mode identifier; not a claim about all floors."
         push({"id": keyed, "name": st["label"], "kind": "stage", "category": st["group"],
               "aliases": [st["id"]], "canonical_url": st["browse_url"],
               "evidence": fact(None, st["browse_url"], stage_scope, "stage_index")})
-    campaign, guides, templates = (snap[name] for name in SUPPLEMENTS)
+    campaign, guides, templates = (snap[name] for name in SUPPLEMENTS[:3])
     assert all(source["game_version"] in version for source in (campaign, guides, templates)), "Supplement game versions must match"
     routes = {st["id"]:st for st in campaign["stages"]}
     assert len(routes) == len(campaign["stages"])
@@ -333,7 +375,7 @@ def export(ds,root=ROOT):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--source-dir",type=Path,help="Read the seven matching canonically generated JSON inputs locally.")
+    p.add_argument("--source-dir",type=Path,help="Read the ten matching canonically generated JSON inputs locally.")
     p.add_argument("--output",type=Path,default=ROOT)
     args=p.parse_args()
     snap,m=load_snapshots(args.source_dir)

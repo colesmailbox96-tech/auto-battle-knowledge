@@ -1,18 +1,1300 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: trait/6012
+  kind: trait
+  name: Fixed Gaze
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/fixed-gaze-6012
+  aliases: []
+  variants:
+  - id: trait/6012
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/fixed-gaze-6012
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/fixed-gaze-6012
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: qualitative
+  description: Each Sword Path stack increases Longsword damage to your primary target.
+  related_entity_ids:
+  - trait/6013
+  - trait/sword-path
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6013
+  kind: trait
+  name: Calculated Opening
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/calculated-opening-6013
+  aliases: []
+  variants:
+  - id: trait/6013
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/calculated-opening-6013
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/calculated-opening-6013
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: qualitative
+  description: Once the Sword Path target hits you, your next Longsword attack against the primary target
+    ignores some Defense.
+  related_entity_ids:
+  - trait/6012
+  - trait/6016
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6015
+  kind: trait
+  name: Guarding Breath
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/guarding-breath-6015
+  aliases: []
+  variants:
+  - id: trait/6015
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/guarding-breath-6015
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/guarding-breath-6015
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: qualitative
+  description: After you attack with a Longsword, the next direct hit deals less damage to you.
+  related_entity_ids:
+  - trait/6017
+  - trait/offensive-breath
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6016
+  kind: trait
+  name: Duel Challenge
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/duel-challenge-6016
+  aliases: []
+  variants:
+  - id: trait/6016
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/duel-challenge-6016
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/duel-challenge-6016
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: qualitative
+  description: You mark the highest threat in sight for a duel and swap places with enemies on the way
+    to it. Other enemies deal less direct damage to you.
+  related_entity_ids:
+  - trait/6013
+  - trait/6018
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6017
+  kind: trait
+  name: Form Shift
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/form-shift-6017
+  aliases: []
+  variants:
+  - id: trait/6017
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/form-shift-6017
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/form-shift-6017
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: qualitative
+  description: Landing a primary hit puts you in Guard. Guard reduces the next direct hit and switches
+    you to Offense. In Offense, your primary attack deals more damage and a hit returns you to Guard.
+  related_entity_ids:
+  - trait/6015
+  - trait/6018
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6018
+  kind: trait
+  name: Longsword Mastery
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/longsword-mastery-6018
+  aliases: []
+  variants:
+  - id: trait/6018
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/longsword-mastery-6018
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/longsword-mastery-6018
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 5000
+  total_cost: 5000
+  effect_scope: qualitative
+  description: Switch freely between Initiative, Riposte and Finisher.
+  related_entity_ids:
+  - trait/6016
+  - trait/6017
+  - trait/6019
+  - trait/6020
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6019
+  kind: trait
+  name: Perfect Riposte
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/perfect-riposte-6019
+  aliases: []
+  variants:
+  - id: trait/6019
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/perfect-riposte-6019
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/perfect-riposte-6019
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: qualitative
+  description: When a melee attack lands, you take less damage and counter with a share of your Weapon
+    Damage. The cooldown lasts four turns.
+  related_entity_ids:
+  - trait/6018
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6020
+  kind: trait
+  name: Flowing Forms
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/flowing-forms-6020
+  aliases: []
+  variants:
+  - id: trait/6020
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/flowing-forms-6020
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/flowing-forms-6020
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Longsword
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: qualitative
+  description: Open Form improves accuracy. Guard Form stores the damage it prevents from the next direct
+    hit. Flash Slash sends a three-tile wave that adds that amount to a share of the primary hit.
+  related_entity_ids:
+  - trait/6018
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6021
+  kind: trait
+  name: Steady Center
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/steady-center-6021
+  aliases: []
+  variants:
+  - id: trait/6021
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/steady-center-6021
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/steady-center-6021
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 500
+  total_cost: 500
+  effect_scope: qualitative
+  description: Damage at least two enemies with an Axe to resist direct damage and become immune to knockback
+    until your next move.
+  related_entity_ids:
+  - trait/6022
+  - trait/6024
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6022
+  kind: trait
+  name: Crowd Sense
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/crowd-sense-6022
+  aliases: []
+  variants:
+  - id: trait/6022
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/crowd-sense-6022
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/crowd-sense-6022
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: qualitative
+  description: When Sweep hits at least two enemies, its damage scales with the number of targets, up
+    to four.
+  related_entity_ids:
+  - trait/6021
+  - trait/6023
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6023
+  kind: trait
+  name: Axis of Rotation
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axis-of-rotation-6023
+  aliases: []
+  variants:
+  - id: trait/6023
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axis-of-rotation-6023
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axis-of-rotation-6023
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: qualitative
+  description: Damage three or more enemies to reduce direct damage and forced movement until your next
+    Axe attack.
+  related_entity_ids:
+  - trait/6022
+  - trait/6026
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6024
+  kind: trait
+  name: Chieftain Sense
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-sense-6024
+  aliases: []
+  variants:
+  - id: trait/6024
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-sense-6024
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-sense-6024
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: qualitative
+  description: Deal more damage when your primary target is Elite+ or the highest threat in sight.
+  related_entity_ids:
+  - trait/6021
+  - trait/6025
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6025
+  kind: trait
+  name: Impact Stockpile
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/impact-stockpile-6025
+  aliases: []
+  variants:
+  - id: trait/6025
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/impact-stockpile-6025
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/impact-stockpile-6025
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: qualitative
+  description: Each secondary target you damage grants one Impact, up to three. The next Axe attack spends
+    all Impact to boost damage to the primary target.
+  related_entity_ids:
+  - trait/6024
+  - trait/6027
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6026
+  kind: trait
+  name: Driving Circle
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/driving-circle-6026
+  aliases: []
+  variants:
+  - id: trait/6026
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/driving-circle-6026
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/driving-circle-6026
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: qualitative
+  description: When an Axe hits at least three enemies, it can reach extra targets exactly two tiles from
+    you and adjacent to one of the original targets.
+  related_entity_ids:
+  - trait/6023
+  - trait/6028
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6027
+  kind: trait
+  name: Chieftain Pressure
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-pressure-6027
+  aliases: []
+  variants:
+  - id: trait/6027
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-pressure-6027
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-pressure-6027
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: qualitative
+  description: Prioritize the highest threat. Hitting a secondary target grants one Impact. At maximum
+    Impact, the next two Axe attacks ignore part of the primary target’s Defense.
+  related_entity_ids:
+  - trait/6025
+  - trait/6028
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6028
+  kind: trait
+  name: Axe Mastery
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axe-mastery-6028
+  aliases: []
+  variants:
+  - id: trait/6028
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axe-mastery-6028
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axe-mastery-6028
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 5000
+  total_cost: 5000
+  effect_scope: qualitative
+  description: Switch freely between Density, Chieftain and Retreat.
+  related_entity_ids:
+  - trait/6026
+  - trait/6027
+  - trait/6029
+  - trait/6030
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6029
+  kind: trait
+  name: Storm Spin
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/storm-spin-6029
+  aliases: []
+  variants:
+  - id: trait/6029
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/storm-spin-6029
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/storm-spin-6029
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: qualitative
+  description: Damage at least three enemies with an Axe to deal an extra portion of each hit to its target.
+  related_entity_ids:
+  - trait/6028
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6030
+  kind: trait
+  name: Eye of the Storm
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/eye-of-the-storm-6030
+  aliases: []
+  variants:
+  - id: trait/6030
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/eye-of-the-storm-6030
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/eye-of-the-storm-6030
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Axe
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: qualitative
+  description: Sweep uses separate damage modifiers for the primary and secondary targets. Hitting enough
+    enemies or reaching maximum Impact reduces the next direct hit from the primary target.
+  related_entity_ids:
+  - trait/6028
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6031
+  kind: trait
+  name: Weight's Trace
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weight-s-trace-6031
+  aliases: []
+  variants:
+  - id: trait/6031
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weight-s-trace-6031
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weight-s-trace-6031
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 500
+  total_cost: 500
+  effect_scope: qualitative
+  description: Missing the primary target grants one Resolve, up to two. Each stack adds Greatsword Accuracy.
+    A hit spends all stacks.
+  related_entity_ids:
+  - trait/6032
+  - trait/6034
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6032
+  kind: trait
+  name: Weighted Blow
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weighted-blow-6032
+  aliases: []
+  variants:
+  - id: trait/6032
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weighted-blow-6032
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weighted-blow-6032
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: qualitative
+  description: Deal 15% of a primary target’s Max HP in damage, or 5% against a boss, to inflict Fissure
+    for two attacks. Greatswords deal more damage to Fissured targets.
+  related_entity_ids:
+  - trait/6031
+  - trait/6033
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6033
+  kind: trait
+  name: Foreseen Fissure
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/foreseen-fissure-6033
+  aliases: []
+  variants:
+  - id: trait/6033
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/foreseen-fissure-6033
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/foreseen-fissure-6033
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: qualitative
+  description: Greatsword attacks ignore extra Defense on Fissured targets. A crit extends Fissure by
+    one attack, up to three.
+  related_entity_ids:
+  - trait/6032
+  - trait/6036
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6034
+  kind: trait
+  name: Hold Target
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/hold-target-6034
+  aliases: []
+  variants:
+  - id: trait/6034
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/hold-target-6034
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/hold-target-6034
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: qualitative
+  description: While you have Resolve, prioritize the last primary target you missed. Each stack boosts
+    Greatsword damage.
+  related_entity_ids:
+  - trait/6031
+  - trait/6035
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6035
+  kind: trait
+  name: Trace of a Miss
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/trace-of-a-miss-6035
+  aliases: []
+  variants:
+  - id: trait/6035
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/trace-of-a-miss-6035
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/trace-of-a-miss-6035
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: qualitative
+  description: Each point of Resolve adds Crit Chance to Greatsword attacks.
+  related_entity_ids:
+  - trait/6034
+  - trait/6037
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6036
+  kind: trait
+  name: Overwhelm
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/overwhelm-6036
+  aliases: []
+  variants:
+  - id: trait/6036
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/overwhelm-6036
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/overwhelm-6036
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: qualitative
+  description: A crit or damage equal to 15% of the primary target’s Max HP inflicts Shatter for two attacks.
+    Shatter grants Defense penetration and more Boss Stagger damage. The cooldown lasts four Greatsword
+    attacks.
+  related_entity_ids:
+  - trait/6033
+  - trait/6038
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6037
+  kind: trait
+  name: Unbroken Resolve
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/unbroken-resolve-6037
+  aliases: []
+  variants:
+  - id: trait/6037
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/unbroken-resolve-6037
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/unbroken-resolve-6037
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: qualitative
+  description: Raise the Resolve limit to three. Each stack increases Greatsword damage and Accuracy.
+  related_entity_ids:
+  - trait/6035
+  - trait/6038
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6038
+  kind: trait
+  name: Greatsword Mastery
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/greatsword-mastery-6038
+  aliases: []
+  variants:
+  - id: trait/6038
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/greatsword-mastery-6038
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/greatsword-mastery-6038
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 5000
+  total_cost: 5000
+  effect_scope: qualitative
+  description: Switch freely between Giant, Sunder and Resolve.
+  related_entity_ids:
+  - trait/6036
+  - trait/6037
+  - trait/6039
+  - trait/6040
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6039
+  kind: trait
+  name: Split the Earth
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/split-the-earth-6039
+  aliases: []
+  variants:
+  - id: trait/6039
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/split-the-earth-6039
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/split-the-earth-6039
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: qualitative
+  description: Land a primary Greatsword hit to deal a share of its actual damage to enemies in the three
+    tiles behind the target.
+  related_entity_ids:
+  - trait/6038
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6040
+  kind: trait
+  name: Wayward Meteor
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/wayward-meteor-6040
+  aliases: []
+  variants:
+  - id: trait/6040
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/wayward-meteor-6040
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/wayward-meteor-6040
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Greatsword
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: qualitative
+  description: If a Greatsword misses the primary target, the target and enemies within one tile of it
+    still take a share of Weapon Damage.
+  related_entity_ids:
+  - trait/6038
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6046
+  kind: trait
+  name: Safe Step
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/safe-step-6046
+  aliases: []
+  variants:
+  - id: trait/6046
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/safe-step-6046
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/safe-step-6046
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 250
+  - 400
+  - 600
+  total_cost: 1250
+  effect_scope: qualitative
+  description: Reduce damage from spikes, lava, the Void and curses.
+  related_entity_ids:
+  - trait/6047
+  - trait/expedition-instinct
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6047
+  kind: trait
+  name: Balance
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/balance-6047
+  aliases: []
+  variants:
+  - id: trait/6047
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/balance-6047
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/balance-6047
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 500
+  - 750
+  - 1100
+  total_cost: 2350
+  effect_scope: qualitative
+  description: When a swamp slows you or you slide on ice, immediately strike an enemy in range for a
+    share of a normal weapon hit.
+  related_entity_ids:
+  - trait/6046
+  - trait/6048
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6048
+  kind: trait
+  name: Danger Sense
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/danger-sense-6048
+  aliases: []
+  variants:
+  - id: trait/6048
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/danger-sense-6048
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/danger-sense-6048
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 900
+  - 1400
+  - 2100
+  total_cost: 4400
+  effect_scope: qualitative
+  description: Once per floor, reduce the first damaging or movement-impairing terrain effect you encounter.
+  related_entity_ids:
+  - trait/6047
+  - trait/6052
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6051
+  kind: trait
+  name: Field Maintenance
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/field-maintenance-6051
+  aliases: []
+  variants:
+  - id: trait/6051
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/field-maintenance-6051
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/field-maintenance-6051
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 900
+  - 1400
+  - 2100
+  total_cost: 4400
+  effect_scope: qualitative
+  description: Opening a normal chest restores a share of both Max HP and Max MP.
+  related_entity_ids:
+  - trait/6053
+  - trait/waste-not
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6052
+  kind: trait
+  name: Veteran Guide
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/veteran-guide-6052
+  aliases: []
+  variants:
+  - id: trait/6052
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/veteran-guide-6052
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/veteran-guide-6052
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 3500
+  total_cost: 3500
+  effect_scope: qualitative
+  description: Reduce damage and movement penalties from hazardous terrain.
+  related_entity_ids:
+  - trait/6048
+  - trait/6054
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6053
+  kind: trait
+  name: Traveler's Pack
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/traveler-s-pack-6053
+  aliases: []
+  variants:
+  - id: trait/6053
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/traveler-s-pack-6053
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/traveler-s-pack-6053
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 3500
+  total_cost: 3500
+  effect_scope: qualitative
+  description: The Food Barrier has a cap based on Max HP. Normal chests restore a share of Max HP and
+    Max MP.
+  related_entity_ids:
+  - trait/6051
+  - trait/6054
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6054
+  kind: trait
+  name: Prepared Expedition
+  category: Expedition
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/prepared-expedition-6054
+  aliases: []
+  variants:
+  - id: trait/6054
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/prepared-expedition-6054
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/prepared-expedition-6054
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Expedition
+  rank_costs:
+  - 7000
+  total_cost: 7000
+  effect_scope: qualitative
+  description: After you trigger hazardous terrain, your next move gains Move Points and ignores hazardous
+    terrain.
+  related_entity_ids:
+  - trait/6052
+  - trait/6053
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6056
+  kind: trait
+  name: Hardy Body
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/hardy-body-6056
+  aliases: []
+  variants:
+  - id: trait/6056
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/hardy-body-6056
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/hardy-body-6056
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 250
+  - 400
+  - 600
+  total_cost: 1250
+  effect_scope: qualitative
+  description: Increase Max HP.
+  related_entity_ids:
+  - trait/6057
+  - trait/crisis-sense
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6057
+  kind: trait
+  name: Wound Care
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/wound-care-6057
+  aliases: []
+  variants:
+  - id: trait/6057
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/wound-care-6057
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/wound-care-6057
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 500
+  - 750
+  - 1100
+  total_cost: 2350
+  effect_scope: qualitative
+  description: Increase all HP recovery.
+  related_entity_ids:
+  - trait/6056
+  - trait/6058
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6058
+  kind: trait
+  name: Crisis Guard
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/crisis-guard-6058
+  aliases: []
+  variants:
+  - id: trait/6058
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/crisis-guard-6058
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/crisis-guard-6058
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 900
+  - 1400
+  - 2100
+  total_cost: 4400
+  effect_scope: qualitative
+  description: At low HP, instant healing also grants a Barrier. Its size depends on the heal and is capped
+    by Max HP.
+  related_entity_ids:
+  - trait/6057
+  - trait/6062
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6060
+  kind: trait
+  name: Withstand Pressure
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/withstand-pressure-6060
+  aliases: []
+  variants:
+  - id: trait/6060
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/withstand-pressure-6060
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/withstand-pressure-6060
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 500
+  - 750
+  - 1100
+  total_cost: 2350
+  effect_scope: qualitative
+  description: Reduce direct damage from Elite+ enemies.
+  related_entity_ids:
+  - trait/6061
+  - trait/elite-recognition
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6061
+  kind: trait
+  name: Accurate Response
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/accurate-response-6061
+  aliases: []
+  variants:
+  - id: trait/6061
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/accurate-response-6061
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/accurate-response-6061
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 900
+  - 1400
+  - 2100
+  total_cost: 4400
+  effect_scope: qualitative
+  description: Gain Accuracy against Elite+ enemies.
+  related_entity_ids:
+  - trait/6060
+  - trait/6063
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6062
+  kind: trait
+  name: Second Wind
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/second-wind-6062
+  aliases: []
+  variants:
+  - id: trait/6062
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/second-wind-6062
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/second-wind-6062
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 3500
+  total_cost: 3500
+  effect_scope: qualitative
+  description: Once per floor, dropping to 30% HP or less restores a share of Max HP and removes status
+    effects.
+  related_entity_ids:
+  - trait/6058
+  - trait/6064
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6063
+  kind: trait
+  name: Elite+ Hunter
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/elite-hunter-6063
+  aliases: []
+  variants:
+  - id: trait/6063
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/elite-hunter-6063
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/elite-hunter-6063
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 3500
+  total_cost: 3500
+  effect_scope: qualitative
+  description: Prioritize visible Elite+ enemies even if reaching them takes a longer route. Weapon attacks
+    deal more damage to them.
+  related_entity_ids:
+  - trait/6061
+  - trait/6064
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6064
+  kind: trait
+  name: Adapt to Adversity
+  category: Survival
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/adapt-to-adversity-6064
+  aliases: []
+  variants:
+  - id: trait/6064
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/adapt-to-adversity-6064
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/adapt-to-adversity-6064
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Survival
+  rank_costs:
+  - 7000
+  total_cost: 7000
+  effect_scope: qualitative
+  description: The first time you fall to 50% HP or less on a floor, gain Weapon Damage, direct damage
+    reduction and improved HP recovery for the rest of that floor.
+  related_entity_ids:
+  - trait/6062
+  - trait/6063
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6072
+  kind: trait
+  name: Undying Flame
+  category: Frenzy
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/frenzy/undying-flame-6072
+  aliases: []
+  variants:
+  - id: trait/6072
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/frenzy/undying-flame-6072
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/frenzy/undying-flame-6072
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Frenzy
+  rank_costs:
+  - 5000
+  total_cost: 5000
+  effect_scope: unknown
+  description: null
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6077
+  kind: trait
+  name: Chain Leap
+  category: Frenzy
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/frenzy/chain-leap-6077
+  aliases: []
+  variants:
+  - id: trait/6077
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/frenzy/chain-leap-6077
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/frenzy/chain-leap-6077
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Frenzy
+  rank_costs:
+  - 5000
+  total_cost: 5000
+  effect_scope: unknown
+  description: null
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6082
+  kind: trait
+  name: Maul
+  category: Wolf
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/wolf/maul-6082
+  aliases: []
+  variants:
+  - id: trait/6082
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/wolf/maul-6082
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/wolf/maul-6082
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Wolf
+  rank_costs:
+  - 2350
+  total_cost: 2350
+  effect_scope: unknown
+  description: null
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: trait/6083
+  kind: trait
+  name: Takedown
+  category: Wolf
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/wolf/takedown-6083
+  aliases: []
+  variants:
+  - id: trait/6083
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/wolf/takedown-6083
+    source: trait tree
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/wolf/takedown-6083
+    scope: Named trait. Costs refer to individual ranks. Missing values are unknown.
+    upstream_class: published_reference
+  tree: Wolf
+  rank_costs:
+  - 2350
+  total_cost: 2350
+  effect_scope: unknown
+  description: null
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: trait/blade-chain
   name: Blade Chain
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: If there is a killable enemy within 1 tile of the first target, prioritize it for the second
+    attack.
   base_stats: null
   variants:
   - id: effect-1
@@ -30,15 +1312,22 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/dagger-mastery
+  - trait/flowing-edge
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/crisis-sense
   name: Crisis Sense
   kind: trait
   category: Always Active
   aliases: []
-  description: null
+  description: Direct Damage Taken −5% while at 50% HP or below.
   base_stats: null
   variants:
   - id: effect-1
@@ -56,15 +1345,22 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Survival
+  rank_costs:
+  - 400
+  total_cost: 400
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/6056
+  - trait/elite-recognition
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/dagger-mastery
   name: Dagger Mastery
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: Freely switch between Chase, Dismantle, and Survival.
   base_stats: null
   variants:
   - id: effect-1
@@ -82,15 +1378,24 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 5000
+  total_cost: 5000
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/blade-chain
+  - trait/opening-lock
+  - trait/shadow-double
+  - trait/single-opening
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/elite-recognition
   name: Elite+ Recognition
   kind: trait
   category: Always Active
   aliases: []
-  description: null
+  description: Weapon Damage dealt to Elite+ enemies +20%.
   base_stats: null
   variants:
   - id: effect-1
@@ -108,15 +1413,24 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Survival
+  rank_costs:
+  - 250
+  - 400
+  - 600
+  total_cost: 1250
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/6060
+  - trait/crisis-sense
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/expedition-instinct
   name: Expedition Instinct
   kind: trait
   category: Always Active
   aliases: []
-  description: null
+  description: Base Sight +1.
   base_stats: null
   variants:
   - id: effect-1
@@ -134,16 +1448,23 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Expedition
+  rank_costs:
+  - 400
+  total_cost: 400
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/6046
+  - trait/strong-stomach
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/flowing-edge
   name: Flowing Edge
   kind: trait
   category: Dagger
   aliases: []
-  description: If the first Dagger strike lands, the second gains +10 Accuracy at Rank 2, or +15 at Rank
-    3.
+  description: If the first Dagger attack hits, the second attack gains Accuracy +10 at Rank 2 or +15
+    at Rank 3.
   base_stats: null
   variants:
   - id: effect-1
@@ -159,17 +1480,27 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge
     scope: Listed roll and in-game scope apply; see the cited entry.
+  tree: Dagger
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: listed card
   related_entity_ids:
   - mechanic/critical-damage
   - mechanic/weapon-classes
+  - trait/blade-chain
+  - trait/quick-recovery
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/offensive-breath
   name: Offensive Breath
   kind: trait
   category: Longsword
   aliases: []
-  description: null
+  description: After a hit on the primary target, the next Longsword attack deals +3% damage to its primary
+    target.
   base_stats: null
   variants:
   - id: effect-1
@@ -187,15 +1518,25 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Longsword
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/6015
+  - trait/sword-path
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/opening-lock
   name: Opening Lock
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: When the second attack targets the enemy hit by the first, it gains Crit Chance +20 and
+    ignores 20% Defense.
   base_stats: null
   variants:
   - id: effect-1
@@ -213,15 +1554,22 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 3000
+  total_cost: 3000
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/dagger-mastery
+  - trait/pinpoint-aim
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/pinpoint-aim
   name: Pinpoint Aim
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: When the second Dagger attack targets the enemy hit by the first, it ignores 4% Defense.
   base_stats: null
   variants:
   - id: effect-1
@@ -239,15 +1587,25 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 600
+  - 900
+  - 1300
+  total_cost: 2800
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/opening-lock
+  - trait/read-the-wobble
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/polar-edge
   name: Polar Edge
   kind: trait
   category: Dagger / Greatsword
   aliases: []
-  description: null
+  description: When a Greatsword or Dagger attack does not Crit, or its primary-target attack misses,
+    gain 1 Opening, up to 2. Crit Chance +10 per Opening. Consume all Openings on Crit.
   base_stats: null
   variants:
   - id: effect-1
@@ -265,15 +1623,20 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  tree: null
+  rank_costs: null
+  total_cost: null
+  effect_scope: listed card
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/quick-hands
   name: Quick Hands
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: 'If the first Dagger attack kills, perform an Extra Attack against the adjacent enemy with
+    the lowest HP. Extra Attack Damage vs. a normal 2-hit attack: ×1.'
   base_stats: null
   variants:
   - id: effect-1
@@ -291,15 +1654,22 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 500
+  total_cost: 500
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/quick-recovery
+  - trait/read-the-wobble
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/quick-recovery
   name: Quick Recovery
   kind: trait
   category: Dagger
   aliases: []
-  description: Rank 3 adds +12% damage to the second Dagger strike.
+  description: Second Dagger attack Damage +12%.
   base_stats: null
   variants:
   - id: effect-1
@@ -315,17 +1685,26 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery
     scope: Listed roll and in-game scope apply; see the cited entry.
+  tree: Dagger
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: listed card
   related_entity_ids:
   - mechanic/critical-damage
   - mechanic/weapon-classes
+  - trait/flowing-edge
+  - trait/quick-hands
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/read-the-wobble
   name: Read the Wobble
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: When a Dagger attack misses, the next Dagger attack gains Accuracy +6.
   base_stats: null
   variants:
   - id: effect-1
@@ -343,15 +1722,25 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 300
+  - 500
+  - 700
+  total_cost: 1500
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/pinpoint-aim
+  - trait/quick-hands
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/shadow-double
   name: Shadow Double
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: After 2 Dagger attacks, strike 1 other enemy near the primary target for 50% of the combined
+    power of 2 Dagger hits.
   base_stats: null
   variants:
   - id: effect-1
@@ -369,15 +1758,22 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/dagger-mastery
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/single-opening
   name: Single Opening
   kind: trait
   category: Dagger
   aliases: []
-  description: null
+  description: If there is no chain target, combine both attacks into one Precision Thrust. Combined Damage
+    +12.5%, Accuracy +15, Crit Damage +50%p.
   base_stats: null
   variants:
   - id: effect-1
@@ -395,15 +1791,21 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Dagger
+  rank_costs:
+  - 8000
+  total_cost: 8000
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/dagger-mastery
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/strong-stomach
   name: Strong Stomach
   kind: trait
   category: Always Active
   aliases: []
-  description: null
+  description: 'HP restored by Food: +10% at Rank 1 and +20% at Rank 2.'
   base_stats: null
   variants:
   - id: effect-1
@@ -421,15 +1823,25 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Expedition
+  rank_costs:
+  - 250
+  - 400
+  - 600
+  total_cost: 1250
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/expedition-instinct
+  - trait/waste-not
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/sword-path
   name: Sword Path
   kind: trait
   category: Longsword
   aliases: []
-  description: null
+  description: Consecutive attacks against the same primary target grant 1 Sword Path, up to 2. Changing
+    or killing the target resets the stacks. Each Sword Path adds +10 Accuracy rating.
   base_stats: null
   variants:
   - id: effect-1
@@ -447,15 +1859,22 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Longsword
+  rank_costs:
+  - 500
+  total_cost: 500
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/6012
+  - trait/offensive-breath
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: trait/waste-not
   name: Waste Not
   kind: trait
   category: Always Active
   aliases: []
-  description: null
+  description: Converts 20% of Food overhealing into a Barrier, up to 10% of Max HP.
   base_stats: null
   variants:
   - id: effect-1
@@ -473,4 +1892,13 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  tree: Expedition
+  rank_costs:
+  - 500
+  - 750
+  - 1100
+  total_cost: 2350
+  effect_scope: listed card
+  related_entity_ids:
+  - trait/6051
+  - trait/strong-stomach

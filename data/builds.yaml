@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build-guide/broken-luck-crit-chain
   kind: build
   name: Broken Luck and Crit Chain for landed crits
@@ -29,7 +29,30 @@ entries:
   - boon/crit-chain
   - weapon/broken-luck
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: build-guide/cosmic-void
+  kind: build
+  name: Cosmic Void build for 6-5
+  description: Use weapon penetration against the boss and multi-target swings for the adds.
+  scope: 6-5
+  category: Beat a boss
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+  aliases:
+  - Cosmic Void
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: 6-5
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/glacier-chain
+  - boon/spirit-of-steel
+  - boon/weak-point-analysis
+  - ring/heal-ring
+  - stage/6-5
+  - weapon/void-splitter
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: build-guide/first-clear
   kind: build
   name: Starter build for your first clear
@@ -53,7 +76,31 @@ entries:
   - stage/1-3b
   - weapon/plain-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: build-guide/goblin-king
+  kind: build
+  name: Goblin King build for 1-5
+  description: Clear the escorts before chasing the king. A basic Longsword is enough to test the weapon
+    clue.
+  scope: 1-5
+  category: Beat a boss
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+  aliases:
+  - Goblin King
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: 1-5
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/dreamweave
+  - boon/first-strike
+  - boon/trap-foresight
+  - ring/heal-ring
+  - stage/1-5
+  - weapon/steel-longsword
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: build-guide/golden-hunger-attrition
   kind: build
   name: Golden Hunger and Emperor Armor for long fights
@@ -78,7 +125,30 @@ entries:
   - mechanic/golden-hunger
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: build-guide/ice-fiend
+  kind: build
+  name: Ice Fiend build for 4-5
+  description: Bring an Axe to work through the Barrier. Save burst for the exposed target.
+  scope: 4-5
+  category: Beat a boss
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+  aliases:
+  - Ice Fiend
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: 4-5
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/glacier-chain
+  - boon/steady-hand
+  - boon/steady-recovery
+  - ring/heal-ring
+  - stage/4-5
+  - weapon/battle-axe
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: build-guide/long-needle-farming
   kind: build
   name: Long Needle for clearing crowded rooms
@@ -102,7 +172,7 @@ entries:
   - stage/3-2
   - weapon/long-needle
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build-guide/mirror-counter
   kind: build
   name: Mirror’s Grace for an evasion counterattack build
@@ -125,7 +195,7 @@ entries:
   - armor-item/mirrors-grace
   - boon/shadow-counter
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build-guide/orc-magic-ring
   kind: build
   name: Magic ring loadout for Orc Chieftain
@@ -147,7 +217,31 @@ entries:
   related_entity_ids:
   - stage/2-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: build-guide/red-dragon
+  kind: build
+  name: Red Dragon build for 5-5
+  description: Take a Greatsword and check the accuracy penalty on the roll. This is a physical damage
+    test against magic-resistant scales.
+  scope: 5-5
+  category: Beat a boss
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+  aliases:
+  - Red Dragon
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: 5-5
+    upstream_class: published_build_recommendation
+  related_entity_ids:
+  - armor-item/glacier-chain
+  - boon/steady-hand
+  - boon/weak-spot
+  - ring/heal-ring
+  - stage/5-5
+  - weapon/heavy-greatsword
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: build-guide/vampire-dagger
   kind: build
   name: Dagger loadout for Vampire Lord
@@ -170,7 +264,7 @@ entries:
   - mechanic/vampire-lord-healing
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build/counter-armor
   name: Evasion counterattacks
   kind: build
@@ -193,7 +287,7 @@ entries:
   - synergy/evade-counter
   - term/evasion
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build/dagger-crit
   name: Dagger crit-chain build
   kind: build
@@ -219,7 +313,7 @@ entries:
   - synergy/dagger-crit-chain
   - term/dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build/early-game-balanced
   name: Early-game flexible setup
   kind: build
@@ -243,7 +337,7 @@ entries:
   - term/dexterity
   - term/strength
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build/long-fight-gold
   name: Long-fight Golden Hunger build
   kind: build
@@ -267,7 +361,7 @@ entries:
   - synergy/golden-hunger-emperor
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: build/single-target-attrition
   name: Sustained single-target hits
   kind: build

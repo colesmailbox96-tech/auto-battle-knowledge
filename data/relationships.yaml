@@ -1,10 +1,28 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 relationships:
+- subject: trait/6053
+  object: trait/6054
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/prepared-expedition-6054
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/002688bec669f3cc8ea9
+- subject: trait/6057
+  object: trait/6058
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/crisis-guard-6058
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/00d6b8ba4ff5af46e927
 - subject: mechanic/vital-drain-breath-of-life
   predicate: related_reference
   object: mechanic/accuracy-evasion
@@ -64,6 +82,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/02a215ee78851b65fedd
+- subject: trait/6028
+  object: trait/6030
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/eye-of-the-storm-6030
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/02b4b45b610fe8c695d9
 - subject: enemy/orc-warrior
   predicate: related_reference
   object: enemy/forest-orc
@@ -188,6 +215,15 @@ relationships:
     floors: null
     mode: standard
   id: relationship/05ef21cbcdc4387741ae
+- subject: trait/pinpoint-aim
+  object: trait/opening-lock
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/opening-lock
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/063180539d25bdf1fcf5
 - subject: weapon/golden-hunger
   predicate: scales_with
   object: term/strength
@@ -231,6 +267,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/08494d53d9e85f6e82de
+- subject: trait/flowing-edge
+  object: trait/blade-chain
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/blade-chain
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/0857cfd01f3ed3f7f3ee
 - subject: enemy/rot-mage
   predicate: related_reference
   object: enemy/magic-imp
@@ -485,6 +530,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/13918ac49d52a610f760
+- subject: trait/6031
+  object: trait/6032
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/weighted-blow-6032
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/13a1efb65b32994f337c
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: mechanic/golden-hunger
@@ -531,6 +585,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/1674d617b39f336a3a63
+- subject: trait/dagger-mastery
+  object: trait/single-opening
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/single-opening
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/1710e3d5f72cb317d8b2
 - subject: enemy/ice-fiend
   predicate: listed_in
   object: stage/4-5
@@ -572,6 +635,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/18970fdb20b2ded2c8df
+- subject: trait/6024
+  object: trait/6025
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/impact-stockpile-6025
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/18a788b133d738680c6b
 - subject: stage/6-4
   predicate: unlocks
   object: stage/6-5
@@ -616,6 +688,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/1a3ad0d35e21a7b85c12
+- subject: trait/6058
+  object: trait/6062
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/second-wind-6062
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/1b057c2b3cab3a26d42b
 - subject: enemy/forest-orc
   predicate: related_reference
   object: enemy/orc-chieftain
@@ -662,6 +743,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/1d1e82759e17261dda51
+- subject: trait/expedition-instinct
+  object: trait/6046
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/safe-step-6046
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/1d98613bdeb53efeea57
 - subject: build-guide/vampire-dagger
   predicate: lists_in_loadout
   object: boon/breath-of-life
@@ -680,6 +770,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/1e2af16bd67c836ab4c9
+- subject: build-guide/ice-fiend
+  predicate: lists_in_loadout
+  object: ring/heal-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/1e68d55bdbc7b3f0ae56
 - subject: stage/3-4b
   predicate: unlocks
   object: stage/3-5
@@ -804,6 +903,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/230a8c266cf28f0f7d9c
+- subject: build-guide/goblin-king
+  predicate: lists_in_loadout
+  object: weapon/steel-longsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/233e57d4630b022e869b
+- subject: build-guide/red-dragon
+  predicate: lists_in_loadout
+  object: boon/weak-spot
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/23cd59cfece02ce4b0fc
 - subject: enemy/goblin-king
   predicate: listed_in
   object: stage/zone-1
@@ -887,6 +1004,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/26ba75ea23a9c3f092fc
+- subject: build-guide/goblin-king
+  predicate: recommended_for
+  object: stage/1-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/271a561b70116626d15d
+- subject: trait/dagger-mastery
+  object: trait/shadow-double
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/shadow-double
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/27251b2e788f2e000c0d
 - subject: mechanic/ice-vortex
   predicate: counteracts
   object: term/break
@@ -966,6 +1101,15 @@ relationships:
     scope: Bestiary navigation link, not a causal combat relationship.
     upstream_class: reference_link
   id: relationship/294649a5285fa3b1b442
+- subject: trait/sword-path
+  object: trait/6012
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/fixed-gaze-6012
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/29a12e697eb4b2fc445e
 - subject: synergy/evade-counter
   predicate: applies_to
   object: armor-item/mirrors-grace
@@ -998,6 +1142,15 @@ relationships:
     scope: Bestiary navigation link, not a causal combat relationship.
     upstream_class: reference_link
   id: relationship/2bd8fe23adc7180be222
+- subject: trait/6038
+  object: trait/6040
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/wayward-meteor-6040
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/2befda8979032b1ce2e5
 - subject: enemy/gargoyle
   predicate: related_reference
   object: enemy/orc-warrior
@@ -1044,6 +1197,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/2e2d8ed7bc79bfd4ee01
+- subject: build-guide/ice-fiend
+  predicate: lists_in_loadout
+  object: boon/steady-hand
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/2e5e79a178ee0afac1ea
 - subject: enemy/pixie
   predicate: related_reference
   object: enemy/anaconda
@@ -1089,6 +1251,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger
     scope: This is a comparison for the stated setup. Different encounters can change the choice.
   id: relationship/312ff54739308628ddcf
+- subject: trait/read-the-wobble
+  object: trait/pinpoint-aim
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/pinpoint-aim
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/315b9a6a85d1fec2fd82
 - subject: mechanic/ice-vortex
   predicate: applies_to
   object: enemy/vampire-lords-bats
@@ -1135,6 +1306,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/322cacb515d71b96f220
+- subject: build-guide/goblin-king
+  predicate: lists_in_loadout
+  object: boon/trap-foresight
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/323e8099900661f3617f
 - subject: stage/3-4b
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -1145,6 +1325,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/32de639492e281009ba7
+- subject: trait/expedition-instinct
+  object: trait/strong-stomach
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/strong-stomach
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/33c3d930ed21f25bbbc7
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: weapon/golden-hunger
@@ -1164,6 +1353,24 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/3538c44185457d4d42a2
+- subject: build-guide/ice-fiend
+  predicate: lists_in_loadout
+  object: boon/steady-recovery
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/35684ea919b47c884a3c
+- subject: trait/6018
+  object: trait/6019
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/perfect-riposte-6019
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/35a4a753efd7d7ad03cd
 - subject: formula/crit-chain
   predicate: derived_from
   object: boon/crit-chain
@@ -1217,6 +1424,24 @@ relationships:
     floors: null
     mode: standard
   id: relationship/3a34f37825cdf86d013d
+- subject: trait/6052
+  object: trait/6054
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/prepared-expedition-6054
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/3a553c41c627d7061e35
+- subject: trait/6056
+  object: trait/6057
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/wound-care-6057
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/3aabdb4ee0e1ec680f1c
 - subject: enemy/skeleton-archer
   predicate: related_reference
   object: enemy/venomous-skeleton
@@ -1285,6 +1510,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/3cab5c3105d570dd485f
+- subject: build-guide/red-dragon
+  predicate: lists_in_loadout
+  object: armor-item/glacier-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/3d2e0fb109503f80de90
 - subject: build-guide/first-clear
   predicate: lists_in_loadout
   object: armor-item/worn-chain
@@ -1339,6 +1573,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/417a8c7ffb089767dfd6
+- subject: trait/6021
+  object: trait/6022
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/crowd-sense-6022
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/42e5e341df3d5883bb1e
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: boon/true-eye
@@ -1384,6 +1627,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
     scope: A landed crit spends 20pp of stored Crit Charge.
   id: relationship/477e455db345ff25ac7b
+- subject: build-guide/cosmic-void
+  predicate: lists_in_loadout
+  object: weapon/void-splitter
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/47f5219bac923167ef4a
 - subject: stage/6-3b
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -1487,6 +1739,15 @@ relationships:
   object: boon/breath-of-life
   evidence: *id005
   id: relationship/4d61b4a2b9e528d43a8e
+- subject: trait/6017
+  object: trait/6018
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/longsword-mastery-6018
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/4d64519c87088fa0a271
 - subject: enemy/goblin-king
   predicate: observed_in
   object: stage/boss-run
@@ -1508,6 +1769,24 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/4e46f6a5c5b574fd06cf
+- subject: trait/6060
+  object: trait/6061
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/accurate-response-6061
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/4e8d27b85ea01018f5a8
+- subject: trait/quick-recovery
+  object: trait/flowing-edge
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/4eae35016745b81a66eb
 - subject: stage/2-5
   predicate: related_reference
   object: enemy/orc-chieftain
@@ -1550,6 +1829,24 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/4ff31781b8f7bd651813
+- subject: build-guide/red-dragon
+  predicate: lists_in_loadout
+  object: ring/heal-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/50ebf5abd5deb8768183
+- subject: build-guide/red-dragon
+  predicate: lists_in_loadout
+  object: boon/steady-hand
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/51107d09db7f7fb19c87
 - subject: build/single-target-attrition
   predicate: applies_to
   object: term/accuracy
@@ -1682,6 +1979,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark
     scope: Listed same-target hit bonus and cap only; the dagger action’s two strikes were not isolated.
   id: relationship/598310b77f8b9c718008
+- subject: trait/6048
+  object: trait/6052
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/veteran-guide-6052
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/59c147dc1e234c072eb1
 - subject: build/long-fight-gold
   predicate: applies_to
   object: formula/greed-eater
@@ -1707,6 +2013,15 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes
     scope: Eligible landed strikes can crit separately.
   id: relationship/5c7440823b153a6beb5b
+- subject: trait/crisis-sense
+  object: trait/elite-recognition
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/elite-recognition
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/5ce0c5178e172304eac8
 - subject: stage/4-3a
   predicate: related_reference
   object: mechanic/extraction
@@ -1726,6 +2041,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/5d66e8742b78a86b7729
+- subject: trait/6015
+  object: trait/6017
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/form-shift-6017
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/5d7fe07c87932a69d2aa
 - subject: build/early-game-balanced
   predicate: applies_to
   object: term/dexterity
@@ -1762,6 +2086,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/5f2978dfd538c4536872
+- subject: trait/6028
+  object: trait/6029
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/storm-spin-6029
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/5fb71703c3ed75ddc21e
 - subject: synergy/golden-hunger-emperor
   predicate: applies_to
   object: armor-item/emperor-armor
@@ -1811,6 +2144,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/610ae639d63bf06aab61
+- subject: trait/6047
+  object: trait/6048
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/danger-sense-6048
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/616fe03e612cf5da6a1d
 - subject: enemy/anaconda
   predicate: related_reference
   object: enemy/red-goblin
@@ -1924,6 +2266,15 @@ relationships:
     floors: null
     mode: standard
   id: relationship/65e6e562455b1b1052d0
+- subject: trait/6061
+  object: trait/6063
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/elite-hunter-6063
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/66d671fbb62f4c91db40
 - subject: build/long-fight-gold
   predicate: applies_to
   object: synergy/golden-hunger-emperor
@@ -1938,6 +2289,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/67f6083f21e692197e69
+- subject: trait/offensive-breath
+  object: trait/6015
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/guarding-breath-6015
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/688502c4240eeb028685
 - subject: stage/3-3b
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -1982,6 +2342,15 @@ relationships:
     scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
     upstream_class: published_build_kit
   id: relationship/6adfbc9a53c03fd43392
+- subject: build-guide/cosmic-void
+  predicate: lists_in_loadout
+  object: armor-item/glacier-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/6b7a4a53cc6141be4558
 - subject: mechanic/enemy-hp-scaling
   predicate: related_reference
   object: mechanic/deep-and-deep-plus
@@ -2041,15 +2410,6 @@ relationships:
     scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
     upstream_class: build_recommendation
   id: relationship/6dccef95fb4523aa8190
-- subject: mechanic/weapon-damage
-  predicate: related_reference
-  object: formula/crit-chain-finite-cap
-  evidence:
-    classification: null
-    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage
-    scope: Document navigation only, not a mechanical causal claim.
-    upstream_class: reference_link
-  id: relationship/6ec014b77540c6aea943
 - subject: mechanic/deep-and-deep-plus
   predicate: related_reference
   object: mechanic/gear-recovery
@@ -2203,6 +2563,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/7783c13941c8f6b6bbc3
+- subject: build-guide/cosmic-void
+  predicate: lists_in_loadout
+  object: ring/heal-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/78690c9e4db4c0032dbb
 - subject: stage/1-5
   predicate: unlocks
   object: stage/2-1
@@ -2303,6 +2672,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/7c00a374f0e86fd387ef
+- subject: build-guide/ice-fiend
+  predicate: lists_in_loadout
+  object: armor-item/glacier-chain
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/7c017721b85965ef911d
 - subject: mechanic/best-dagger
   predicate: related_reference
   object: boon/relentless-mark
@@ -2365,6 +2743,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/809e8332eb3c98b74068
+- subject: trait/6021
+  object: trait/6024
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-sense-6024
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/81aa286c20fb19859e3c
 - subject: mechanic/ice-vortex
   predicate: related_reference
   object: mechanic/vampire-lord-healing
@@ -2463,6 +2850,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/8664a2c927dfcef0810a
+- subject: trait/6022
+  object: trait/6023
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axis-of-rotation-6023
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/87479a6189692d6c865a
 - subject: stage/3-5
   predicate: related_reference
   object: mechanic/vampire-lord-healing
@@ -2473,6 +2869,33 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/877e4586f93e142d01b0
+- subject: trait/6036
+  object: trait/6038
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/greatsword-mastery-6038
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/885e60f322c9ae910b89
+- subject: trait/opening-lock
+  object: trait/dagger-mastery
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/dagger-mastery
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/88e449ecc104ed521895
+- subject: trait/crisis-sense
+  object: trait/6056
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/hardy-body-6056
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/890747331091473c8a1c
 - subject: stage/4-2
   predicate: unlocks
   object: stage/4-3b
@@ -2600,6 +3023,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/92e48c840b99e6e974ff
+- subject: trait/6032
+  object: trait/6033
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/foreseen-fissure-6033
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/932efe7387515d12a6c7
 - subject: mechanic/crit-lotto
   predicate: related_reference
   object: mechanic/crit-chain
@@ -2668,6 +3100,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/95f05391296c775b450b
+- subject: trait/6062
+  object: trait/6064
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/adapt-to-adversity-6064
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/960a6d84385de62dd791
 - subject: build/dagger-crit
   predicate: applies_to
   object: formula/single-strike-expectation
@@ -2682,6 +3123,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/962f681283029a932052
+- subject: trait/quick-hands
+  object: trait/read-the-wobble
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/read-the-wobble
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/964846872b7bf8f04cf3
 - subject: enemy/ancient-lizard
   predicate: related_reference
   object: enemy/scorpion
@@ -2787,6 +3237,15 @@ relationships:
     scope: Bestiary navigation link, not a causal combat relationship.
     upstream_class: reference_link
   id: relationship/9ac4cfc1900c2eedf853
+- subject: build-guide/cosmic-void
+  predicate: lists_in_loadout
+  object: boon/spirit-of-steel
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/9b2c93dd68570c088f10
 - subject: enemy/scorpion
   predicate: related_reference
   object: enemy/venomous-skeleton
@@ -2831,6 +3290,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/a01278494684280ea189
+- subject: build-guide/ice-fiend
+  predicate: recommended_for
+  object: stage/4-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/a19ea930533625563666
 - subject: stage/2-2
   predicate: unlocks
   object: stage/2-3a
@@ -2869,6 +3337,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/a35c6418a0d2cb3b8417
+- subject: trait/strong-stomach
+  object: trait/waste-not
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/waste-not
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/a4240f061204e278954d
 - subject: formula/healing-break-even
   predicate: derived_from
   object: boon/vital-drain
@@ -2907,6 +3384,15 @@ relationships:
     - 10
     mode: standard
   id: relationship/a6904b7e94fd24ecad9e
+- subject: trait/sword-path
+  object: trait/offensive-breath
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/offensive-breath
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/a6ae010f664df56d1c32
 - subject: mechanic/beginner-stats
   predicate: related_reference
   object: mechanic/ring-activation
@@ -2943,6 +3429,15 @@ relationships:
     scope: Bestiary navigation link, not a causal combat relationship.
     upstream_class: reference_link
   id: relationship/a79c912a4a1b70ca435a
+- subject: trait/6027
+  object: trait/6028
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axe-mastery-6028
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/a8cfd70c5147aa77636c
 - subject: enemy/mummy
   predicate: listed_in
   object: stage/zone-3
@@ -3063,6 +3558,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/ad13a7b4e3e5ab0a4782
+- subject: trait/6035
+  object: trait/6037
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/unbroken-resolve-6037
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/ad4ca7b9ed45a8b01598
 - subject: stage/1-1
   predicate: related_reference
   object: weapon/plain-dagger
@@ -3073,6 +3577,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/ada821bd740abdeaa11c
+- subject: trait/6026
+  object: trait/6028
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/axe-mastery-6028
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/ae34bb5e9d36a1857883
 - subject: enemy/sticky-slime
   predicate: observed_in
   object: stage/1-2
@@ -3106,6 +3619,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/aed9cfb941bdd5f1df52
+- subject: trait/6023
+  object: trait/6026
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/driving-circle-6026
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/afc1bb1584fb34a61a58
 - subject: stage/5-5
   predicate: related_reference
   object: enemy/red-dragon
@@ -3217,6 +3739,15 @@ relationships:
   object: term/accuracy
   evidence: *id011
   id: relationship/b4fd0e6d537e35d4acb0
+- subject: build-guide/cosmic-void
+  predicate: lists_in_loadout
+  object: boon/weak-point-analysis
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/b7178d5fe64dcfbcb09b
 - subject: stage/2-3a
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -3282,6 +3813,24 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
     scope: The Greed Eater bonus uses Luck up to 200.
   id: relationship/ba4c8c20ada3cad67fbd
+- subject: trait/6012
+  object: trait/6013
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/calculated-opening-6013
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/ba6470f94fa0d5a49fa6
+- subject: trait/6031
+  object: trait/6034
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/hold-target-6034
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/ba8ac5965b47a1572371
 - subject: boon/relentless-mark
   predicate: triggers_on
   object: term/landed-hit
@@ -3312,6 +3861,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/bb7a6377c514ae100635
+- subject: build-guide/goblin-king
+  predicate: lists_in_loadout
+  object: ring/heal-ring
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/bb91a5ec762293672725
 - subject: stage/5-2
   predicate: unlocks
   object: stage/5-3b
@@ -3412,6 +3970,15 @@ relationships:
   object: boon/relentless-mark
   evidence: *id012
   id: relationship/c07b3e37dd5daaaf4058
+- subject: trait/quick-hands
+  object: trait/quick-recovery
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/c0c05d0fbcf3b247989a
 - subject: stage/4-4b
   predicate: unlocks
   object: stage/4-5
@@ -3440,6 +4007,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/c10946569bd1f5c0d821
+- subject: build-guide/cosmic-void
+  predicate: recommended_for
+  object: stage/6-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/cosmic-void
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/c1c0e8177419be5d7cd2
 - subject: stage/2-2
   predicate: unlocks
   object: stage/2-3b
@@ -3508,6 +4084,15 @@ relationships:
     - 10
     mode: standard
   id: relationship/c4c24a659c104ba708bf
+- subject: trait/6016
+  object: trait/6018
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/longsword-mastery-6018
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/c5682e9f781a550464c9
 - subject: stage/2-1
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -3548,6 +4133,15 @@ relationships:
     scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
     upstream_class: published_build_kit
   id: relationship/c6e1583f6c2a33d0ae14
+- subject: trait/6013
+  object: trait/6016
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/duel-challenge-6016
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/c7fa9cc7d8df44e67f40
 - subject: stage/2-4a
   predicate: related_reference
   object: mechanic/extraction
@@ -3558,6 +4152,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/c80b68fe4b8a9550a139
+- subject: trait/blade-chain
+  object: trait/dagger-mastery
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/dagger-mastery
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/c8501e4540e2d2ca2465
 - subject: enemy/vampire-lords-bats
   predicate: related_reference
   object: enemy/vampire-lord
@@ -3577,6 +4180,24 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/c8906abf2967af3434f7
+- subject: trait/waste-not
+  object: trait/6051
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/field-maintenance-6051
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/c8c71d27eeeee75458ce
+- subject: trait/6018
+  object: trait/6020
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/longsword/flowing-forms-6020
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/c9abd0940f2923b0d00e
 - subject: stage/1-3b
   predicate: related_reference
   object: mechanic/extraction
@@ -3672,6 +4293,15 @@ relationships:
   object: term/same-target
   evidence: *id008
   id: relationship/ce2190b5b3d4a1c18ed3
+- subject: trait/6033
+  object: trait/6036
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/overwhelm-6036
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/ce2d2fb235c36602121d
 - subject: enemy/tree-spirit
   predicate: related_reference
   object: enemy/forest-orc
@@ -3699,6 +4329,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/cf4bb61bcfd9b96863e0
+- subject: trait/6038
+  object: trait/6039
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/split-the-earth-6039
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/cf6ee3735b7501623baf
 - subject: mechanic/damage-boons
   predicate: related_reference
   object: boon/chain-blast
@@ -3708,6 +4347,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/cf9c73cb30fb59d79b02
+- subject: build-guide/goblin-king
+  predicate: lists_in_loadout
+  object: armor-item/dreamweave
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/d0ce907b5b8a3fb8a7f9
 - subject: stage/1-1
   predicate: related_reference
   object: mechanic/beginner-stats
@@ -3897,6 +4545,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/d98b03b63f7fc42bf0c7
+- subject: trait/6063
+  object: trait/6064
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/adapt-to-adversity-6064
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/d9ad04b38bca0d24a6b2
 - subject: stage/3-2
   predicate: unlocks
   object: stage/3-3b
@@ -3924,6 +4581,24 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/daf44a57a7f09b213361
+- subject: trait/6046
+  object: trait/6047
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/balance-6047
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/db34a06dcfd6a227bad7
+- subject: trait/elite-recognition
+  object: trait/6060
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/survival/withstand-pressure-6060
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/db7fb7fb52bce5435d9f
 - subject: stage/3-3a
   predicate: unlocks
   object: stage/3-4a
@@ -3969,6 +4644,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/de65819ee83eeff21a9a
+- subject: trait/6051
+  object: trait/6053
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/expedition/traveler-s-pack-6053
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/de69265a9bb7da97d79f
 - subject: build-guide/broken-luck-crit-chain
   predicate: lists_in_loadout
   object: weapon/broken-luck
@@ -4066,6 +4750,15 @@ relationships:
     scope: Main campaign unlock route listed in the Codex.
     upstream_class: campaign_route
   id: relationship/e198d932af20b7603c0a
+- subject: trait/6034
+  object: trait/6035
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/trace-of-a-miss-6035
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/e2861a1b76452f4c8464
 - subject: boon/crit-chain
   predicate: requires
   object: term/critical-hit
@@ -4363,6 +5056,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/f46786575deb933d06f3
+- subject: build-guide/ice-fiend
+  predicate: lists_in_loadout
+  object: weapon/battle-axe
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/ice-fiend
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/f4d4bb46439c0912584e
 - subject: build/dagger-crit
   predicate: applies_to
   object: boon/crit-chain
@@ -4377,6 +5079,15 @@ relationships:
     scope: Document navigation only, not a mechanical causal claim.
     upstream_class: reference_link
   id: relationship/f54adfe07fe65762cb01
+- subject: trait/6025
+  object: trait/6027
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/axe/chieftain-pressure-6027
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/f59cb00a124968ab142d
 - subject: mechanic/critical-damage
   predicate: related_reference
   object: mechanic/accuracy-evasion
@@ -4466,6 +5177,15 @@ relationships:
     floors: null
     mode: zone-roster
   id: relationship/f9eec7d5c7eb210c5fe9
+- subject: build-guide/red-dragon
+  predicate: recommended_for
+  object: stage/5-5
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: The guide recommends this setup for the linked stage; it is not an exclusive or universal ranking.
+    upstream_class: build_recommendation
+  id: relationship/fa991c0c97dafcac6dcf
 - subject: stage/2-4b
   predicate: related_reference
   object: mechanic/extraction
@@ -4476,6 +5196,15 @@ relationships:
       result.
     upstream_class: reference_link
   id: relationship/fb5b68d4c1d89d0f361e
+- subject: trait/6037
+  object: trait/6038
+  predicate: related_reference
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/traits/greatsword/greatsword-mastery-6038
+    scope: Incoming tree connection. A branch may have additional requirements.
+    upstream_class: trait_tree
+  id: relationship/fbfbadd7d60a2085b0d7
 - subject: stage/6-1
   predicate: unlocks
   object: stage/6-2
@@ -4508,6 +5237,24 @@ relationships:
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons
     scope: The guide compares fixed-horizon totals for a single target.
   id: relationship/fe4f9b0522c3f8d69171
+- subject: build-guide/goblin-king
+  predicate: lists_in_loadout
+  object: boon/first-strike
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/goblin-king
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/fe51e0c921e057b31260
+- subject: build-guide/red-dragon
+  predicate: lists_in_loadout
+  object: weapon/heavy-greatsword
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/builds/red-dragon
+    scope: The guide lists this item or effect; availability and alternatives are described in the loadout.
+    upstream_class: published_build_kit
+  id: relationship/fe594820d81052e1ed02
 - subject: enemy/ancient-lizard
   predicate: observed_in
   object: stage/3-5

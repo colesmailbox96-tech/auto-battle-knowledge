@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "game": "Auto-Battle Got Me Killed!",
+  "game_version": "1.0.75",
+  "platform": "iOS",
+  "edition": "final",
+  "reference_date": "2026-12-18",
+  "canonical_site": "https://auto-battle-codex.beautifulend535.chatgpt.site/",
+  "counts": {
+    "stages": 41,
+    "bosses": 6,
+    "loadouts": 11,
+    "equipment_variants": 205,
+    "equipment_names": 203,
+    "equipment_tier_rows": 2050,
+    "equipment_cards": 774,
+    "boons": 282,
+    "curses": 41,
+    "trait_records": 65,
+    "enemy_templates": 47,
+    "enemy_profiles": 48,
+    "special_potions": 7
+  },
+  "scope": "Use equipment-tiers for base values and catalog for individual cards. Use boons-index and traits-reference for coverage beyond the earlier graph. Template HP may differ from encounter HP. Null values are unknown.",
+  "rights": "Independent contributions are CC BY 4.0 where applicable. Game rights remain with their respective owners.",
+  "files": {
+    "advanced-reference.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/advanced-reference.json",
+      "mirror": "exports/advanced-reference.json",
+      "bytes": 84735,
+      "sha256": "98ade80bd202c3631ad1917db4ed6004921d248a4fbf53467dcbc6c174a9be0b"
+    },
+    "bestiary-templates.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-templates.json",
+      "mirror": "exports/player-guide/bestiary-templates.json",
+      "bytes": 35927,
+      "sha256": "cb45b7fb3a3f9f4f2172c6e632d2c16504571745fa5f509c6347c0b83c6a423c"
+    },
+    "bestiary.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary.json",
+      "mirror": "exports/sources/bestiary.json",
+      "bytes": 89490,
+      "sha256": "82b28ea3b61216866cf2f40b9a2b6f2100a5b21ad20d2a992f7dab69cdf3c3bf"
+    },
+    "boons-index.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/boons-index.json",
+      "mirror": "exports/player-guide/boons-index.json",
+      "bytes": 172793,
+      "sha256": "7da84d5d0d474ebaa11429a3fcee80ed4b312dcb657d4d67b25dd0125f84d092"
+    },
+    "build-guides-manifest.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/build-guides-manifest.json",
+      "mirror": "exports/build-guides/build-guides-manifest.json",
+      "bytes": 410,
+      "sha256": "8f00ec43a7eb1536c29cdeaaf533c4c889d1f328f3421a87a189de8bb75d775e"
+    },
+    "build-guides.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/build-guides.json",
+      "mirror": "exports/build-guides/build-guides.json",
+      "bytes": 36557,
+      "sha256": "816792f246a3349dcc66d9f2f821474679e9eab3ad11a69bfc5e118e11d1c62b"
+    },
+    "campaign.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/campaign.json",
+      "mirror": "exports/player-guide/campaign.json",
+      "bytes": 74042,
+      "sha256": "b1454f82a7b00c90c3af2028908581e08a502658f3b8ac2a2a9fd4132f7ddedf"
+    },
+    "catalog.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/catalog.json",
+      "mirror": "exports/sources/catalog.json",
+      "bytes": 565280,
+      "sha256": "bc9fb95a488ea4191bee3a741c27c5c5768f4a1b0b49e486e385503acd13a2ba"
+    },
+    "equipment-tiers.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/equipment-tiers.json",
+      "mirror": "exports/player-guide/equipment-tiers.json",
+      "bytes": 339143,
+      "sha256": "e59f600ec3e2dc48a542139f5ea650a29c96ca2c9c011a383911181d4e15c5dd"
+    },
+    "knowledge-catalog.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge-catalog.json",
+      "mirror": "exports/catalog.json",
+      "bytes": 1291448,
+      "sha256": "7dcef95946ddc50a0e64b165068bd365d216eb7398db99908884a483b9ebda89"
+    },
+    "knowledge-graph.jsonld": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge-graph.jsonld",
+      "mirror": "exports/knowledge-graph.jsonld",
+      "bytes": 853384,
+      "sha256": "e40a917b3a9caa54d32c7ee4786a9b553da9a21e7ca7346efeac6b940c3630dc"
+    },
+    "knowledge-manifest.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge-manifest.json",
+      "mirror": "exports/manifest.json",
+      "bytes": 1988,
+      "sha256": "1ac6856aae3cc7cbf6e91ccf8a8942af47b6d93263051ec6fe60fdfc7a263acc"
+    },
+    "knowledge.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/knowledge.json",
+      "mirror": "exports/sources/knowledge.json",
+      "bytes": 70214,
+      "sha256": "e8306187fe0174161f20b973fd39c3d1cfad6f3630fe7bfc66feca159d79e6cd"
+    },
+    "mechanics.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics.json",
+      "mirror": "exports/sources/mechanics.json",
+      "bytes": 79530,
+      "sha256": "f2f94709288ffb7dc3bbe61e0231ad93535c7af49c227e1d86c66466836528eb"
+    },
+    "player-guide-manifest.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/player-guide-manifest.json",
+      "mirror": "exports/player-guide/player-guide-manifest.json",
+      "bytes": 1447,
+      "sha256": "b9f7d23268a73f24eb137a111db8d39a2eba20c367bf0a6214310a14f7d82692"
+    },
+    "progression-reference.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/progression-reference.json",
+      "mirror": "exports/progression-reference.json",
+      "bytes": 15181,
+      "sha256": "f57ae9959628a7ed45b9c41c0f50b2f01da2d5475dec76bb317e3b5414a2309d"
+    },
+    "traits-reference.json": {
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/traits-reference.json",
+      "mirror": "exports/traits-reference.json",
+      "bytes": 23652,
+      "sha256": "f4a5ca1ddb0f27896676016e25bb48402ba01e57763bed7ca74e2e2ef3e350a9"
+    }
+  }
+}

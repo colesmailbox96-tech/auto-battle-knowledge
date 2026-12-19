@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/broken-luck-panel-atk
   name: Broken Luck T3 panel ATK fit
   kind: formula
@@ -29,9 +29,9 @@ entries:
   related_entity_ids:
   - weapon/broken-luck
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/crit-chain
-  name: Expected Crit Chain attempts and hits
+  name: Uncapped Crit Chain comparison
   kind: formula
   description: q = 0.75 × p × c; E(attempts) = 1/(1−q); E(hits) = p/(1−q)
   expression: q = 0.75 × p × c; E(attempts) = 1/(1−q); E(hits) = p/(1−q)
@@ -57,15 +57,16 @@ entries:
   - synergy/broken-luck-crit-chain
   - synergy/dagger-crit-chain
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/crit-chain-finite-cap
-  name: Crit Chain with a hypothetical cap
+  name: Crit Chain with limited extra attempts
   kind: formula
   description: E(attempts) = Σ(q^i), i from 0 through k; E(hits) = p × E(attempts)
   expression: E(attempts) = Σ(q^i), i from 0 through k; E(hits) = p × E(attempts)
   parameters:
     q: Same as uncapped Crit Chain; continuation probability
-    k: Maximum extra attempts assumed, not a discovered game cap
+    k: Maximum extra attempts in the scenario. The base card lists three and the upgrade lists four. The
+      example below tests two.
     p: Hit probability
   example:
     inputs:
@@ -73,16 +74,15 @@ entries:
       c: 1
       k: 2
     expected_attempts: 1.87890625
-  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain
   evidence:
     classification: mathematical_inference
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71
     scope: One initial attempt and a user-selected cap; extra attacks use the same parameters.
   related_entity_ids:
   - formula/crit-chain
-  - mechanic/weapon-damage
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/dagger-weapon-atk
   name: Calibrated dagger Weapon ATK
   kind: formula
@@ -108,7 +108,7 @@ entries:
   - mechanic/accuracy-evasion
   - mechanic/weapon-damage
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/greed-eater
   name: Golden Hunger Final Damage factor
   kind: formula
@@ -132,7 +132,7 @@ entries:
   - synergy/golden-hunger-emperor
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/healing-break-even
   name: Vital Drain and Breath of Life nominal break-even
   kind: formula
@@ -155,7 +155,7 @@ entries:
   - boon/vital-drain
   - synergy/vital-drain-crit
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/independent-evade
   name: Probability of at least one evade
   kind: formula
@@ -177,7 +177,7 @@ entries:
       counter or boon uptime.
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/matched-stalwart-ratio
   name: Conditional HP ratio from matched Stalwart caps
   kind: formula
@@ -200,7 +200,7 @@ entries:
   related_entity_ids:
   - term/stalwart
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/opening-smash-total
   name: Opening Smash cumulative damage
   kind: formula
@@ -223,7 +223,7 @@ entries:
   - boon/opening-smash
   - mechanic/damage-boons
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/relentless-mark-expectation
   name: Relentless Mark expected damage through 21 attempts
   kind: formula
@@ -248,7 +248,7 @@ entries:
   - boon/relentless-mark
   - mechanic/damage-boons
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/relentless-mark-total
   name: Relentless Mark cumulative damage
   kind: formula
@@ -273,7 +273,7 @@ entries:
   - mechanic/damage-boons
   - mechanic/relentless-mark
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/single-strike-expectation
   name: Expected damage per ordinary strike
   kind: formula
@@ -302,7 +302,7 @@ entries:
   - term/accuracy
   - term/critical-hit
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: formula/stat-reset
   name: Stat reset Gold cost
   kind: formula

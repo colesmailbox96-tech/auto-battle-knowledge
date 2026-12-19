@@ -11,11 +11,11 @@ The public Codex is authoritative. The generator requires the catalog, Bestiary,
 | unverified_hypothesis | A conjecture or candidate test, not a game rule. |
 | null | Source modality isn't specified, or the connection is documentary only. Do not read null as zero. |
 
-The ID is stable across exports. Game name, mode, tier, enhancement, grade, phase and floor limit where a value applies. A killing hit is not generally max HP. Only matched scope comparisons support ratios; an unknown global scaling rule stays unknown. Named catalog item summaries are original, sourced explanations; exact game cards remain at their linked pages. The companion intentionally omits game art, raw footage, private evidence, and bulk verbatim tooltip text.
+The ID is stable across exports. Game name, mode, tier, enhancement, grade, phase and floor limit where a value applies. A killing hit is not generally max HP. Only matched scope comparisons support ratios; an unknown global scaling rule stays unknown. The public data includes card descriptions and effect text from the versioned Codex. Rights to the game and its text remain with their owners. Only the independent annotations and organization are covered by the project’s open data license. The repository excludes game art, raw footage, private evidence and game binaries.
 
 Relationships are first-class statements with subject and object IDs, a predicate, public source, and evidence. `related_reference` is a navigation edge, not a claim about cause. `multiplies` can have a narrow roll-specific condition. Stat and build recommendations depend on hit rate, target, mode, roll and combat duration.
 
-The model uses separate strike attempts and conditional crit chance. Crit Chain math assumes identical independent follow-ups; the selected cap is hypothetical. A seeded Monte Carlo check reproduces that model, not the game's engine. For retrieval methodology and bias controls see [the benchmark](research/README.md).
+The model uses separate strike attempts and conditional crit chance. Crit Chain calculations assume independent follow-ups. The base card lists three and the upgrade lists four. The uncapped model and the two-extra example are mathematical comparisons. A seeded Monte Carlo check reproduces that model, not the game's engine. For retrieval methodology and bias controls see [the benchmark](research/README.md).
 
 ## Strike and action comparisons
 

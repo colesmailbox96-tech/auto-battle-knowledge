@@ -42,7 +42,10 @@
         "knowledge.json",
         "campaign.json",
         "build-guides.json",
-        "bestiary-templates.json"
+        "bestiary-templates.json",
+        "equipment-tiers.json",
+        "boons-index.json",
+        "traits-reference.json"
       ],
       "additionalProperties": {
         "type": "object",
@@ -169,7 +172,8 @@
             "formula",
             "synergy",
             "build",
-            "terminology"
+            "terminology",
+            "curse"
           ]
         },
         "canonical_url": {

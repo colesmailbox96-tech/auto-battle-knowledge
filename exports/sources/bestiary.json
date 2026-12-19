@@ -1,0 +1,2138 @@
+{
+  "schema_version": 1,
+  "codex_revision": 25,
+  "as_of": "2026-12-17",
+  "game": "Auto-Battle Got Me Killed!",
+  "reference_type": "Unofficial player wiki",
+  "access": "Access follows the Auto-Battle Codex sharing settings.",
+  "qualification": "Stage, floor, mode and variant qualify the listed values. Approximate numbers are not exact stats; Unknown does not mean zero.",
+  "source_index": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters",
+  "status_definitions": {
+    "confirmed": {
+      "label": "Mechanic",
+      "meaning": "A game rule, ability or effect."
+    },
+    "observed": {
+      "label": "Encounter",
+      "meaning": "An effect or value in the listed encounter. It may differ in other settings."
+    },
+    "estimated": {
+      "label": "Approx.",
+      "meaning": "An approximate value or range, not an exact stat."
+    },
+    "roster": {
+      "label": "Roster",
+      "meaning": "The in-game zone or stage roster lists the enemy. Exact floors may vary."
+    },
+    "unverified": {
+      "label": "Unknown",
+      "meaning": "No value is listed. This does not mean zero or impossible."
+    }
+  },
+  "zones": [
+    {
+      "number": 1,
+      "name": "Stone Plains",
+      "id": "zone-1",
+      "roster_verified": true
+    },
+    {
+      "number": 2,
+      "name": "Verdant Marsh",
+      "id": "zone-2",
+      "roster_verified": true
+    },
+    {
+      "number": 3,
+      "name": "Desert Tomb",
+      "id": "zone-3",
+      "roster_verified": true
+    },
+    {
+      "number": 4,
+      "name": "Glacial Rift",
+      "id": "zone-4",
+      "roster_verified": false
+    },
+    {
+      "number": 5,
+      "name": "Lava Wastes",
+      "id": "zone-5",
+      "roster_verified": false
+    },
+    {
+      "number": 6,
+      "name": "The Abyss",
+      "id": "zone-6",
+      "roster_verified": false
+    }
+  ],
+  "stages": [
+    {
+      "id": "1-1",
+      "label": "1-1 · Plains",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-1"
+    },
+    {
+      "id": "1-2",
+      "label": "1-2 · Valley",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-2"
+    },
+    {
+      "id": "1-3a",
+      "label": "1-3A · Trap Den",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-3a"
+    },
+    {
+      "id": "1-5",
+      "label": "1-5",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/1-5"
+    },
+    {
+      "id": "2-3a",
+      "label": "2-3A · Misty Flood",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/2-3a"
+    },
+    {
+      "id": "3-1",
+      "label": "3-1 · Cursed Floor",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-1"
+    },
+    {
+      "id": "3-2",
+      "label": "3-2 · Trap Ruins",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-2"
+    },
+    {
+      "id": "3-4a",
+      "label": "3-4A · Cursed Gauntlet",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-4a"
+    },
+    {
+      "id": "3-5",
+      "label": "3-5 · Zone 3 Boss",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/3-5"
+    },
+    {
+      "id": "area-1",
+      "label": "Area 1 boss",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/area-1"
+    },
+    {
+      "id": "area-2",
+      "label": "Area 2 boss",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/area-2"
+    },
+    {
+      "id": "boss-run",
+      "label": "Boss Run",
+      "group": "Stages and modes",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/boss-run"
+    },
+    {
+      "id": "zone-1",
+      "label": "Zone 1 · Stone Plains (Compendium)",
+      "group": "Official zone rosters",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-1"
+    },
+    {
+      "id": "zone-2",
+      "label": "Zone 2 · Verdant Marsh (Compendium)",
+      "group": "Official zone rosters",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-2"
+    },
+    {
+      "id": "zone-3",
+      "label": "Zone 3 · Desert Tomb (Compendium)",
+      "group": "Official zone rosters",
+      "browse_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#monsters/all/zone-3"
+    }
+  ],
+  "entries": [
+    {
+      "chapter": 40,
+      "id": "sticky-slime",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        },
+        {
+          "stage": "1-1",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-1 · Plains"
+        },
+        {
+          "stage": "1-1",
+          "floors": [
+            4,
+            5
+          ],
+          "mode": "deep-plus",
+          "evidence": "observed",
+          "stage_label": "1-1 · Plains"
+        },
+        {
+          "stage": "1-1",
+          "floors": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Path of Elite+, Stalwart",
+          "stage_label": "1-1 · Plains"
+        },
+        {
+          "stage": "1-2",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-2 · Valley"
+        },
+        {
+          "stage": "1-2",
+          "floors": [
+            8,
+            10
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Path of Elite+, Stalwart",
+          "stage_label": "1-2 · Valley"
+        },
+        {
+          "stage": "1-3a",
+          "floors": [
+            9
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Path of Elite+, Stalwart",
+          "stage_label": "1-3A · Trap Den"
+        },
+        {
+          "stage": "1-3a",
+          "floors": [
+            7
+          ],
+          "mode": "deep-plus",
+          "evidence": "observed",
+          "note": "Max HP unknown at this floor.",
+          "stage_label": "1-3A · Trap Den"
+        }
+      ],
+      "facts": [
+        {
+          "id": "split",
+          "kind": "ability",
+          "label": "Split on death",
+          "value": "Snaring slime splits into two offspring that can drop their own loot; each has 25% of the parent’s HP and ATK.",
+          "evidence": "confirmed",
+          "scope": "Ordinary Sticky Slime; snare and loot are in the Monster Compendium.",
+          "quantity": 25,
+          "unit": "percent",
+          "anchor": "floor-1-ordinary",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/floor-1-ordinary",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-split"
+        },
+        {
+          "id": "f1-lethal",
+          "kind": "stat",
+          "label": "Floor 1 lethal damage",
+          "value": "Parent 39 → 83; each offspring 10 → 21.",
+          "evidence": "observed",
+          "scope": "1-1 → 1-2; ordinary Floor 1; not max HP.",
+          "quantity": null,
+          "unit": "health damage",
+          "anchor": "floor-1-ordinary",
+          "series": [
+            {
+              "stage": "1-1",
+              "floor": 1,
+              "parent": 39,
+              "offspring": 10
+            },
+            {
+              "stage": "1-2",
+              "floor": 1,
+              "parent": 83,
+              "offspring": 21
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/floor-1-ordinary",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-f1-lethal"
+        },
+        {
+          "id": "stalwart-cap",
+          "kind": "stat",
+          "label": "Stalwart damage cap",
+          "value": "F8: 80 → 169; F10: 136 → 288.",
+          "evidence": "observed",
+          "scope": "1-1 → 1-2; per-hit cap, not max HP.",
+          "quantity": null,
+          "unit": "health damage per hit",
+          "anchor": "stalwart-damage-caps",
+          "series": [
+            {
+              "stage": "1-1",
+              "floor": 7,
+              "cap": 70
+            },
+            {
+              "stage": "1-1",
+              "floor": 8,
+              "cap": 80
+            },
+            {
+              "stage": "1-1",
+              "floor": 9,
+              "cap": 101
+            },
+            {
+              "stage": "1-1",
+              "floor": 10,
+              "cap": 136
+            },
+            {
+              "stage": "1-2",
+              "floor": 8,
+              "cap": 169
+            },
+            {
+              "stage": "1-2",
+              "floor": 10,
+              "cap": 288
+            },
+            {
+              "stage": "1-3a",
+              "floor": 9,
+              "cap": 397
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/stalwart-damage-caps",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-stalwart-cap"
+        },
+        {
+          "id": "deep-plus-hp",
+          "kind": "stat",
+          "label": "Deep+ max HP",
+          "value": "≈1,678 (F4); ≈2,262 (F5).",
+          "evidence": "estimated",
+          "scope": "1-1 Deep+; parent",
+          "quantity": null,
+          "unit": "hp",
+          "anchor": "deep-hp",
+          "series": [
+            {
+              "stage": "1-1",
+              "floor": 4,
+              "parent_estimate": 1678,
+              "offspring_estimate": 420
+            },
+            {
+              "stage": "1-1",
+              "floor": 5,
+              "parent_estimate": 2262,
+              "offspring_estimate": 566
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/deep-hp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-deep-plus-hp"
+        },
+        {
+          "id": "1-1-critical-kill",
+          "kind": "stat",
+          "label": "Lethal critical hit",
+          "value": "39 damage to the parent, which splits on death.",
+          "evidence": "observed",
+          "scope": "Stage 1-1; floor unknown. Lethal damage, not max HP or base ATK.",
+          "quantity": 39,
+          "unit": "health damage",
+          "anchor": "lethal-damage-and-max-hp",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime/reading-killing-damage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime#fact-1-1-critical-kill"
+        }
+      ],
+      "unknown": [
+        "Ordinary max HP",
+        "Base ATK",
+        "Global stage multiplier"
+      ],
+      "aliases": [
+        "slime",
+        "small slime",
+        "stalwart sticky slime"
+      ],
+      "related": [
+        "imp",
+        "skeleton-archer"
+      ],
+      "name": "Sticky Slime",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/sticky-slime",
+      "summary_markdown": "**Found in:** Zone 1 (Stone Plains), including 1-1, 1-2 Valley and 1-3A Trap Den.\n\nOrdinary Sticky Slimes split into **two smaller Slimes** on death. Each has **25% of the parent’s HP and ATK**. Its smaller forms can drop their own loot. A second split is unknown. Sticky Slime also has a **snare**; its trigger and loot rates are unknown.\n\n## Floor 1: ordinary\n\n**Lethal damage, not max HP.**\n\n| Stage · F1 | Parent | Each smaller Slime |\n| --- | --- | --- |\n| 1-1 · Stone Plains | 39 | 10 |\n| 1-2 · Valley | 83 | 21 |\n\nAt Floor 1, 1-2 lethal damage is **2.13×** the 1-1 parent value and **2.10×** the 1-1 offspring value. These ratios do not establish HP, ATK or a global stage multiplier.\n\n## Lethal damage and max HP\n\nStage 1-1 has lethal damage of **39** on both a normal hit and a critical hit (critical-hit floor unknown). A killing hit may be capped at remaining HP; **39 is not an exact max HP value**. **Shield 1** indicates one point absorbed, not the Slime’s base ATK.\n\n## Stalwart damage caps\n\nStalwart limits damage per hit based on max HP. These are **damage caps**, not max HP totals. Standard mode, Path of Elite+.\n\n| Floor | 1-1 | 1-2 | 1-3A |\n| --- | --- | --- | --- |\n| 7 | 70 | — | — |\n| 8 | 80 | 169 | — |\n| 9 | 101 | — | 397 |\n| 10 | 136 | 288 | — |\n\nAt the same floor, the 1-2 cap is about **2.1×** 1-1 (F8 and F10), and 1-3A is about **3.93×** 1-1 (F9). These also give HP ratios only if the cap uses the same fraction of max HP. The fraction is unknown.\n\n## Deep+ HP\n\nStage 1-1 Deep+ only. Do not use these estimates for a standard dungeon.\n\n| Floor | Parent HP | Each smaller Slime’s HP |\n| --- | --- | --- |\n| 4 | ≈1,678 | ≈420 |\n| 5 | ≈2,262 | ≈566 |\n\nSticky Slime also appears in **1-3A Deep+ Floor 7**; its HP there is unknown.\n\n## Other Sticky Slime modifiers\n\n| Modifier | Effect |\n| --- | --- |\n| Commander | Adds damage on hit based on nearby allies. |\n| Iron Shell | Reduces the player’s weapon crit chance. See Scorpion for an exception to guaranteed crit. |\n| Lifesteal | Restores enemy HP when it damages the player. |\n\nRelated: Imp, Stone Plains, Valley, Trap Den.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#sticky-slime"
+    },
+    {
+      "chapter": 41,
+      "id": "imp",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        },
+        {
+          "stage": "1-1",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-1 · Plains"
+        },
+        {
+          "stage": "1-1",
+          "floors": [
+            5,
+            10
+          ],
+          "mode": "deep-plus",
+          "evidence": "observed",
+          "stage_label": "1-1 · Plains"
+        },
+        {
+          "stage": "1-2",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-2 · Valley"
+        },
+        {
+          "stage": "1-3a",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-3A · Trap Den"
+        },
+        {
+          "stage": "1-5",
+          "floors": [
+            1
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-5"
+        }
+      ],
+      "facts": [
+        {
+          "id": "flee",
+          "kind": "ability",
+          "label": "Flees danger",
+          "value": "Ordinary Imps try to flee when threatened.",
+          "evidence": "confirmed",
+          "scope": "Zone 1 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-flee"
+        },
+        {
+          "id": "hit-type",
+          "kind": "ability",
+          "label": "Attack type",
+          "value": "Uses physical attacks. The 1-2 Lifesteal variant heals after dealing damage.",
+          "evidence": "observed",
+          "scope": "Stages 1-2 and 1-5. Floor 1 in Stage 1-5.",
+          "quantity": null,
+          "unit": null,
+          "anchor": "floor-1-imp",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp/floor-1-imp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-hit-type"
+        },
+        {
+          "id": "f1-lethal",
+          "kind": "stat",
+          "label": "Floor 1 lethal damage",
+          "value": "21 in 1-1, 45 in 1-2, 84 in 1-3A.",
+          "evidence": "observed",
+          "scope": "Ordinary Floor 1; not max HP",
+          "quantity": null,
+          "unit": "health damage",
+          "anchor": "floor-1-imp",
+          "series": [
+            {
+              "stage": "1-1",
+              "floor": 1,
+              "damage": 21
+            },
+            {
+              "stage": "1-2",
+              "floor": 1,
+              "damage": 45
+            },
+            {
+              "stage": "1-3a",
+              "floor": 1,
+              "damage": 84
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp/floor-1-imp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-f1-lethal"
+        },
+        {
+          "id": "deep-hp",
+          "kind": "stat",
+          "label": "Deep+ max HP",
+          "value": "≈1,235.",
+          "evidence": "estimated",
+          "scope": "1-1 · Deep+ F5",
+          "quantity": 1235,
+          "unit": "hp",
+          "anchor": "deep-imp",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp/deep-imp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp#fact-deep-hp"
+        }
+      ],
+      "unknown": [
+        "Ordinary max HP",
+        "Base ATK",
+        "Lifesteal percentage"
+      ],
+      "aliases": [
+        "lifesteal imp"
+      ],
+      "related": [
+        "magic-imp",
+        "sticky-slime"
+      ],
+      "name": "Imp",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/imp",
+      "summary_markdown": "**Found in:** Stone Plains (1-1), Valley (1-2), Trap Den (1-3A), and Stage 1-5 (Floor 1).\n\nOrdinary Imps **flee when threatened** and use **physical attacks** in Stages 1-2 and 1-5. In Stage 1-2, the **Lifesteal** variant heals on landed physical hits. Base ATK and the healing percentage are unknown. Magic Imp is a distinct monster.\n\n## Floor 1: Imp\n\n**Lethal damage, not max HP.**\n\n| Standard stage · F1 | Killing damage |\n| --- | --- |\n| 1-1 · Stone Plains | 21 |\n| 1-2 · Valley | 45 |\n| 1-3A · Trap Den | 84 |\n\nOn Floor 1, 1-2 lethal damage is **2.14×** 1-1. This is not an HP or ATK multiplier.\n\n## Deep+ Imp\n\nStage 1-1 Deep+, Floor 5: **≈1,235 HP** (tentative). Do not apply this to Floor 1 or standard mode.\n\nImp also appears on **1-1 Deep+ Floor 10**; its max HP there is unknown.\n\nRelated: Sticky Slime, Stone Plains, Trap Den.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#imp"
+    },
+    {
+      "chapter": 42,
+      "id": "skeleton-archer",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        },
+        {
+          "stage": "1-1",
+          "floors": [
+            4,
+            5
+          ],
+          "mode": "deep-plus",
+          "evidence": "observed",
+          "stage_label": "1-1 · Plains"
+        },
+        {
+          "stage": "1-2",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "1-2 · Valley"
+        }
+      ],
+      "facts": [
+        {
+          "id": "attack",
+          "kind": "ability",
+          "label": "Attack type",
+          "value": "Fires a physical ranged special and backs away if approached.",
+          "evidence": "observed",
+          "scope": "Ranged physical attack in 1-1 and 1-2. Retreat: Zone 1 Monster Compendium.",
+          "quantity": null,
+          "unit": null,
+          "anchor": "skeleton-archer-stats",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer/skeleton-archer-stats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#fact-attack"
+        },
+        {
+          "id": "berserker",
+          "kind": "ability",
+          "label": "Berserker",
+          "value": "Attack rises at or below 50% HP.",
+          "evidence": "confirmed",
+          "scope": "Berserker; exact bonus unknown",
+          "quantity": 50,
+          "unit": "percent hp",
+          "anchor": "skeleton-archer-stats",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer/skeleton-archer-stats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#fact-berserker"
+        },
+        {
+          "id": "deep-hp",
+          "kind": "stat",
+          "label": "Deep+ max HP",
+          "value": "Ordinary: ≈850 (F4), ≈1,146 (F5); Berserker: ≈4,781 (F4).",
+          "evidence": "estimated",
+          "scope": "Stage 1-1 Deep+",
+          "quantity": null,
+          "unit": "hp",
+          "anchor": "skeleton-archer-stats",
+          "series": [
+            {
+              "floor": 4,
+              "variant": "ordinary",
+              "estimate": 850
+            },
+            {
+              "floor": 5,
+              "variant": "ordinary",
+              "estimate": 1146
+            },
+            {
+              "floor": 4,
+              "variant": "berserker",
+              "estimate": 4781
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer/skeleton-archer-stats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer#fact-deep-hp"
+        }
+      ],
+      "unknown": [
+        "Standard-mode max HP",
+        "Base ATK",
+        "Berserker attack increase"
+      ],
+      "aliases": [
+        "archer",
+        "berserker skeleton archer"
+      ],
+      "related": [
+        "sticky-slime",
+        "venomous-skeleton"
+      ],
+      "name": "Skeleton Archer",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/skeleton-archer",
+      "summary_markdown": "**Found in:** Plains (1-1 Deep+) and Valley (1-2).\n\n## Skeleton Archer stats\n\n| Stage / floor | Variant | Estimated max HP |\n| --- | --- | --- |\n| 1-1 Deep+, F4 | Ordinary | ≈850 (tentative) |\n| 1-1 Deep+, F5 | Ordinary | ≈1,146 (tentative) |\n| 1-1 Deep+, F4 | Berserker | ≈4,781 |\n\n**Berserker:** attack increases at 50% HP or below. Exact bonus unknown. The Skeleton Archer uses **physical ranged specials** in 1-1 and 1-2 and backs away when approached. Base ATK is unknown.\n\nRelated: Stone Plains, Valley, Sticky Slime, Imp.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/skeleton-archer",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#skeleton-archer"
+    },
+    {
+      "chapter": 60,
+      "id": "dark-mage",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "explosion",
+          "kind": "ability",
+          "label": "Explosive spell",
+          "value": "Channels an explosive magic attack that inflicts Blind.",
+          "evidence": "confirmed",
+          "scope": "Zone 1 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/dark-mage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#fact-explosion"
+        },
+        {
+          "id": "warning",
+          "kind": "ability",
+          "label": "Respond to the warning",
+          "value": "Break line of sight when the warning appears.",
+          "evidence": "confirmed",
+          "scope": "Zone 1 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/dark-mage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage#fact-warning"
+        }
+      ],
+      "unknown": [
+        "Blind duration",
+        "Specific stages and floors",
+        "Max HP and magic ATK"
+      ],
+      "aliases": [
+        "mage dark"
+      ],
+      "related": [
+        "rot-mage",
+        "skeleton-archer"
+      ],
+      "name": "Dark Mage",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/dark-mage",
+      "summary_markdown": "**Found in:** Zone 1, Stone Plains (Monster Compendium). Exact stages and floors are unknown.\n\nThe Dark Mage charges an explosive **magic** attack that can inflict **Blind**. When the warning appears, break line of sight. Blind duration, base ATK and max HP are unknown.\n\nRelated: Skeleton Archer, Rot Mage.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/dark-mage",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#dark-mage"
+    },
+    {
+      "chapter": 61,
+      "id": "orc-warrior",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "heavy-strike",
+          "kind": "ability",
+          "label": "Heavy Strike",
+          "value": "A telegraphed blow breaks through Defense. Move away when it readies the strike.",
+          "evidence": "confirmed",
+          "scope": "Zone 1 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-warrior",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior#fact-heavy-strike"
+        }
+      ],
+      "unknown": [
+        "Defense bypass amount",
+        "Specific stages and floors",
+        "Max HP and ATK"
+      ],
+      "aliases": [
+        "warrior orc"
+      ],
+      "related": [
+        "forest-orc",
+        "orc-chieftain"
+      ],
+      "name": "Orc Warrior",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-warrior",
+      "summary_markdown": "**Found in:** Zone 1, Stone Plains (Monster Compendium). Exact stages and floors are unknown.\n\nA slow fighter with a telegraphed **Heavy Strike** that can break through Defense. Move out of reach during the wind-up. The amount of Defense bypass is unknown.\n\nRelated: Forest Orc, Orc Chieftain.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-warrior",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-warrior"
+    },
+    {
+      "chapter": 62,
+      "id": "gargoyle",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "dive",
+          "kind": "ability",
+          "label": "Dive",
+          "value": "Circles overhead before diving onto the target.",
+          "evidence": "confirmed",
+          "scope": "Zone 1 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/gargoyle",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#fact-dive"
+        },
+        {
+          "id": "hardening",
+          "kind": "ability",
+          "label": "Stone hardening",
+          "value": "Briefly hardens so attacks have no effect.",
+          "evidence": "confirmed",
+          "scope": "Zone 1 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/gargoyle",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle#fact-hardening"
+        }
+      ],
+      "unknown": [
+        "Hardening trigger and duration",
+        "Specific stages and floors",
+        "Max HP and ATK"
+      ],
+      "aliases": [],
+      "related": [
+        "orc-warrior",
+        "dark-mage"
+      ],
+      "name": "Gargoyle",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/gargoyle",
+      "summary_markdown": "**Found in:** Zone 1, Stone Plains (Monster Compendium). Exact stages and floors are unknown.\n\nCircles overhead, then **dives** onto its target. It sometimes **hardens**, making attacks ineffective briefly. Timing, trigger and damage scaling are unknown.\n\nRelated: Dark Mage, Orc Warrior.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/gargoyle",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#gargoyle"
+    },
+    {
+      "chapter": 46,
+      "id": "goblin-king",
+      "kind": "boss",
+      "locations": [
+        {
+          "stage": "zone-1",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 1 · Stone Plains (Compendium)"
+        },
+        {
+          "stage": "area-1",
+          "floors": null,
+          "mode": "boss",
+          "evidence": "roster",
+          "stage_label": "Area 1 boss"
+        },
+        {
+          "stage": "boss-run",
+          "floors": null,
+          "mode": "boss-run",
+          "evidence": "observed",
+          "note": "T1 Boss Run",
+          "stage_label": "Boss Run"
+        }
+      ],
+      "facts": [
+        {
+          "id": "weak",
+          "kind": "ability",
+          "label": "Longsword weakness",
+          "value": "Longswords are unusually effective against Goblin King.",
+          "evidence": "confirmed",
+          "scope": "Boss card and T1 Boss Run",
+          "quantity": null,
+          "unit": null,
+          "anchor": "goblin-king-interactions",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king/goblin-king-interactions",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#fact-weak"
+        },
+        {
+          "id": "patterns",
+          "kind": "ability",
+          "label": "Traps and adds",
+          "value": "Places traps, summons Red Goblins, and has a ranged magic attack.",
+          "evidence": "observed",
+          "scope": "T1 Boss Run",
+          "quantity": null,
+          "unit": null,
+          "anchor": "goblin-king-interactions",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king/goblin-king-interactions",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king#fact-patterns"
+        }
+      ],
+      "unknown": [
+        "Base HP and ATK",
+        "Longsword weakness multiplier",
+        "Full control thresholds"
+      ],
+      "aliases": [
+        "king goblin"
+      ],
+      "related": [
+        "red-goblin",
+        "orc-chieftain"
+      ],
+      "name": "Goblin King",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/goblin-king",
+      "summary_markdown": "**Found in:** Zone 1, Stone Plains (boss), and its T1 Boss Run.\n\nGoblin King summons minions, places traps, and uses **ranged magic**. It is **weak to Longswords**, including in T1 Boss Run. The damage multiplier and base HP are unknown.\n\n| Mechanic | Effect |\n| --- | --- |\n| Minions | Red Goblins accompany the boss. The fight HUD calls out Break for killing minions. |\n| Split Minions | In Boss Run, choosing this boss upgrade lets a Throwing Goblin split into **two smaller minions**. Do not assume the split without the upgrade. |\n| Other Boss Run upgrades | **Crowded Throw** increases minion throws and active numbers; **Detonator Trap** can detonate traps without a target stepping on them; **Hasty Blink** increases blink frequency. |\n\n## Goblin King interactions\n\nIn Goblin King Boss Run, missing a hit can preserve Relentless Mark stacks against the same target.\n\nRelated: Boss index, Relentless Mark, Stone Plains.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/goblin-king",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#goblin-king"
+    },
+    {
+      "chapter": 50,
+      "id": "pixie",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        },
+        {
+          "stage": "2-3a",
+          "floors": [
+            3
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Mutation Den",
+          "stage_label": "2-3A · Misty Flood"
+        }
+      ],
+      "facts": [
+        {
+          "id": "retreat-heal",
+          "kind": "ability",
+          "label": "Retreat and healing motes",
+          "value": "Retreats when wounded, then uses magic. Healing motes appear on death.",
+          "evidence": "confirmed",
+          "scope": "Zone 2 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/pixie",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#fact-retreat-heal"
+        },
+        {
+          "id": "magic",
+          "kind": "ability",
+          "label": "Ranged special",
+          "value": "Deals ranged magic damage. Multiple Pixie hits can land in one turn.",
+          "evidence": "observed",
+          "scope": "Misty Flood F3, Mutation Den; individual attack rate unknown.",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/pixie",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie#fact-magic"
+        }
+      ],
+      "unknown": [
+        "Max HP",
+        "Base magic ATK",
+        "Individual cast count",
+        "Healing amount and targets"
+      ],
+      "aliases": [],
+      "related": [
+        "leech",
+        "anaconda"
+      ],
+      "name": "Pixie",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/pixie",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh. Also in Stage 2-3A, Misty Flood (Floor 3, Mutation Den).\n\nPixie retreats when wounded, casts **ranged magic**, and releases **healing motes** on death. Multiple Pixie hits can land in a turn; the per-Pixie attack rate and mote healing are unknown.\n\nMax HP and base magic ATK are unknown. Related: Misty Flood, Leech.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/pixie",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#pixie"
+    },
+    {
+      "chapter": 51,
+      "id": "red-goblin",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        },
+        {
+          "stage": "2-3a",
+          "floors": [
+            5,
+            6
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "2-3A · Misty Flood"
+        },
+        {
+          "stage": "boss-run",
+          "floors": null,
+          "mode": "boss-run",
+          "evidence": "observed",
+          "note": "T1 Goblin King adds",
+          "stage_label": "Boss Run"
+        }
+      ],
+      "facts": [
+        {
+          "id": "ranged",
+          "kind": "ability",
+          "label": "Ranged physical special",
+          "value": "Can apply DEF Down.",
+          "evidence": "observed",
+          "scope": "Misty Flood F6",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-ranged"
+        },
+        {
+          "id": "hp-bound",
+          "kind": "stat",
+          "label": "Floor 6 max HP",
+          "value": "1,679–1,850 HP.",
+          "evidence": "estimated",
+          "scope": "Misty Flood F6; full-health target, assuming no other damage, healing or shielding.",
+          "quantity": null,
+          "unit": "hp",
+          "series": [
+            {
+              "stage": "2-3a",
+              "floor": 6,
+              "min": 1679,
+              "max": 1850,
+              "total_damage_each": 1850,
+              "sample_count": 2
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-hp-bound"
+        },
+        {
+          "id": "split",
+          "kind": "ability",
+          "label": "Throwing Goblin split",
+          "value": "Splits into two small minions.",
+          "evidence": "observed",
+          "scope": "T1 Goblin King Boss Run, with Split Minions upgrade",
+          "quantity": 2,
+          "unit": "minions",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-split"
+        },
+        {
+          "id": "rush",
+          "kind": "ability",
+          "label": "Group rush",
+          "value": "Red Goblins rush together in groups.",
+          "evidence": "confirmed",
+          "scope": "Zone 2 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin#fact-rush"
+        }
+      ],
+      "unknown": [
+        "Exact HP",
+        "DEF Down duration and amount",
+        "Base ATK"
+      ],
+      "aliases": [
+        "throwing goblin",
+        "goblin minion"
+      ],
+      "related": [
+        "goblin-king",
+        "leech"
+      ],
+      "name": "Red Goblin",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/red-goblin",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh. Also in Stage 2-3A, Misty Flood (Floors 5 and 6), and as Goblin King Boss Run adds (T1).\n\nThe Zone 2 Monster Compendium describes Red Goblins **rushing in groups**.\n\n| Encounter | Ability or stat |\n| --- | --- |\n| 2-3A · F6 | Ordinary physical attacks; its **ranged physical special** can apply **DEF Down**. |\n| 2-3A · F6 | **Approx. max HP: 1,679–1,850** for a full-health target, assuming no other damage, healing or shielding. Total damage is 1,850; pre-lethal damage reaches 1,678. |\n| Goblin King · Boss Run T1 | Red Goblins appear among the boss’s adds. With the **Split Minions** boss upgrade, the **Throwing Goblin** variant splits into **two small minions**. |\n\nRelated: Misty Flood, Goblin King.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/red-goblin",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#red-goblin"
+    },
+    {
+      "chapter": 48,
+      "id": "leech",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        },
+        {
+          "stage": "2-3a",
+          "floors": [
+            2,
+            3,
+            6,
+            9
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "F3: Mutation Den",
+          "stage_label": "2-3A · Misty Flood"
+        }
+      ],
+      "facts": [
+        {
+          "id": "latch",
+          "kind": "ability",
+          "label": "Latch and drain",
+          "value": "Latches onto targets and drains blood to heal itself.",
+          "evidence": "confirmed",
+          "scope": "Zone 2 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#fact-latch"
+        },
+        {
+          "id": "physical",
+          "kind": "ability",
+          "label": "Attack type",
+          "value": "Deals physical damage. Multiple Leech hits can land in one turn.",
+          "evidence": "observed",
+          "scope": "Misty Flood F3; individual attack rate unknown.",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#fact-physical"
+        },
+        {
+          "id": "hp-bound",
+          "kind": "stat",
+          "label": "Floor 6 max HP",
+          "value": "2,126–2,195 HP.",
+          "evidence": "estimated",
+          "scope": "Misty Flood F6; full-health target, assuming no other damage, healing or shielding.",
+          "quantity": null,
+          "unit": "hp",
+          "series": [
+            {
+              "stage": "2-3a",
+              "floor": 6,
+              "min": 2126,
+              "max": 2195,
+              "total_damage": 2195
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech#fact-hp-bound"
+        }
+      ],
+      "unknown": [
+        "Exact HP",
+        "Per-enemy strike count",
+        "Base ATK",
+        "Healing amount"
+      ],
+      "aliases": [],
+      "related": [
+        "anaconda",
+        "pixie"
+      ],
+      "name": "Leech",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/leech",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh. Also in Stage 2-3A, Misty Flood (Floors 2, 3, 6 and 9; Floor 3 was Mutation Den).\n\nLeech uses physical attacks and **latches on and drains blood to heal itself**. In Misty Flood F3, multiple Leech hits can land in one turn; the per-Leech attack rate is unknown. The heal amount and interval are unknown.\n\n| Stage and floor | Approx. max HP |\n| --- | --- |\n| 2-3A · F6 | **2,126–2,195** · Full-health target, 2,195 total damage (70 lethal), assuming no other damage, healing or shielding. |\n\nRelated: Misty Flood, Pixie, Anaconda.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/leech",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#leech"
+    },
+    {
+      "chapter": 49,
+      "id": "anaconda",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        },
+        {
+          "stage": "2-3a",
+          "floors": [
+            6
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "2-3A · Misty Flood"
+        }
+      ],
+      "facts": [
+        {
+          "id": "attack",
+          "kind": "ability",
+          "label": "Physical attack",
+          "value": "Can apply Slow and ATK Down together.",
+          "evidence": "observed",
+          "scope": "Misty Flood F6; the Monster Compendium advises keeping more than two tiles away.",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/anaconda",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#fact-attack"
+        },
+        {
+          "id": "hp-bound",
+          "kind": "stat",
+          "label": "Floor 6 max HP",
+          "value": "2,514–2,839 HP.",
+          "evidence": "estimated",
+          "scope": "Misty Flood F6; full-health target, assuming no other damage, healing or shielding.",
+          "quantity": null,
+          "unit": "hp",
+          "series": [
+            {
+              "stage": "2-3a",
+              "floor": 6,
+              "min": 2514,
+              "max": 2839,
+              "total_damage": 2839
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/anaconda",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda#fact-hp-bound"
+        }
+      ],
+      "unknown": [
+        "Exact HP",
+        "Base ATK",
+        "Debuff magnitude and fixed duration"
+      ],
+      "aliases": [
+        "snake"
+      ],
+      "related": [
+        "leech",
+        "red-goblin"
+      ],
+      "name": "Anaconda",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/anaconda",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh. Also in Stage 2-3A, Misty Flood (Floor 6).\n\nAnaconda’s physical attack can apply **Slow** and **ATK Down** together on consecutive hits. Stay more than **two tiles** away if possible; exact attack range and effect durations are unknown.\n\n| Stage and floor | Approx. max HP |\n| --- | --- |\n| 2-3A · F6 | **2,514–2,839** · Full-health target, 2,839 total damage (326 lethal), assuming no other damage, healing or shielding. |\n\nRelated: Misty Flood, Leech.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/anaconda",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#anaconda"
+    },
+    {
+      "chapter": 63,
+      "id": "forest-orc",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "heavy-strike",
+          "kind": "ability",
+          "label": "Heavy Strike",
+          "value": "Charges a defense-breaking attack. Create distance when the warning appears.",
+          "evidence": "confirmed",
+          "scope": "Zone 2 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/forest-orc",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc#fact-heavy-strike"
+        }
+      ],
+      "unknown": [
+        "Defense bypass amount",
+        "Specific stages and floors",
+        "Max HP and ATK"
+      ],
+      "aliases": [
+        "orc forest"
+      ],
+      "related": [
+        "orc-warrior",
+        "orc-chieftain"
+      ],
+      "name": "Forest Orc",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/forest-orc",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh (Monster Compendium). Exact stages and floors are unknown.\n\nTelegraphs a **Heavy Strike** that breaks through Defense. The Compendium advises making space during the warning. The amount of Defense bypass and base stats are unknown.\n\nRelated: Orc Warrior, Orc Chieftain.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/forest-orc",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#forest-orc"
+    },
+    {
+      "chapter": 64,
+      "id": "tree-spirit",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        }
+      ],
+      "facts": [
+        {
+          "id": "root",
+          "kind": "ability",
+          "label": "Rooted defense",
+          "value": "Attacks cannot affect it for one turn when it takes root.",
+          "evidence": "confirmed",
+          "scope": "Zone 2 Monster Compendium",
+          "quantity": 1,
+          "unit": "turns",
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/tree-spirit",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#fact-root"
+        },
+        {
+          "id": "tangle",
+          "kind": "ability",
+          "label": "Tangle",
+          "value": "Tangles and Slows nearby targets; the Compendium advises keeping another tile away.",
+          "evidence": "confirmed",
+          "scope": "Zone 2 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/tree-spirit",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit#fact-tangle"
+        }
+      ],
+      "unknown": [
+        "Root trigger",
+        "Slow amount and duration",
+        "Specific stages and floors",
+        "Max HP and ATK"
+      ],
+      "aliases": [],
+      "related": [
+        "forest-orc",
+        "anaconda"
+      ],
+      "name": "Tree Spirit",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/tree-spirit",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh (Monster Compendium). Exact stages and floors are unknown.\n\n| Ability | Compendium description |\n| --- | --- |\n| Rooted defense | When it takes root, attacks do not affect it for **one turn**. |\n| Tangle | Staying nearby can tangle and **Slow** the target. Keep an extra tile of distance; exact range and Slow duration are unknown. |\n\nRelated: Forest Orc, Anaconda.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/tree-spirit",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#tree-spirit"
+    },
+    {
+      "chapter": 47,
+      "id": "orc-chieftain",
+      "kind": "boss",
+      "locations": [
+        {
+          "stage": "zone-2",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 2 · Verdant Marsh (Compendium)"
+        },
+        {
+          "stage": "area-2",
+          "floors": null,
+          "mode": "boss",
+          "evidence": "roster",
+          "stage_label": "Area 2 boss"
+        },
+        {
+          "stage": "boss-run",
+          "floors": null,
+          "mode": "boss-run",
+          "evidence": "observed",
+          "note": "T2 Boss Run",
+          "stage_label": "Boss Run"
+        }
+      ],
+      "facts": [
+        {
+          "id": "patterns",
+          "kind": "ability",
+          "label": "Heavy attacks",
+          "value": "Smashes and boulder throws can knock back; recovery can cost action turns.",
+          "evidence": "observed",
+          "scope": "T2 Boss Run; wall collision and sandstorm deal separate damage.",
+          "quantity": null,
+          "unit": null,
+          "anchor": "boss-run-traits-and-damage",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#fact-patterns"
+        },
+        {
+          "id": "t2r2",
+          "kind": "stat",
+          "label": "Round 2 preview",
+          "value": "×2.04 HP and ×1.46 ATK/DEF.",
+          "evidence": "confirmed",
+          "scope": "T2 Boss Run, Round 2; modifiers rather than base values.",
+          "quantity": null,
+          "unit": "multipliers",
+          "anchor": "boss-run-traits-and-damage",
+          "series": [
+            {
+              "hp_multiplier": 2.04,
+              "atk_multiplier": 1.46,
+              "def_multiplier": 1.46
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#fact-t2r2"
+        },
+        {
+          "id": "slam",
+          "kind": "ability",
+          "label": "Enhanced Slam",
+          "value": "Return to melee range within two turns for a Break reward.",
+          "evidence": "confirmed",
+          "scope": "Smash ↑↑ awakening",
+          "quantity": 2,
+          "unit": "turns",
+          "anchor": "boss-run-traits-and-damage",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain/boss-run-traits-and-damage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain#fact-slam"
+        }
+      ],
+      "unknown": [
+        "Base HP and ATK",
+        "Stagger trigger",
+        "Exact resistance and Break rewards"
+      ],
+      "aliases": [
+        "orc",
+        "chieftain"
+      ],
+      "related": [
+        "goblin-king",
+        "vampire-lord"
+      ],
+      "name": "Orc Chieftain",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/orc-chieftain",
+      "summary_markdown": "**Found in:** Zone 2, Verdant Marsh (boss), and its Boss Run.\n\nOrc Chieftain uses heavy smashes and explosive boulder throws. Its card says its hide deflects blades but offers no protection against magic. It deals **physical ranged damage** and can knock targets back. Base HP, base ATK and resistance multipliers are unknown.\n\n## Boss Run traits and damage\n\n| Conditions | Effect |\n| --- | --- |\n| T2 Round 1: Regenerator | Restores **0.1%** boss HP per turn. |\n| T2 Round 1: Critical Rupture | **×1.20** final weapon damage on crit. |\n| T2 Round 1: knockback | Can cost action turns. Direct physical, wall collision and sandstorm damage are separate effects. |\n| T2 Round 2 preview | **×2.04 HP**, **×1.46 ATK/DEF**. |\n| Cannot keep attacking during recovery | Knockback recovery can cost at least one action. The boss can stagger; the trigger is unknown. |\n| Smash ↑↑ awakening | Enhanced Slam prompts a return to **melee range within two turns** for a Break reward. The Break reward amount is unknown. |\n\n**Boss Run upgrade choices:** **Chain Smash** chains heavy blows and keeps pursuing pulled targets; **Meteor Volley** throws more rocks in volleys, more often; **Angry Rhythm** repeats charges and heavy strikes faster. These are upgrade options, not always-active boss abilities.\n\nRelated: Boss index, damage attribution.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/orc-chieftain",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#orc-chieftain"
+    },
+    {
+      "chapter": 43,
+      "id": "ancient-lizard",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-1",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "3-1 · Cursed Floor"
+        },
+        {
+          "stage": "3-2",
+          "floors": [
+            7
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Sealed Vault; also a Stalwart variant in the stage",
+          "stage_label": "3-2 · Trap Ruins"
+        },
+        {
+          "stage": "3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Reflective variant before Floor 10",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "enrage",
+          "kind": "ability",
+          "label": "Crit Enrage",
+          "value": "A received critical hit doubles the next attack’s damage.",
+          "evidence": "confirmed",
+          "scope": "Ordinary and Stalwart variants",
+          "quantity": 2,
+          "unit": "damage multiplier",
+          "anchor": "ancient-lizard-stats-and-abilities",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard/ancient-lizard-stats-and-abilities",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#fact-enrage"
+        },
+        {
+          "id": "barrier",
+          "kind": "ability",
+          "label": "Scale Barrier",
+          "value": "Defeating it clears Poison and grants temporary immunity.",
+          "evidence": "confirmed",
+          "scope": "Poison clear: Monster Compendium. Immunity: 5 turns in Stage 3-2.",
+          "quantity": 5,
+          "unit": "turns",
+          "anchor": "ancient-lizard-stats-and-abilities",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard/ancient-lizard-stats-and-abilities",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#fact-barrier"
+        },
+        {
+          "id": "max-hp",
+          "kind": "stat",
+          "label": "Max HP",
+          "value": "≈6,165.",
+          "evidence": "estimated",
+          "scope": "Trap Ruins 3-2, Sealed Vault F7",
+          "quantity": 6165,
+          "unit": "hp",
+          "anchor": "ancient-lizard-stats-and-abilities",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard/ancient-lizard-stats-and-abilities",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard#fact-max-hp"
+        }
+      ],
+      "unknown": [
+        "Base ATK",
+        "Reflective scaling",
+        "Whether the poison immunity blocks unrelated debuffs"
+      ],
+      "aliases": [
+        "lizard",
+        "reflective ancient lizard",
+        "stalwart ancient lizard"
+      ],
+      "related": [
+        "scorpion",
+        "venomous-skeleton"
+      ],
+      "name": "Ancient Lizard",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/ancient-lizard",
+      "summary_markdown": "**Found in:** Zone 3, Desert Tomb. Stages: 3-1, Cursed Floor (including F10); Stage 3-2, Trap Ruins; Stage 3-5, Zone 3 Boss.\n\n## Ancient Lizard stats and abilities\n\n| Mechanic | Value or effect |\n| --- | --- |\n| Max HP | ≈6,165 in Stage 3-2, Trap Ruins, Floor 7 (Sealed Vault). Other floors and variants may differ. |\n| Crit Enrage | Being critically hit doubles the Lizard’s next attack damage. Whether a miss consumes the bonus, or further crits stack it, is unknown. |\n| Scale Barrier | Killing a Lizard **clears Poison** and grants **5 turns of poison immunity** in Stage 3-2. |\n| Berserker | The Stage 3-5 Berserker variant gains attack at half HP or below. This is distinct from Crit Enrage. |\n| Stalwart | In Stage 3-2 it can still enrage on a critical hit and grant Scale Barrier on death. Max HP is unknown. |\n| Reflective | Appears before Floor 10 in Stage 3-5. Defeating it grants Scale Barrier. Reflection formula unknown. |\n\nRelated: Scorpion, Stage 3-2, Vampire Lord.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/ancient-lizard",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#ancient-lizard"
+    },
+    {
+      "chapter": 44,
+      "id": "scorpion",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-1",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "3-1 · Cursed Floor"
+        },
+        {
+          "stage": "3-2",
+          "floors": [
+            7
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "3-2 · Trap Ruins"
+        },
+        {
+          "stage": "3-2",
+          "floors": [
+            8
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Elite+ Iron Shell",
+          "stage_label": "3-2 · Trap Ruins"
+        },
+        {
+          "stage": "3-4a",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "3-4A · Cursed Gauntlet"
+        },
+        {
+          "stage": "3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "roster",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "poison",
+          "kind": "ability",
+          "label": "Poison sting",
+          "value": "Its sting Poisons the target; it pursues targets that back away.",
+          "evidence": "confirmed",
+          "scope": "Zone 3 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#fact-poison"
+        },
+        {
+          "id": "freeze",
+          "kind": "interaction",
+          "label": "Ice Vortex",
+          "value": "Ice Vortex freezes the ordinary form, not Elite+ Iron Shell. Crit vulnerability applies to both.",
+          "evidence": "observed",
+          "scope": "Trap Ruins 3-2; ordinary F7 and Elite+ Iron Shell F8",
+          "quantity": null,
+          "unit": null,
+          "anchor": "scorpion-and-iron-shell",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion/scorpion-and-iron-shell",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#fact-freeze"
+        },
+        {
+          "id": "crit",
+          "kind": "ability",
+          "label": "Iron Shell",
+          "value": "Reduces weapon crit chance and can override Broken Luck’s forced crit.",
+          "evidence": "observed",
+          "scope": "Elite+ Iron Shell F8; the reduction amount is unknown",
+          "quantity": null,
+          "unit": null,
+          "anchor": "scorpion-and-iron-shell",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion/scorpion-and-iron-shell",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion#fact-crit"
+        }
+      ],
+      "unknown": [
+        "Max HP",
+        "Base ATK",
+        "Exact crit chance reduction"
+      ],
+      "aliases": [
+        "iron shell scorpion"
+      ],
+      "related": [
+        "ancient-lizard",
+        "venomous-skeleton"
+      ],
+      "name": "Scorpion",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/scorpion",
+      "summary_markdown": "**Found in:** Stage 3-1, Cursed Floor; Stage 3-2, Trap Ruins; Stage 3-4A, Cursed Gauntlet (including Floor 10); Stage 3-5, Zone 3 Boss (stage roster).\n\nIts sting inflicts **Poison**, and it pursues a target that backs away, according to the Zone 3 Monster Compendium.\n\n## Scorpion and Iron Shell\n\n| Stage 3-2 target | Interaction with Ice Vortex |\n| --- | --- |\n| Ordinary · F7 | Freeze and +100 pp crit vulnerability for 3 turns. |\n| Elite+ Iron Shell · F8 | Crit vulnerability applies; Freeze does not. Landed T3 Broken Luck hits can be noncritical before and after the cast. |\n\n**Iron Shell** reduces weapon crit chance and can override Broken Luck’s forced crit. The reduction and the Scorpion’s base HP are unknown.\n\nRelated: Ancient Lizard, Rings, critical-hit model.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#scorpion"
+    },
+    {
+      "chapter": 52,
+      "id": "venomous-skeleton",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-2",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "3-2 · Trap Ruins"
+        },
+        {
+          "stage": "3-4a",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Also appears earlier in the stage",
+          "stage_label": "3-4A · Cursed Gauntlet"
+        },
+        {
+          "stage": "3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "roster",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "poison-cloud",
+          "kind": "ability",
+          "label": "Poison Cloud",
+          "value": "Releases clouds that cause HP loss and then Poison if a target stays in them.",
+          "evidence": "confirmed",
+          "scope": "Zone 3 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/venomous-skeleton",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#fact-poison-cloud"
+        },
+        {
+          "id": "freeze",
+          "kind": "interaction",
+          "label": "Ice Vortex",
+          "value": "Ice Vortex freezes the ordinary form and adds critical vulnerability.",
+          "evidence": "observed",
+          "scope": "Trap Ruins 3-2",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/venomous-skeleton",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton#fact-freeze"
+        }
+      ],
+      "unknown": [
+        "Max HP",
+        "Base ATK",
+        "Poison damage, timer and radius"
+      ],
+      "aliases": [
+        "venom skeleton"
+      ],
+      "related": [
+        "skeleton-archer",
+        "scorpion",
+        "rot-mage"
+      ],
+      "name": "Venomous Skeleton",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/venomous-skeleton",
+      "summary_markdown": "**Found in:** Zone 3, Desert Tomb. Stages: 3-2, Trap Ruins; Stage 3-4A, Cursed Gauntlet (Floor 10 and earlier in the stage); Stage 3-5, Zone 3 Boss (stage roster).\n\nVenomous Skeleton releases **Poison Clouds** that cause HP loss and Poison if a target stays inside. In Stage 3-2, **Ice Vortex freezes the ordinary variant** and applies the ring’s three-turn critical vulnerability.\n\nMax HP, base ATK and Poison scaling are unknown. Related: Trap Ruins, Scorpion.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/venomous-skeleton",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#venomous-skeleton"
+    },
+    {
+      "chapter": 45,
+      "id": "mummy",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "roster",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "seal",
+          "kind": "ability",
+          "label": "Lifesteal Seal",
+          "value": "First contact blocks Lifesteal temporarily. In Stage 3-5: 3 turns.",
+          "evidence": "confirmed",
+          "scope": "Contact trigger: Zone 3 Monster Compendium.",
+          "quantity": 3,
+          "unit": "turns",
+          "anchor": "mummy-abilities",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/mummy/mummy-abilities",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#fact-seal"
+        },
+        {
+          "id": "slow-weak",
+          "kind": "ability",
+          "label": "Slow and weaken",
+          "value": "Contact makes a target sluggish and weakens its attacks.",
+          "evidence": "confirmed",
+          "scope": "Zone 3 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/mummy",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy#fact-slow-weak"
+        }
+      ],
+      "unknown": [
+        "Max HP",
+        "Base ATK and defenses",
+        "Specific floors"
+      ],
+      "aliases": [],
+      "related": [
+        "vampire-lord"
+      ],
+      "name": "Mummy",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/mummy",
+      "summary_markdown": "**Found in:** Zone 3, Desert Tomb. Also listed in the Stage 3-5 roster.\n\n## Mummy abilities\n\n| Ability | Effect |\n| --- | --- |\n| Lifesteal Seal | First contact seals Lifesteal for **3 turns in Stage 3-5**. This does not block all healing. |\n\nContact also slows and weakens targets. The magnitude and duration of these effects, base HP and defenses are unknown. Related: Vampire Lord, healing and Barrier.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/mummy",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#mummy"
+    },
+    {
+      "chapter": 54,
+      "id": "magic-imp",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "roster",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "magic",
+          "kind": "ability",
+          "label": "Ranged magic",
+          "value": "Flees when threatened but sometimes casts magic from a distance.",
+          "evidence": "confirmed",
+          "scope": "Zone 3 Monster Compendium",
+          "quantity": null,
+          "unit": null,
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/magic-imp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#fact-magic"
+        },
+        {
+          "id": "identity",
+          "kind": "location",
+          "label": "Separate roster entry",
+          "value": "Magic Imp has its own name and portrait. Ordinary Imp stats do not carry over.",
+          "evidence": "roster",
+          "scope": "In-game Stage 3-5 roster",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/magic-imp",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp#fact-identity"
+        }
+      ],
+      "unknown": [
+        "Spawn floors",
+        "Cast rate and magic damage",
+        "Max HP and defenses"
+      ],
+      "aliases": [
+        "magicimp"
+      ],
+      "related": [
+        "imp",
+        "rot-mage"
+      ],
+      "name": "Magic Imp",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/magic-imp",
+      "summary_markdown": "**Found in:** Zone 3, Desert Tomb, and the Stage 3-5 stage roster.\n\nMagic Imp is distinct from the ordinary Imp. It flees when threatened but sometimes casts **ranged magic**. Exact floors, cast interval and base stats are unknown.\n\nRelated: Imp, Rot Mage, Vampire Lord.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/magic-imp",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#magic-imp"
+    },
+    {
+      "chapter": 53,
+      "id": "rot-mage",
+      "kind": "monster",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-4a",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "observed",
+          "stage_label": "3-4A · Cursed Gauntlet"
+        },
+        {
+          "stage": "3-5",
+          "floors": null,
+          "mode": "standard",
+          "evidence": "roster",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "blind",
+          "kind": "ability",
+          "label": "Explosive spell",
+          "value": "Channels a ranged magic explosion. A hit inflicts Blind for 3 turns.",
+          "evidence": "confirmed",
+          "scope": "Zone 3 Monster Compendium",
+          "quantity": 3,
+          "unit": "turns",
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/rot-mage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#fact-blind"
+        },
+        {
+          "id": "location",
+          "kind": "location",
+          "label": "Cursed Gauntlet",
+          "value": "Appears in Cursed Gauntlet.",
+          "evidence": "observed",
+          "scope": "Stage 3-4A; exact floor unknown.",
+          "quantity": null,
+          "unit": null,
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/rot-mage",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage#fact-location"
+        }
+      ],
+      "unknown": [
+        "Cast interval and damage",
+        "Max HP and defenses"
+      ],
+      "aliases": [],
+      "related": [
+        "magic-imp",
+        "venomous-skeleton"
+      ],
+      "name": "Rot Mage",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/rot-mage",
+      "summary_markdown": "**Found in:** Zone 3, Desert Tomb. Appears in Stage 3-4A, Cursed Gauntlet, and is listed in the Stage 3-5 roster.\n\nRot Mage channels a ranged **explosive magic spell** that inflicts **Blind for 3 turns on hit**, according to the Monster Compendium. Cast interval, damage and base stats are unknown.\n\nRelated: Venomous Skeleton, Magic Imp, Vampire Lord.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/rot-mage",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#rot-mage"
+    },
+    {
+      "chapter": 36,
+      "id": "vampire-lord",
+      "kind": "boss",
+      "locations": [
+        {
+          "stage": "zone-3",
+          "floors": null,
+          "mode": "zone-roster",
+          "evidence": "roster",
+          "note": "In-game Monster Compendium; exact floors unknown.",
+          "stage_label": "Zone 3 · Desert Tomb (Compendium)"
+        },
+        {
+          "stage": "3-5",
+          "floors": [
+            10
+          ],
+          "mode": "boss",
+          "evidence": "observed",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "dagger-clue",
+          "kind": "interaction",
+          "label": "Dagger interaction",
+          "value": "The Monster Compendium suggests Daggers counter healing from weapon hits.",
+          "evidence": "confirmed",
+          "scope": "Exact effect unknown. Do not assume it stops Life Siphon, Blood Drain or bat merges.",
+          "quantity": null,
+          "unit": null,
+          "anchor": "vampire-lord-quick-stats",
+          "source_type": "in-game monster compendium",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/vampire-lord-quick-stats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-dagger-clue"
+        },
+        {
+          "id": "vl-hp",
+          "kind": "stat",
+          "label": "Max HP",
+          "value": "≈678,000 HP.",
+          "evidence": "estimated",
+          "scope": "Stage 3-5 F10, Path of Elite+, Retreat ↑↑ only",
+          "quantity": 678000,
+          "unit": "hp",
+          "anchor": "vampire-lord-quick-stats",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/vampire-lord-quick-stats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-vl-hp"
+        },
+        {
+          "id": "vl-heal",
+          "kind": "ability",
+          "label": "Phase healing",
+          "value": "Life Siphon 2,440 / 3,660 / 4,880; Blood Drain 4,880 / 7,320 / 9,760.",
+          "evidence": "observed",
+          "scope": "Phases 1 / 2 / 3 of the same Stage 3-5 configuration",
+          "quantity": null,
+          "unit": "hp restored",
+          "anchor": "healing-by-phase",
+          "series": [
+            {
+              "phase": 1,
+              "life_siphon": 2440,
+              "blood_drain": 4880
+            },
+            {
+              "phase": 2,
+              "life_siphon": 3660,
+              "blood_drain": 7320
+            },
+            {
+              "phase": 3,
+              "life_siphon": 4880,
+              "blood_drain": 9760
+            }
+          ],
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/healing-by-phase",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-vl-heal"
+        },
+        {
+          "id": "vl-break",
+          "kind": "interaction",
+          "label": "Ice Vortex",
+          "value": "−15 Break; the main body does not freeze like an ordinary enemy.",
+          "evidence": "observed",
+          "scope": "Stage 3-5 F10, Path of Elite+, Retreat ↑↑; T3 Ice Vortex Ring.",
+          "quantity": 15,
+          "unit": "break reduction",
+          "anchor": "break-and-control",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord/break-and-control",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord#fact-vl-break"
+        }
+      ],
+      "unknown": [
+        "Unawakened or Boss Run HP",
+        "Exact phase thresholds",
+        "Multiple-bat merge scaling"
+      ],
+      "aliases": [
+        "vampire",
+        "vl"
+      ],
+      "related": [
+        "vampire-lords-bats",
+        "orc-chieftain"
+      ],
+      "name": "Vampire Lord",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord",
+      "summary_markdown": "**Found in:** Zone 3, Desert Tomb; Stage 3-5 Floor 10.\n\n\n**Scope:** Stage 3-5, Floor 10, Path of Elite+, Retreat ↑↑ awakening. Estimates below are for that configuration, not Boss Run or other awakenings.\n\n## Vampire Lord quick stats\n\n**Dagger interaction:** The Monster Compendium suggests Daggers counter healing from weapon hits. The exact effect is unknown. Do not assume they stop Life Siphon, Blood Drain or bat-merge healing.\n\n| Mechanic | Value or effect |\n| --- | --- |\n| Boss max HP | ≈678,000 in Stage 3-5 F10, Path of Elite+, Retreat ↑↑. |\n| Bat HP | See the Vampire Lord’s bats entry for the scoped HP estimate and control behavior. |\n| Bat merge | One surviving bat restores 162,640 boss HP. Healing from multiple survivors is unknown. Clearing all bats in a wave weakens the boss and prevents the merge heal. |\n| Phases 2 and 3 | Begin near 60% and 30% HP. Healing back above the threshold need not undo Phase 3. Exact thresholds are unknown. |\n| Blood pools | Phase 3 detonations can coincide with ≈19,500 boss HP restored, separate from normal drain. |\n| Retreat ↑↑ | Mist dashes and wider bloodstains; additional chase/Break mechanics. These are not universal across awakenings. |\n\n## Healing by phase\n\n| Phase | Life Siphon, per event | Blood drain, per event | One of each |\n| --- | --- | --- | --- |\n| 1 | 2,440 | 4,880 | 7,320 |\n| 2 | 3,660 | 7,320 | 10,980 |\n| 3 | 4,880 | 9,760 | 14,640 |\n\nBoth can occur in the same turn. In this awakening, healing can stay the same despite different HP damage to the player. The listed values fit `Siphon ≈ 1,220 × (phase + 1)`, with Blood Drain twice that amount; whether it scales with boss max HP is unknown.\n\n## Break and control\n\n| Trigger | Break effect |\n| --- | --- |\n| Full gauge | ≈100. Depleting the gauge stuns the boss. Bat-wave weakening does not require an empty gauge. |\n| Bat killed | −8 per bat. |\n| Pressure on main body | −10 when the pressure effect triggers; threshold unknown. |\n| Ice Vortex Ring | −15 Break rather than ordinary freeze. The T3 ring lists +100 pp crit vulnerability and −50% DEF for 3 turns; targets can still be missed. |\n| Blood Trail Chase | Approx. −30 for a successful two-turn chase. Other chase lengths may differ. |",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lord"
+    },
+    {
+      "chapter": 55,
+      "id": "vampire-lords-bats",
+      "kind": "summon",
+      "locations": [
+        {
+          "stage": "3-5",
+          "floors": [
+            10
+          ],
+          "mode": "standard",
+          "evidence": "observed",
+          "note": "Summoned by Vampire Lord; not a roaming enemy",
+          "stage_label": "3-5 · Zone 3 Boss"
+        }
+      ],
+      "facts": [
+        {
+          "id": "bat-hp",
+          "kind": "stat",
+          "label": "HP per bat",
+          "value": "≈4,250 HP.",
+          "evidence": "estimated",
+          "scope": "Path of Elite+, Retreat ↑↑",
+          "quantity": 4250,
+          "unit": "hp",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#fact-bat-hp"
+        },
+        {
+          "id": "bat-break",
+          "kind": "ability",
+          "label": "Destroy a bat",
+          "value": "−8 boss Break. Clearing a full wave also weakens the boss.",
+          "evidence": "observed",
+          "scope": "Stage 3-5 F10",
+          "quantity": 8,
+          "unit": "break reduction",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#fact-bat-break"
+        },
+        {
+          "id": "bat-heal",
+          "kind": "ability",
+          "label": "One bat merges",
+          "value": "Restores 162,640 boss HP with one survivor.",
+          "evidence": "observed",
+          "scope": "Stage 3-5 F10, Path of Elite+, Retreat ↑↑",
+          "quantity": 162640,
+          "unit": "hp",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats",
+          "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats#fact-bat-heal"
+        }
+      ],
+      "unknown": [
+        "Multiple-bat merge scaling",
+        "HP in other modes"
+      ],
+      "aliases": [
+        "bat",
+        "bats",
+        "vampire bat",
+        "vampire bats",
+        "bat swarm"
+      ],
+      "related": [
+        "vampire-lord"
+      ],
+      "name": "Vampire Lord’s bats",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lords-bats",
+      "summary_markdown": "**Found in:** Stage 3-5, Floor 10, summoned by Vampire Lord. Regular monsters in other encounters are not covered by these values.\n\nThe boss calls these summons **bats**; their combat label is **Enemy**.\n\n| Behavior | Effect |\n| --- | --- |\n| Per-bat HP | **≈4,250** in Path of Elite+, Retreat ↑↑. This is an estimate, not an exact HP value. |\n| Ice Vortex | Can freeze the bats as ordinary enemies; it reduces the boss’s Break instead of freezing the main body. |\n| Destroy a bat | **−8 boss Break** per bat. Defeating the entire wave also weakens the boss. |\n| Bat survives to merge | With one surviving bat, the merge restores **162,640** boss HP. Healing from multiple survivors is unknown. |\n\nRelated: Vampire Lord, Ice Vortex Ring.",
+      "canonical_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats",
+      "legacy_reference_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference#vampire-lords-bats"
+    }
+  ]
+}

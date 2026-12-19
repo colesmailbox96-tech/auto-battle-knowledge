@@ -1,0 +1,1728 @@
+{
+  "schema_version": 1,
+  "codex_revision": 25,
+  "game": "Auto-Battle Got Me Killed!",
+  "game_version": "iOS v1.0.75",
+  "as_of": "2026-12-17",
+  "reference_type": "Unofficial player wiki",
+  "index_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/",
+  "catalog_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/catalog.json",
+  "bestiary_url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary.json",
+  "entries": [
+    {
+      "id": "crit-chain",
+      "question": "How does Crit Chain work?",
+      "topic": "Combat",
+      "answer": "Crit Chain is a Keystone boon that gives a 75% chance of an extra attack after a critical hit. Extra attacks can trigger more attacks. A miss can end the chain; the base card lists a limit of three.",
+      "scope": "The 75% is the chance after an eligible crit, not the chance per attempted swing.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Why accuracy matters",
+          "text": "The starting attempt must land and crit to roll for an extra attack. The same principle applies to follow-ups. Higher accuracy helps both the opening hit and every follow-up; increased critical damage changes damage but does not itself make the next attack fire."
+        },
+        {
+          "heading": "A simple expectation, not a game guarantee",
+          "text": "With hit chance p, critical chance c conditional on a hit, identical independent attempts and no cap, q = 0.75 × p × c. Expected attempts per starting strike are 1 ÷ (1 − q). At 75% hit chance and 100% crit chance on a hit, that is about 2.29 attempts and 1.71 landed hits, not 2.29 guaranteed attacks."
+        },
+        {
+          "heading": "Compare in the calculator",
+          "text": "Use your target's actual hit odds if you have them. Set a cap in the calculator for a bounded scenario. Follow-ups with different hit rates or damage need separate inputs in a more detailed model."
+        }
+      ],
+      "references": [
+        {
+          "title": "Crit Chain boon card",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crit-chain"
+        },
+        {
+          "title": "Accuracy and Evasion",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        },
+        {
+          "title": "Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        },
+        {
+          "title": "Critical-hit reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
+        },
+        {
+          "title": "Which boons give the most damage?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons"
+        }
+      ]
+    },
+    {
+      "id": "accuracy-evasion",
+      "question": "What are the Accuracy and Evasion caps?",
+      "topic": "Combat",
+      "answer": "The listed Accuracy cap is 95% generally and 85% for Greatswords. Evasion is capped at 95% in regular dungeons and at 85% in Endless. Trap evasion from DEX can reach 90%.",
+      "scope": "These are listed limits, not guaranteed odds against a specific enemy.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion",
+      "table": {
+        "heading": "Listed limits",
+        "cols": [
+          "Stat",
+          "Where it applies",
+          "Cap"
+        ],
+        "rows": [
+          [
+            "Accuracy",
+            "General weapon attacks",
+            "95%"
+          ],
+          [
+            "Accuracy",
+            "Greatswords",
+            "85%"
+          ],
+          [
+            "Evasion",
+            "Regular dungeons",
+            "95%"
+          ],
+          [
+            "Evasion",
+            "Endless Dungeon",
+            "85%"
+          ],
+          [
+            "Trap evasion",
+            "From DEX",
+            "90%"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Rating is not a percentage",
+          "text": "The lobby's HIT and EVA values are ratings. For the displayed percentages, open detailed Character Info. Its benchmark is an ordinary Stone Plains enemy; the actual combat roll depends on your target and conditions."
+        },
+        {
+          "heading": "Accuracy is not critical chance",
+          "text": "A critical modifier cannot turn a missed strike into a hit. Effects such as Crit Chain and landed-hit stacks depend on connecting first; extra displayed Crit Damage does not solve a hit-rate bottleneck."
+        },
+        {
+          "heading": "Does the normal Evasion cap apply to dungeon traps?",
+          "text": "No. The listed DEX-based trap evasion cap is 90%. Normal enemy evasion is a separate stat capped at 95% in regular dungeons and 85% in Endless. Do not use the lobby benchmark as the chance to evade a trap."
+        }
+      ],
+      "references": [
+        {
+          "title": "Core stat reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2"
+        },
+        {
+          "title": "Crit Chain",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain"
+        },
+        {
+          "title": "Dagger and other weapon patterns",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes"
+        },
+        {
+          "title": "How does critical damage work?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
+        },
+        {
+          "title": "Which stats should a beginner raise first?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats"
+        },
+        {
+          "title": "Trap Ruins 3-2 clear guide",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-2"
+        },
+        {
+          "title": "All stage conditions",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stage-conditions/"
+        }
+      ]
+    },
+    {
+      "id": "weapon-classes",
+      "question": "How do the four weapon classes attack?",
+      "topic": "Combat",
+      "answer": "Daggers make two separately rolled 45% strikes, Longswords normally attack one target, Greatswords trade accuracy for critical damage, and Axes attack up to eight adjacent tiles at 80% Weapon Damage. Named gear and Traits can change the standard patterns.",
+      "scope": "Standard weapon-class rules, before item and Trait exceptions.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes",
+      "table": {
+        "heading": "Standard class patterns",
+        "cols": [
+          "Class",
+          "Attack pattern",
+          "Important modifier"
+        ],
+        "rows": [
+          [
+            "Dagger",
+            "Two separately rolled strikes, 45% each",
+            "+10% Crit Chance on the class guide"
+          ],
+          [
+            "Longsword",
+            "Single target",
+            "Named traits and equipment can change the action"
+          ],
+          [
+            "Greatsword",
+            "Standard weapon strike",
+            "Accuracy −10%; Crit Damage 200%; 85% listed Accuracy cap"
+          ],
+          [
+            "Axe",
+            "Up to eight adjacent tiles",
+            "80% Weapon Damage"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "A Dagger doesn't roll once for the whole turn",
+          "text": "One strike can hit while the other misses. A landed strike can trigger eligible on-hit effects, and either strike can crit. Quick Recovery Rank 3 adds 12% damage to strike two. Flowing Edge adds +10 Accuracy at Rank 2 or +15 at Rank 3 to strike two if the first hits."
+        },
+        {
+          "heading": "Compare damage per action to damage per hit",
+          "text": "The 45% factors describe the individual strikes. Don't expect both to land, especially on foes that are hard to hit. An Axe's adjacent targeting is not extra single-target damage unless the weapon says so."
+        },
+        {
+          "heading": "Which on-hit questions depend on dagger’s two strikes?",
+          "text": "A standard dagger has two chances to land a hit. That does not prove every boon advances twice per action. Relentless Mark’s per-dagger-action counting is not isolated."
+        }
+      ],
+      "references": [
+        {
+          "title": "Dagger mechanics",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/3"
+        },
+        {
+          "title": "Quick Recovery",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery"
+        },
+        {
+          "title": "Flowing Edge",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge"
+        },
+        {
+          "title": "Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        },
+        {
+          "title": "What is the best dagger for your build?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        },
+        {
+          "title": "Which stats should a beginner raise first?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats"
+        },
+        {
+          "title": "Relentless Mark: what counts as a stack?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark"
+        }
+      ]
+    },
+    {
+      "id": "broken-luck",
+      "question": "How does Broken Luck's forced critical hit work?",
+      "topic": "Combat",
+      "answer": "Broken Luck's No-Crit Blade ordinarily makes a landed weapon strike a critical hit, but changes the base critical multiplier to 75% of normal damage (86.25% on the starred T3 card). Bonus Crit Damage still adds to that base. This does not make the attack unable to miss.",
+      "scope": "Broken Luck weapon effect; the 86.25% value applies to the starred T3 card.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck",
+      "table": null,
+      "sections": [
+        {
+          "heading": "What overrides the forced crit?",
+          "text": "Iron Shell can make a Broken Luck strike land without critting. Conversely, making the target more vulnerable to crits does not help a strike that misses. Check the enemy modifier and your hit rate before applying a guaranteed-crit assumption."
+        },
+        {
+          "heading": "How much ATK do stats buy?",
+          "text": "For the T3 roll with +156% ATK, approximate displayed ATK = round((1.6 × STR + 0.4 × DEX) × 2.56). Use total displayed STR and DEX including gear. That is a 4:1 STR-to-DEX weighting for raw ATK, not a rule for damage dealt. DEX has other effects and a different roll can have a different multiplier."
+        }
+      ],
+      "references": [
+        {
+          "title": "Broken Luck cards",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck"
+        },
+        {
+          "title": "Accuracy and Evasion",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        },
+        {
+          "title": "Bestiary: Scorpion and Iron Shell",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/scorpion"
+        },
+        {
+          "title": "Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        }
+      ]
+    },
+    {
+      "id": "weapon-damage",
+      "question": "What does Estimated Weapon Damage include?",
+      "topic": "Combat",
+      "answer": "Estimated Weapon Damage is the character panel's estimate for one normal weapon attack. It includes current applicable bonuses, but not the target's Defense or target-specific effects. It is not a prediction of a final combat hit.",
+      "scope": "Character Info panel; hit chance, crit, target damage factors and final in-combat triggers still matter.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage",
+      "table": null,
+      "sections": [
+        {
+          "heading": "How flat damage enters the estimate",
+          "text": "Flat Weapon Damage is added after Weapon Damage multipliers. One stage 1-1 panel example is 257 Weapon ATK + 30 Destructive Instinct flat damage + 2 flat amplification = 289, with Gear Effect and Final multipliers both at ×1.00. That example cannot tell you how non-unit Gear Effect and Final multipliers are ordered."
+        },
+        {
+          "heading": "Enter the right number for the question",
+          "text": "Use a normal, noncritical result as the starting amount for damage comparisons. If you enter damage already dealt against the same target, do not apply that target's mitigation a second time. Keep a single strike separate from a multi-strike action."
+        }
+      ],
+      "references": [
+        {
+          "title": "Core stat reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2"
+        },
+        {
+          "title": "Calculation inputs",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/71"
+        },
+        {
+          "title": "Destructive Instinct",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/destructive-instinct"
+        },
+        {
+          "title": "Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        },
+        {
+          "title": "How does critical damage work?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
+        }
+      ]
+    },
+    {
+      "id": "crit-lotto",
+      "question": "What does Crit Lotto do on Gambler's Notch?",
+      "topic": "Combat",
+      "answer": "Gambler's Notch rolls a variable Weapon Damage adjustment when a hit crits. The endpoints depend on tier. For example, T3 lists −53.9% to +388.5%. Those endpoints do not reveal the average roll.",
+      "scope": "Listed crit-only damage adjustments, not crit chance; other tiers and variants may have different limits.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto",
+      "table": {
+        "heading": "Crit Lotto endpoints by tier",
+        "cols": [
+          "Tier",
+          "Low adjustment",
+          "High adjustment"
+        ],
+        "rows": [
+          [
+            "T1",
+            "−30.8%",
+            "+222%"
+          ],
+          [
+            "T2",
+            "−42.35%",
+            "+305.25%"
+          ],
+          [
+            "T3",
+            "−53.9%",
+            "+388.5%"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Don't use the midpoint as a game rule",
+          "text": "The range would imply a midpoint average only under additional assumptions about how the game picks rolls. The distribution is unknown. A high damage number in the result screen is not a typical hit."
+        },
+        {
+          "heading": "What you can calculate",
+          "text": "For one normal strike at hit probability p, conditional crit probability c, normal landed damage B and critical multiplier C, the ordinary expectation is p × B × [1 + c × (C − 1)]. With Crit Lotto, use the average Lotto multiplier for the critical term if you know it; the calculator does not estimate that distribution."
+        }
+      ],
+      "references": [
+        {
+          "title": "Gambler's Notch cards",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch"
+        },
+        {
+          "title": "Critical-hit model",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
+        },
+        {
+          "title": "Crit Chain",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain"
+        },
+        {
+          "title": "What is the best dagger for your build?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        }
+      ]
+    },
+    {
+      "id": "crit-charge",
+      "question": "How does Crit Charge work on Edged Iron Plate?",
+      "topic": "Equipment",
+      "answer": "Edged Iron Plate's Crit Charge adds 20 percentage points of Crit Chance for a hit taken, up to a +140-point bonus. Landing a crit spends 20 points from that bonus.",
+      "scope": "Crit Charge on Edged Iron Plate; the accumulated bonus is separate from other sources of crit chance.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Barrier can still charge it",
+          "text": "An incoming hit can build a stack even if Barrier absorbs all its HP damage. Evading avoids the hit, which is useful for survival and Counterattack Armor but may leave fewer hits to charge this effect."
+        },
+        {
+          "heading": "Daggers can spend charge on both strikes",
+          "text": "Standard Dagger strikes are separate rolls. A critical first strike can consume charge before the second strike. Don't apply a single starting Crit Chance to both strikes when the bonuses change between them."
+        }
+      ],
+      "references": [
+        {
+          "title": "Edged Iron Plate cards",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/edged-iron-plate"
+        },
+        {
+          "title": "Armor effects",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6"
+        },
+        {
+          "title": "Weapon class patterns",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes"
+        },
+        {
+          "title": "Mirror's Grace",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor"
+        }
+      ]
+    },
+    {
+      "id": "counterattack-armor",
+      "question": "How does Mirror's Grace counterattack?",
+      "topic": "Equipment",
+      "answer": "Mirror's Grace immediately counters an eligible evade. The listed counter deals 80% Weapon Damage on T1, 140% on T3, and 200% on the highest listed T11 +1 card. It uses the value on the equipped roll.",
+      "scope": "The listed percentages are of Weapon Damage. Exact eligible special attacks and whether counters can crit are unknown.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor",
+      "table": {
+        "heading": "Listed counterattack multipliers",
+        "cols": [
+          "Mirror's Grace card",
+          "On-evade counter"
+        ],
+        "rows": [
+          [
+            "T1 with Counterattack Armor",
+            "80% Weapon Damage"
+          ],
+          [
+            "T3 or T3 +2",
+            "140% Weapon Damage"
+          ],
+          [
+            "T11 +1",
+            "200% Weapon Damage"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Evasion can also deal damage",
+          "text": "The effect triggers on an eligible evade, not on every incoming attack. Its counter can finish an enemy. An end-of-run damage credit can overlap with other effects, so don't read the credited total as a separate marginal gain."
+        },
+        {
+          "heading": "Check the named effect on your roll",
+          "text": "A stats-only T1 Mirror's Grace card is listed separately. The item name isn't enough to conclude you have Counterattack Armor."
+        }
+      ],
+      "references": [
+        {
+          "title": "Mirror's Grace cards",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/mirrors-grace"
+        },
+        {
+          "title": "Evasion caps",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        },
+        {
+          "title": "Damage attribution",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/13"
+        }
+      ]
+    },
+    {
+      "id": "ring-activation",
+      "question": "What determines when Ring skills activate?",
+      "topic": "Equipment",
+      "answer": "A Ring can auto-cast when you have enough MP, its cooldown is ready, and its individual trigger and activation conditions are met. MP alone does not guarantee a cast. INT affects activation chance, MP recovery and listed Ring scaling.",
+      "scope": "General Ring rules; cost, cooldown, bonus activation and targeting depend on the individual card.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Know your MP rate",
+          "text": "Base MP recovery per turn includes 1% of max MP plus an INT term. The exact INT term is unknown. Buff Ring duration can reach 3× the base duration, except for the Regeneration Ring."
+        },
+        {
+          "heading": "Cooldown and damage are different levers",
+          "text": "Ring Feedback reduces Ring cooldown by 1 on a weapon hit. A shorter cooldown still won't help on a turn you lack MP or miss the trigger. Burning Hand is a separate effect: after using a Ring, it adds +210% damage to the next weapon attack."
+        },
+        {
+          "heading": "Look for the cost on the exact roll",
+          "text": "Examples are 14 MP for T2 Swiftness Ring and 18 MP for the T3 Ice Vortex Ring. Those are not general activation costs across rings or tiers."
+        }
+      ],
+      "references": [
+        {
+          "title": "Ring catalog",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/#ring"
+        },
+        {
+          "title": "Ring Feedback",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/ring-feedback"
+        },
+        {
+          "title": "Burning Hand",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/burning-hand"
+        },
+        {
+          "title": "Ice Vortex and Break",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex"
+        },
+        {
+          "title": "Ring mechanics",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/7"
+        }
+      ]
+    },
+    {
+      "id": "ice-vortex",
+      "question": "How do Ice Vortex, Freeze and Break interact?",
+      "topic": "Equipment",
+      "answer": "T3 Ice Vortex costs 18 MP and lists +100 percentage points of crit vulnerability and −50% DEF for 3 turns. It can freeze ordinary enemies. Against the Stage 3-5 Retreat ↑↑ Vampire Lord, it reduces Break by 15 rather than freezing the main body.",
+      "scope": "Ring values refer to the T3 card. The −15 Break behavior is specific to the listed Vampire Lord encounter.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Freeze, Break and hit chance are separate",
+          "text": "Some bosses and tougher variants don't accept ordinary Freeze. When a boss's Break gauge is depleted, it can be stunned; inflicting crit vulnerability does not prevent your attack from missing."
+        },
+        {
+          "heading": "Targeting the boss versus its summons",
+          "text": "Vampire Lord's bats can freeze as ordinary enemies. Their death separately subtracts 8 boss Break per bat in that encounter. Clearing the full wave prevents its merge heal."
+        }
+      ],
+      "references": [
+        {
+          "title": "Ice Vortex Ring mechanics",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/7"
+        },
+        {
+          "title": "Vampire Lord healing and Break",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing"
+        },
+        {
+          "title": "Bestiary: Vampire Lord",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord"
+        }
+      ]
+    },
+    {
+      "id": "elite-plus",
+      "question": "Which enemies count as Elite+?",
+      "topic": "Dungeons",
+      "answer": "For gear and boon effects, Elite+ includes Mutated, Elite, Super Elite and Boss enemies. It identifies eligible targets, not a shared stat multiplier or a promise that every status effect works on a boss.",
+      "scope": "In-game Help explicitly describes gear and boon target eligibility. It does not establish that all Traits use the same rule.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus",
+      "table": {
+        "heading": "Named enemy modifiers",
+        "cols": [
+          "Modifier",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "Lifesteal",
+            "Heals the enemy when it damages the player."
+          ],
+          [
+            "Berserk",
+            "Increases enemy Attack at 50% HP or below."
+          ],
+          [
+            "Command",
+            "More other enemies nearby increase its attack damage."
+          ],
+          [
+            "Reflect",
+            "Returns part of damage taken, including physical damage, to the player."
+          ],
+          [
+            "Sturdy",
+            "Caps damage from each individual hit."
+          ],
+          [
+            "Ironclad",
+            "Greatly reduces player weapon critical-hit chance."
+          ],
+          [
+            "Grudge",
+            "Gains Attack when another nearby enemy dies, up to 4 stacks."
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Read the actual tag",
+          "text": "Stalwart likewise limits damage per hit, and Iron Shell reduces weapon crit chance. Don't infer an exact cap fraction, crit reduction or universal HP multiplier from the name. Higher enemy grades can change stats and the strength of a special ability."
+        },
+        {
+          "heading": "Grade and modifier are different",
+          "text": "Mutated enemies have higher HP, ATK and DEF than ordinary versions. Elite enemies have named special abilities, and Super Elite enemies can have stronger versions of those effects. The same modifier name does not make two stages numerically interchangeable."
+        }
+      ],
+      "references": [
+        {
+          "title": "Elite+ reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/65"
+        },
+        {
+          "title": "Stalwart and HP scaling",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling"
+        },
+        {
+          "title": "Bestiary",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference"
+        },
+        {
+          "title": "Which boons give the most damage?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons"
+        }
+      ]
+    },
+    {
+      "id": "enemy-hp-scaling",
+      "question": "Does Stalwart reveal how enemy HP scales?",
+      "topic": "Dungeons",
+      "answer": "Stalwart caps damage per hit, not per action. On matched Sticky Slimes in standard Path of Elite+, the cap was about 2.1× higher in 1-2 than 1-1 at Floors 8 and 10. That suggests the same HP ratio only if the cap fraction is unchanged.",
+      "scope": "Matched Sticky Slime variants only. These are per-hit damage caps, not HP totals or a universal stage multiplier.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/enemy-hp-scaling",
+      "table": {
+        "heading": "Matched Sticky Slime damage caps",
+        "cols": [
+          "Floor",
+          "Stage 1-1",
+          "Stage 1-2",
+          "Stage 1-3A"
+        ],
+        "rows": [
+          [
+            "8",
+            "80",
+            "169",
+            "Not listed"
+          ],
+          [
+            "9",
+            "101",
+            "Not listed",
+            "397"
+          ],
+          [
+            "10",
+            "136",
+            "288",
+            "Not listed"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Why a killing hit isn't max HP",
+          "text": "A finishing hit can be clipped to remaining HP. The Floor 1 Sticky Slime kill amounts of 39 in 1-1 and 83 in 1-2 are lethal damage, not exact max HP. Unless an HP number is displayed, previous hits and the remaining HP before the killing blow matter."
+        },
+        {
+          "heading": "Don't combine different modes or variants",
+          "text": "Standard, Deep+ and Boss Run have different scopes. The Deep+ Sticky Slime HP estimates cannot replace unknown standard values. Exact enemy ATK and Defense scaling are not established by these cap ratios."
+        }
+      ],
+      "references": [
+        {
+          "title": "Bestiary: Sticky Slime",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/sticky-slime"
+        },
+        {
+          "title": "Bestiary: Imp",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/imp"
+        },
+        {
+          "title": "Elite+ mechanics",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus"
+        },
+        {
+          "title": "Deep and Deep+",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus"
+        }
+      ]
+    },
+    {
+      "id": "vampire-lord-healing",
+      "question": "How do you deal with Vampire Lord's healing?",
+      "topic": "Dungeons",
+      "answer": "Clear Vampire Lord's summoned bats before they merge. In the Stage 3-5, Floor 10 Retreat ↑↑ encounter, a single surviving bat restored 162,640 HP. A complete bat-wave clear prevents that merge heal and weakens the boss.",
+      "scope": "Numerical values apply to Stage 3-5 Floor 10, Path of Elite+, Retreat ↑↑. Other awakenings and Boss Run can differ.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vampire-lord-healing",
+      "table": {
+        "heading": "Drain healing per event",
+        "cols": [
+          "Phase",
+          "Life Siphon",
+          "Blood Drain"
+        ],
+        "rows": [
+          [
+            "1",
+            "2,440",
+            "4,880"
+          ],
+          [
+            "2",
+            "3,660",
+            "7,320"
+          ],
+          [
+            "3",
+            "4,880",
+            "9,760"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Daggers help with one source, not necessarily all",
+          "text": "The in-game Monster Compendium suggests Daggers counter healing from weapon hits. The exact effect is unknown. Do not assume Daggers shut off Life Siphon, Blood Drain or a merge. Life Siphon and Blood Drain can occur on the same turn."
+        },
+        {
+          "heading": "Use Break to create an opening",
+          "text": "The boss's full Break gauge is about 100. A bat kill subtracts 8 Break, and Ice Vortex subtracts 15 from the boss instead of applying ordinary Freeze. Clearing the wave can weaken the boss even when its Break gauge is not empty. Boss HP is approximately 678,000 in this configuration; that is not a general Vampire Lord value."
+        },
+        {
+          "heading": "Does a dagger stop all of Vampire Lord’s healing?",
+          "text": "No. The Compendium points to daggers for healing tied to his weapon hits. That does not establish that a dagger stops Life Siphon, Blood Drain, or the heal from merging bats. Clear the bats before the merge, then spend damage during the opening."
+        }
+      ],
+      "references": [
+        {
+          "title": "Bestiary: Vampire Lord",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lord"
+        },
+        {
+          "title": "Bestiary: Vampire Lord's bats",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/monsters/vampire-lords-bats"
+        },
+        {
+          "title": "Ice Vortex and Break",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ice-vortex"
+        },
+        {
+          "title": "Full boss entry",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#enemy/vampire-lord"
+        },
+        {
+          "title": "Beat Vampire Lord in 3-5",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/3-5"
+        },
+        {
+          "title": "Vampire Lord dagger build",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/vampire-dagger"
+        }
+      ]
+    },
+    {
+      "id": "extraction",
+      "question": "How does extraction work in a normal dungeon?",
+      "topic": "Progression",
+      "answer": "Pressing Extract mid-run creates an Escape Route on the next floor. Reach it to keep your gear and Gold. You can't use mid-run Extract on the final floor; leaving after a successful clear is a separate choice.",
+      "scope": "Standard dungeon rules. Boss Run and Endless have their own extraction windows.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Plan for the run to the exit",
+          "text": "Selecting Extract does not immediately remove you from danger. Keep enough health and resources to reach the Escape Route. Stage 3-5 can have an escape route spanning three floors."
+        },
+        {
+          "heading": "What happens if you die?",
+          "text": "Earned EXP persists, but gear and Gold are at risk. Lost Epic-or-higher gear equipped when you entered may qualify for Cathedral Gear Recovery. If a rewind is available, Continue resumes the same run 10 turns earlier with full HP and MP. Replay instead starts a new run on that stage."
+        }
+      ],
+      "references": [
+        {
+          "title": "Extraction reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/20/extraction-risk"
+        },
+        {
+          "title": "Gear Recovery",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery"
+        },
+        {
+          "title": "Boss Run",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/boss-run"
+        },
+        {
+          "title": "Endless safe returns",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon"
+        }
+      ]
+    },
+    {
+      "id": "gear-recovery",
+      "question": "Which lost gear can you recover at the Cathedral?",
+      "topic": "Progression",
+      "answer": "Gear Recovery can recover Epic-or-higher items that were equipped when you entered and were later lost. Items first acquired during that run are not eligible. The Cathedral tracks up to 10 eligible items; you can pin up to 3.",
+      "scope": "Cathedral → Gear Recovery. The location requirement follows the item's original tier, not its infused tier.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery",
+      "table": {
+        "heading": "What the three quest types require",
+        "cols": [
+          "Quest type",
+          "How it counts"
+        ],
+        "rows": [
+          [
+            "Cumulative",
+            "Eligible progress carries over across runs."
+          ],
+          [
+            "Instant Completion",
+            "Meet the requirement within one run; no stage clear required."
+          ],
+          [
+            "Clear Required",
+            "Meet the requirement and clear Floor 10 of the specified Normal stage."
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Pin the items you want back most",
+          "text": "When storage is full, the oldest unpinned item is overwritten first. All stored quests may progress in parallel. When you claim a completed item, the Vault receives its infusion, random stats and Gear Trait upgrades intact."
+        },
+        {
+          "heading": "Mode restrictions",
+          "text": "Cumulative and Instant Completion quests can count in Deep and Deep+. Only entry objectives count in Boss Run. Check the item's objective and location rather than assuming any run counts."
+        }
+      ],
+      "references": [
+        {
+          "title": "Gear Recovery reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/66"
+        },
+        {
+          "title": "Extraction",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction"
+        },
+        {
+          "title": "Deep and Deep+",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus"
+        }
+      ]
+    },
+    {
+      "id": "stat-reset",
+      "question": "How much does a Stat Reset cost?",
+      "topic": "Progression",
+      "answer": "A Stat Reset refunds every allocated stat point. Cost is allocated points multiplied by the Gold-per-point rate for the highest Zone reached. Unspent points are free and resetting Traits is a different action.",
+      "scope": "Permanent character stats in the lobby; does not describe Trait refunds.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset",
+      "table": {
+        "heading": "Gold per allocated point",
+        "cols": [
+          "Highest Zone reached",
+          "Gold per point"
+        ],
+        "rows": [
+          [
+            "1",
+            "20"
+          ],
+          [
+            "2",
+            "40"
+          ],
+          [
+            "3",
+            "60"
+          ],
+          [
+            "4",
+            "80"
+          ],
+          [
+            "5",
+            "100"
+          ],
+          [
+            "6",
+            "120"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Example",
+          "text": "If your highest Zone is 3 and you've allocated 100 points, a reset costs 100 × 60 = 6,000 Gold. Returning to an earlier dungeon does not change which rate applies."
+        },
+        {
+          "heading": "What to compare before reallocating",
+          "text": "STR and DEX attack coefficients differ by weapon setup. HP increases your margin against damage spikes; hit rate and critical behavior can also change the practical outcome. Use your character-panel numbers and exact gear rather than copying one universal stat split."
+        }
+      ],
+      "references": [
+        {
+          "title": "Stat reset reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/2/stat-reset-cost"
+        },
+        {
+          "title": "Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        },
+        {
+          "title": "Trait reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/#trait"
+        },
+        {
+          "title": "Which stats should a beginner raise first?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats"
+        }
+      ]
+    },
+    {
+      "id": "deep-and-deep-plus",
+      "question": "How do you unlock Deep+ and use Echoes?",
+      "topic": "Progression",
+      "answer": "After a Normal stage clear, you can risk the run's rewards by entering Deep. Spend 10 Echoes there to unlock Deep+ for that specific stage. Deep+ skips the Normal floors and starts at Deep Floor 1 with ×2.0 risk and enhanced enemies.",
+      "scope": "Deep and Deep+ after a Normal stage clear; not the Endless Dungeon exchange.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus",
+      "table": {
+        "heading": "Infusion and rewards",
+        "cols": [
+          "Option",
+          "Cost or effect"
+        ],
+        "rows": [
+          [
+            "Unlock Deep+",
+            "10 Echoes; permanently unlocks that Stage's Deep+"
+          ],
+          [
+            "Deep Infusion",
+            "5 Echoes; one +1 Tier infusion up to T7"
+          ],
+          [
+            "Deep+ Infusion+",
+            "5 Potent Echoes; another +1 Tier on already infused gear, up to T8"
+          ],
+          [
+            "Deep+ statues",
+            "Two per floor; one additional Core Boon statue on Floors 1–3"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Risk and boon families",
+          "text": "After every floor, choose whether to continue or exchange Echoes and leave. When choosing a boon, the unchosen boons and their whole families are excluded for the rest of that Deep or Deep+ challenge; this is not the rule for Normal stages."
+        },
+        {
+          "heading": "Infusion eligibility",
+          "text": "An item's original Tier can't exceed the Tier of the cleared Deep Zone. Infusion improves gear stats, not the named gear trait. Endless Infusion uses separate costs and eligibility."
+        }
+      ],
+      "references": [
+        {
+          "title": "Deep and Deep+ full rules",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/68"
+        },
+        {
+          "title": "Endless Dungeon",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon"
+        },
+        {
+          "title": "Gear Recovery",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-recovery"
+        }
+      ]
+    },
+    {
+      "id": "boss-run",
+      "question": "What carries over into Boss Run?",
+      "topic": "Dungeons",
+      "answer": "Boss Run is a seven-round gauntlet against a previously defeated boss. Your level, stats, Traits and equipped Special Potion carry over. Your lobby gear and Passive Boons do not; you draft them during the challenge.",
+      "scope": "Boss Run mode. Different entry Tiers can change boss power, item tier and rewards.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/boss-run",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Drafting and potions",
+          "text": "You start with 6 Echoes and earn another 6 per boss defeat. Draft a Weapon, Armor, Ring or Boon from three candidates; repeating a category in the same round costs 1, then 2, then 3 Echoes and so on. Advancing refills HP, MP and all regular potions."
+        },
+        {
+          "heading": "When to cash out",
+          "text": "After a boss defeat you can proceed or choose Mid-Run Extract, not during a fight. In Round 5, the boss's Unique Gear costs 5 Echoes; retain it by extracting safely or clearing the final round. A loss or abandonment preserves earned EXP but loses Gold and gear obtained in the challenge."
+        },
+        {
+          "heading": "Unlocking the next Tier",
+          "text": "Clear through Round 5 on the previous Boss Run Tier and clear the corresponding Zone in the normal dungeon."
+        }
+      ],
+      "references": [
+        {
+          "title": "Boss Run reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/58"
+        },
+        {
+          "title": "Standard extraction",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction"
+        },
+        {
+          "title": "Bestiary",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/bestiary-reference"
+        }
+      ]
+    },
+    {
+      "id": "endless-dungeon",
+      "question": "When can you safely leave Endless Dungeon?",
+      "topic": "Dungeons",
+      "answer": "Safe returns appear on Floors 2, 5, 7 and 10 of every ten-floor cycle. Endless unlocks after defeating the Zone 4 boss and opening Zone 5. It costs 1 Beer to enter and each new challenge starts at Floor 1.",
+      "scope": "Endless Dungeon only. Safe-return floors are not the Normal dungeon's Extract rule.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/endless-dungeon",
+      "table": {
+        "heading": "Recurring Endless checkpoints",
+        "cols": [
+          "Where",
+          "What happens"
+        ],
+        "rows": [
+          [
+            "Floors 2, 5, 7, 10 each cycle",
+            "Safely return, exchange Echoes or continue"
+          ],
+          [
+            "Floors 3 and 8 each cycle",
+            "Boon Workshop"
+          ],
+          [
+            "Floors 5, 15, 25…",
+            "Miniboss rewards one regular-boon temporary upgrade slot"
+          ],
+          [
+            "Floors 10, 20, 30…",
+            "Boss defeat offers a lasting boon upgrade"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Use Echoes before giving up",
+          "text": "Kills do not give Gold or EXP in Endless. Cleared floors award Echoes for safe-return exchanges. Unspent Echoes don't carry forward; newly acquired gear is lost on death or giving up."
+        },
+        {
+          "heading": "Remember the different Evasion cap",
+          "text": "The listed Evasion limit is 85% in Endless, rather than 95% in a regular dungeon. Terrain, boon limits and length of combat can alter survival even when the character panel looks similar."
+        }
+      ],
+      "references": [
+        {
+          "title": "Endless Dungeon reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/69"
+        },
+        {
+          "title": "Accuracy and Evasion",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        },
+        {
+          "title": "Deep and Deep+",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus"
+        }
+      ]
+    },
+    {
+      "id": "gear-tier-affixes",
+      "question": "What's the difference between gear tier, rarity and stars?",
+      "topic": "Equipment",
+      "answer": "Tier determines the baseline item strength; rarity is a separate classification. An affix is a stat rolled when qualifying gear is found. A ★ marks a Greater Affix or strengthened eligible gear trait; it isn't an infusion level.",
+      "scope": "The ordinary run-affix rules apply to Epic and higher gear. Town shop gear does not receive those affixes.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/gear-tier-affixes",
+      "table": null,
+      "sections": [
+        {
+          "heading": "Why two copies can differ",
+          "text": "Deeper Zones drop higher-Tier items even at the same rarity. Epic-or-higher items found in a run can roll different stats within the same tier and rarity. The ordinary listed stat-roll range is −15% to +15%; values at or below −6% appear gray and values at or above +6% appear yellow."
+        },
+        {
+          "heading": "Enhance is not Infusion",
+          "text": "Blacksmith Enhance spends unused storage gear for a chance at a random item in the same slot one rarity higher. A failure can destroy the selected gear and original affixes do not transfer. Infusion instead raises a qualifying item's tier under the rules for the mode; it does not strengthen the named gear trait."
+        }
+      ],
+      "references": [
+        {
+          "title": "Gear tier and affix reference",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#read/59"
+        },
+        {
+          "title": "Deep Infusion",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/deep-and-deep-plus"
+        },
+        {
+          "title": "Equipment cards and rolls",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/"
+        }
+      ]
+    },
+    {
+      "id": "golden-hunger",
+      "question": "How does Golden Hunger turn Gold into damage?",
+      "topic": "Equipment",
+      "answer": "Golden Hunger's Greed Eater converts Gold into Luck and stops gaining Luck at 200, but still consumes Gold at the cap. T2 gives +0.5% Final Damage per Luck, so 200 Luck is +100% Final Damage from that effect.",
+      "scope": "T2 Greed Eater is the +0.5% rate. T1 lists +0.36% per Luck.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger",
+      "table": {
+        "heading": "Greed Eater by tier",
+        "cols": [
+          "Card",
+          "Bonus per Luck",
+          "Bonus at 200 Luck"
+        ],
+        "rows": [
+          [
+            "T1",
+            "+0.36% Final Damage",
+            "+72% Final Damage"
+          ],
+          [
+            "T2",
+            "+0.5% Final Damage",
+            "+100% Final Damage"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Gold can still be consumed at max Luck",
+          "text": "The card lists a 5% chance to retain some Gold, not a guarantee of saving all Gold once the effect is capped. If you're farming currency, weigh that cost separately from damage."
+        },
+        {
+          "heading": "Panel ATK and Final Damage are separate",
+          "text": "Luck boosts Final Damage rather than the raw Weapon ATK number. At T2 with Emperor Armor, the two Final Damage factors appear to multiply. That pairing does not establish the stacking order of unrelated effects."
+        },
+        {
+          "heading": "Does Emperor Armor multiply Golden Hunger’s damage?",
+          "text": "The observed T2 Golden Hunger and Emperor Armor pairing is consistent with their Final Damage factors multiplying. For example, 200 Luck gives a 2× Greed Eater factor. If Attrition gives a 1.8× factor in the same fight, the combined estimate is 3.6×, not 2.8×. Attrition’s rate depends on the armor card and its eligible combat turns. This does not establish the order for other effects."
+        }
+      ],
+      "references": [
+        {
+          "title": "Golden Hunger card",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger"
+        },
+        {
+          "title": "Emperor Armor card",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/emperor-armor"
+        },
+        {
+          "title": "Estimated Weapon Damage",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage"
+        },
+        {
+          "title": "Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        },
+        {
+          "title": "What is the best dagger for your build?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        },
+        {
+          "title": "Golden Hunger and Emperor Armor build",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/builds/golden-hunger-attrition"
+        }
+      ]
+    },
+    {
+      "id": "vital-drain-breath-of-life",
+      "question": "Vital Drain or Breath of Life: which heals more?",
+      "topic": "Combat",
+      "answer": "Vital Drain restores 5% of eligible critical-hit damage as HP. Breath of Life regenerates 2% of max HP per turn. Before overhealing and other limits, Vital Drain heals more if you deal eligible crit damage greater than 40% of max HP per turn.",
+      "scope": "This is a break-even comparison of the listed effects, not a guarantee of actual healing in a fight.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/vital-drain-breath-of-life",
+      "table": null,
+      "sections": [
+        {
+          "heading": "A concrete comparison",
+          "text": "At 500 max HP, Breath of Life provides 10 HP per turn before limits. Vital Drain matches that with 200 eligible critical damage in the same time. At 400 eligible critical damage, its nominal heal is 20 HP; on a turn without an eligible crit it is zero."
+        },
+        {
+          "heading": "Why the answer changes by encounter",
+          "text": "Misses, movement and enemy crit resistance can lower the critical damage you deliver. Healing above your missing HP does not add more health, so two effects with different timing can have different useful healing even if their totals on paper match."
+        }
+      ],
+      "references": [
+        {
+          "title": "Vital Drain boon card",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/vital-drain"
+        },
+        {
+          "title": "Breath of Life boon card",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/breath-of-life"
+        },
+        {
+          "title": "Accuracy and Evasion",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        }
+      ]
+    },
+    {
+      "id": "best-dagger",
+      "question": "Which dagger should you use?",
+      "topic": "Strategy",
+      "answer": "Start with a reliable dagger you already own. Pick Long Needle for lined-up enemies, Frost Fang for control or boss Break, and Charge Trace when misses cost you fights. On a boss, compare damage you can keep landing rather than the largest possible crit.",
+      "scope": "No single dagger wins everywhere. Compare similar tier and roll quality, then choose by target count, access, reliability and the effect you can trigger.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger",
+      "table": {
+        "heading": "Choose for your next run",
+        "cols": [
+          "When",
+          "Try",
+          "What changes"
+        ],
+        "rows": [
+          [
+            "New save · gear you already have",
+            "Plain Dagger or Light Dagger",
+            "Plain Dagger is the empty-slot fallback. A higher-tier plain, Light or Hook Dagger can be a better next step than a low-tier unique effect."
+          ],
+          [
+            "Pack clearing · enemies line up",
+            "Long Needle",
+            "Pierces multiple enemies in a line after an Accuracy check. Extra tiles add nothing against an isolated enemy."
+          ],
+          [
+            "Pack clearing · adds keep spawning",
+            "Graveyard Pact",
+            "Non-boss kills raise undead. They scale with INT and reduce incoming damage while alive. An isolated boss cannot provide those kills."
+          ],
+          [
+            "Repeated misses · you can reach the target",
+            "Charge Trace",
+            "The dash attack cannot miss. Its damage bonus depends on distance moved, so do not budget the full bonus every turn."
+          ],
+          [
+            "Status or Break · you can land hits",
+            "Frost Fang",
+            "Its first Freeze takes three hits. Against bosses it removes 10 Break instead of freezing them. Each trigger raises the hit requirement."
+          ],
+          [
+            "Ring-centered build · room to retreat",
+            "Returning Mark",
+            "Attempts to retreat after attacking. A retreat attempt lowers ring cooldown by five turns; the ring still needs its other activation requirements."
+          ],
+          [
+            "Long boss fight · consistent ramp",
+            "A reliable dagger with Relentless Mark",
+            "Mark grows on repeated landed hits against the same target. If you can afford to give up Gold, Golden Hunger is an alternate long-fight option."
+          ],
+          [
+            "Crit build · can accept a bad streak",
+            "Gambler’s Notch",
+            "Crits can become weaker or stronger. Its listed endpoints are not enough to rank average damage above other daggers."
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Start with your biggest problem",
+          "text": "For a first clear, use the best reliable two-hit dagger you have. If you are farming Gold, do not choose Golden Hunger just for its damage: it consumes Gold even after Luck caps. In crowded floors, prefer a room-clearing trigger you can actually activate."
+        },
+        {
+          "heading": "Change the plan for a boss",
+          "text": "Plan for one durable target unless the boss regularly calls adds. Relentless Mark needs repeated landed hits on that same enemy; Frost Fang trades Freeze for Break damage; Long Needle needs a second target to get a piercing bonus. Charge Trace is an alternative when dodges are the bottleneck."
+        },
+        {
+          "heading": "Decide whether you can afford variance",
+          "text": "Choose stable landed damage when one bad streak can end the run. Consider Gambler’s Notch if you crit often and survive low rolls. At T2 Golden Hunger adds 0.5% Final Damage per Luck up to +100% at 200 Luck, but higher theoretical damage is not automatic if fights are short."
+        },
+        {
+          "heading": "Compare a full action at the same tier",
+          "text": "A standard dagger makes two strike attempts. Compare similar rolls against the same target; if your damage input already includes the 45% class factor, do not apply it again. A one-target average leaves out piercing, movement, Break, summons and other conditional value."
+        }
+      ],
+      "references": [
+        {
+          "title": "Plain Dagger",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/plain-dagger"
+        },
+        {
+          "title": "Light Dagger",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/light-dagger"
+        },
+        {
+          "title": "Hook Dagger",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hook-dagger"
+        },
+        {
+          "title": "Long Needle",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/long-needle"
+        },
+        {
+          "title": "Graveyard Pact",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/graveyard-pact"
+        },
+        {
+          "title": "Charge Trace",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/charge-trace"
+        },
+        {
+          "title": "Frost Fang",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/frost-fang"
+        },
+        {
+          "title": "Returning Mark",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/returning-mark"
+        },
+        {
+          "title": "Gambler’s Notch",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/gamblers-notch"
+        },
+        {
+          "title": "Golden Hunger",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger"
+        },
+        {
+          "title": "Relentless Mark",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark"
+        },
+        {
+          "title": "Gold and Luck by tier",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger"
+        },
+        {
+          "title": "Crit Lotto roll ranges",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto"
+        },
+        {
+          "title": "Ring activation",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation"
+        },
+        {
+          "title": "Critical damage per strike",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
+        },
+        {
+          "title": "Compare against one target in Build Lab",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/build-lab/"
+        },
+        {
+          "title": "Previous calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        }
+      ]
+    },
+    {
+      "id": "critical-damage",
+      "question": "How does critical damage work?",
+      "topic": "Strategy",
+      "answer": "An attack must land before it can crit. At 75% hit chance and 20% Crit Chance on a hit, 15% of attempts crit. With 150% total Crit Damage, a normal 100 becomes 150 on a crit. That gives 82.5 expected damage per attempt, or 165 for two identical strikes.",
+      "scope": "This calculation holds the target and normal damage fixed. It excludes extra attacks, caps, changing buffs, overkill and variable Crit Lotto rolls.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage",
+      "table": {
+        "heading": "Where the 82.5 comes from",
+        "cols": [
+          "Outcome",
+          "Chance per attempt",
+          "Contribution"
+        ],
+        "rows": [
+          [
+            "Miss",
+            "25%",
+            "0.25 × 0 = 0"
+          ],
+          [
+            "Normal hit",
+            "60%",
+            "0.60 × 100 = 60"
+          ],
+          [
+            "Critical hit",
+            "15%",
+            "0.15 × 150 = 22.5"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Expected damage per strike",
+          "text": "Use p × B × [1 + c × (C − 1)]. Here p is the chance to hit this enemy, B is the damage of a landed noncrit, c is Crit Chance conditional on landing and C is the total crit multiplier. Enter 150% as 1.5 in the formula. The calculator accepts 150 in its percentage field."
+        },
+        {
+          "heading": "Accuracy or more crit?",
+          "text": "With the same two strikes, raising hit chance from 75% to 80% takes expected damage from 165 to 176. Raising Crit Chance from 20% to 25% instead gives 168.75. This compares equal percentage-point changes. The points or gear needed to reach them may differ."
+        },
+        {
+          "heading": "Two strikes, two chances",
+          "text": "With independent strikes and a 15% chance of a crit on each attempt, the chance of at least one crit is 1 − 0.85² = 27.75%. Add the two expectations separately if Quick Recovery changes the damage of strike two or Flowing Edge changes its Accuracy after a hit."
+        },
+        {
+          "heading": "When the simple model changes",
+          "text": "Crit Chain can generate more attacks, so accuracy also affects how long a chain continues. Iron Shell can suppress critical hits. For Gambler’s Notch, the lowest and highest crit rolls alone cannot establish average damage."
+        }
+      ],
+      "references": [
+        {
+          "title": "Crit Chain and missed follow-ups",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain"
+        },
+        {
+          "title": "Accuracy limits and the lobby panel",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        },
+        {
+          "title": "Crit Lotto",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto"
+        },
+        {
+          "title": "Broken Luck and crit resistance",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck"
+        },
+        {
+          "title": "Quick Recovery",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/quick-recovery"
+        },
+        {
+          "title": "Flowing Edge",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/trait/flowing-edge"
+        },
+        {
+          "title": "Absolute Strike",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/absolute-strike"
+        },
+        {
+          "title": "Dagger choices",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        },
+        {
+          "title": "Compare two setups in the Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        }
+      ]
+    },
+    {
+      "id": "beginner-stats",
+      "question": "Which stats should a beginner raise first?",
+      "topic": "Strategy",
+      "answer": "If you die in a single burst, start with HP. If misses interrupt your attacks, check your actual hit chance and test DEX or Accuracy gear. If you survive and land hits reliably, try STR for physical damage. Your weapon and the fight that ended your run determine where the next points help most.",
+      "scope": "HP, STR, DEX and INT are allocation choices. Accuracy, defense and recovery are outcomes to check on your panel or gear. No fixed split fits every weapon.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/beginner-stats",
+      "table": {
+        "heading": "Read the last fight first",
+        "cols": [
+          "What happened",
+          "Try first",
+          "Check next run"
+        ],
+        "rows": [
+          [
+            "A burst killed you",
+            "HP and matching defense",
+            "Use DEF against physical damage and MDEF against magic. Check the Death Recap."
+          ],
+          [
+            "Your dagger missed",
+            "DEX or Accuracy gear",
+            "Count hits and attempts against the same enemy type."
+          ],
+          [
+            "Hits landed but felt weak",
+            "STR with a physical weapon",
+            "Compare ordinary damage per strike on the same target."
+          ],
+          [
+            "Your Ring ran dry",
+            "INT or MP support",
+            "Check MP cost, recovery and whether cooldown was the real limit."
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "How to spend a small batch of points",
+          "text": "Keep your equipment fixed and note max HP, displayed ATK, Accuracy and Crit Chance before you spend. Make one change. On the next run compare similar enemies on the same stage. In one fixed setup 44 HP points added 220 max HP. That works out to 5 per point for that setup."
+        },
+        {
+          "heading": "Why dagger and longsword advice differs",
+          "text": "The observed T2 Golden Hunger roll with +102% ATK gained about 1.45 displayed ATK per STR and 0.73 per DEX before rounding. On T3 Broken Luck with +156% ATK, ten STR raised ATK from 621 to 662. The next ten DEX raised it to 672 and also moved Crit Chance from 13.0% to 13.8%. These are panel comparisons before enemy defense."
+        },
+        {
+          "heading": "Check the right accuracy number",
+          "text": "The lobby HIT number is a rating. Character Info shows a percentage benchmark against an ordinary Stone Plains enemy. The target can change the actual odds. Movement speed affects travel and cannot be used as attacks per turn."
+        },
+        {
+          "heading": "Before spending Gold on a reset",
+          "text": "A reset refunds every allocated stat point. At a highest Zone of 2, 50 allocated points cost 2,000 Gold to reset. Unspent points cost nothing. Try a gear swap against the same enemy before committing to a reset."
+        }
+      ],
+      "references": [
+        {
+          "title": "Accuracy and Evasion caps",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/accuracy-evasion"
+        },
+        {
+          "title": "Damage estimates and defense",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-damage"
+        },
+        {
+          "title": "Weapon classes",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes"
+        },
+        {
+          "title": "Dagger builds by encounter",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        },
+        {
+          "title": "Stat reset prices",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/stat-reset"
+        },
+        {
+          "title": "Ring activation",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/ring-activation"
+        },
+        {
+          "title": "When to extract",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/extraction"
+        },
+        {
+          "title": "Broken Luck",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/broken-luck"
+        },
+        {
+          "title": "Golden Hunger",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/golden-hunger"
+        },
+        {
+          "title": "True Eye",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/true-eye"
+        },
+        {
+          "title": "Compare two setups in the Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        }
+      ]
+    },
+    {
+      "id": "damage-boons",
+      "question": "Which boons give the most damage?",
+      "topic": "Strategy",
+      "answer": "Opening Smash favors a quick kill on a fresh enemy. Relentless Mark rewards repeated hits on one durable target. If every strike lands and each strike counts once, Mark passes Smash on the sixth hit in total damage. The crossover changes with misses and how the game counts dagger attacks.",
+      "scope": "The six-hit result is a calculation under stated assumptions. The archived fights test Mark’s growth. They do not establish how Opening Smash consumes its first four attacks.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons",
+      "table": {
+        "heading": "Match the trigger to the fight",
+        "cols": [
+          "Situation",
+          "Boon",
+          "What matters"
+        ],
+        "rows": [
+          [
+            "Many fresh targets",
+            "Opening Smash",
+            "The opener deals 4× damage. The next three attacks each deal 0.8×."
+          ],
+          [
+            "A durable target",
+            "Relentless Mark",
+            "The first hit has no bonus. Each prior landed hit adds 20% of base damage, up to +400%."
+          ],
+          [
+            "Frequent landed crits",
+            "Crit Chain",
+            "Each eligible crit has a 75% chance to add an attack. A miss can stop the chain."
+          ],
+          [
+            "Mostly Elite+ fights",
+            "Giant Slayer",
+            "The card lists +75% Weapon Damage against Elite+ targets, including bosses."
+          ],
+          [
+            "Crowded rooms",
+            "Chain Blast",
+            "A kill can damage nearby enemies. An isolated target gives the blast no one else to hit."
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Why the lead changes",
+          "text": "Start with a normal hit worth 100. Opening Smash deals 400, 80, 80, 80, 100, 100. Mark deals 100, 120, 140, 160, 180, 200. At five hits Smash leads 740 to 700. At six hits Mark leads 900 to 840. If the enemy dies early, later hits have no value."
+        },
+        {
+          "heading": "What happens at 75% hit chance?",
+          "text": "Assume independent strikes on one surviving enemy and misses that preserve Mark. If every attempted strike spends a Smash charge, Mark first leads in expected damage at attempt seven. If only landed strikes spend charges, it leads at attempt eight. If each dagger action spends one charge and both strikes share its multiplier, Mark first leads after five full actions, or ten attempts. These are alternative rules to test."
+        },
+        {
+          "heading": "What the boss logs support",
+          "text": "We fitted a separate base to the first three normal hits against each of Goblin King and Orc Chieftain. Counting the Orc’s opening crit as one prior hit, adding 20% of a fixed base predicted all nine remaining normal hits within one damage point. Multiplying the previous hit by 1.2 gave much larger errors. The analysis reuses two historical fights. Target swaps and the cap were outside the tested range."
+        },
+        {
+          "heading": "How to test Opening Smash",
+          "text": "Equip a standard dagger without effects that change strike two. Record both damage rolls and misses on a fresh, durable enemy. If both opening hits get the bonus, compare the next full action. If strike one misses, check whether the next landed strike still gets the opener. Keep crits separate and repeat against the same enemy type."
+        },
+        {
+          "heading": "Read the result screen carefully",
+          "text": "Two effects can receive credit for the same damage. Compare the run total, attack opportunities, time to kill and boss healing. Adding the effect totals can count the same hit twice."
+        },
+        {
+          "heading": "Does each landed dagger strike build Relentless Mark?",
+          "text": "Repeated same-target hits build Mark, but the available hit series do not isolate both strikes within one dagger action. Keep the two-strike version marked as a scenario, not as an established rule."
+        }
+      ],
+      "references": [
+        {
+          "title": "Opening Smash",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/opening-smash"
+        },
+        {
+          "title": "Relentless Mark",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark"
+        },
+        {
+          "title": "Crit Chain",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/crit-chain"
+        },
+        {
+          "title": "Giant Slayer",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/giant-slayer"
+        },
+        {
+          "title": "Chain Blast",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/chain-blast"
+        },
+        {
+          "title": "Which enemies count as Elite+?",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/elite-plus"
+        },
+        {
+          "title": "Crit Chain expectations",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-chain"
+        },
+        {
+          "title": "Crit damage and hit rate",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/critical-damage"
+        },
+        {
+          "title": "Best dagger for each fight",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        },
+        {
+          "title": "Compare two setups in the Build Calculator",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/#calculator"
+        },
+        {
+          "title": "Relentless Mark: stacking, misses and dagger strikes",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark"
+        }
+      ]
+    },
+    {
+      "id": "relentless-mark",
+      "question": "Does Relentless Mark stack per dagger strike?",
+      "topic": "Combat",
+      "answer": "Relentless Mark adds 20% of base damage for each previous landed hit on the same enemy, up to +400%. The first hit has no bonus. Whether both strikes within one dagger action each add a stack has not been isolated.",
+      "scope": "The fixed increment is supported by normal hits against Goblin King and Orc Chieftain. The +400% cap is listed in-game. Neither verifies how the boon counts both strikes in one dagger action.",
+      "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/relentless-mark",
+      "table": {
+        "heading": "Damage by landed hit",
+        "cols": [
+          "Landed hit",
+          "Mark bonus",
+          "Damage if base is 100"
+        ],
+        "rows": [
+          [
+            "1",
+            "+0%",
+            "100"
+          ],
+          [
+            "2",
+            "+20%",
+            "120"
+          ],
+          [
+            "3",
+            "+40%",
+            "140"
+          ],
+          [
+            "6",
+            "+100%",
+            "200"
+          ],
+          [
+            "21 and later",
+            "+400% (listed cap)",
+            "500"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Do misses reset Relentless Mark?",
+          "text": "Misses did not reset the existing same-target stack in the Orc Chieftain sequence. In that sequence a gap involving knockback, recovery and potion use also preserved progression. The rule applies to repeated hits on one enemy; do not carry its bonus over to a fresh target."
+        },
+        {
+          "heading": "Can a dagger gain two stacks in one action?",
+          "text": "A standard dagger attempts two separately rolled strikes. That creates two chances to land damage, but the observed Mark sequence does not isolate whether each landed strike in the same dagger action advances Mark. Do not count a double stack as guaranteed."
+        },
+        {
+          "heading": "When should you pick Relentless Mark?",
+          "text": "Choose it for a target that survives several landed hits. It has no damage bonus on the opener. Opening Smash can pay more against fresh enemies that die early, and damage that never lands cannot advance Mark."
+        },
+        {
+          "heading": "What is the damage formula?",
+          "text": "With fixed normal damage B and n earlier landed hits against the same enemy, the next hit is B × [1 + min(0.20 × n, 4)]. These examples exclude crits, overkill, damage caps and other changing multipliers. The first hit to reach the listed cap is hit 21 in this model."
+        }
+      ],
+      "references": [
+        {
+          "title": "Relentless Mark boon card",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/entries/boon/relentless-mark"
+        },
+        {
+          "title": "Opening Smash vs. Relentless Mark",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/damage-boons"
+        },
+        {
+          "title": "How the two dagger strikes work",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/weapon-classes"
+        },
+        {
+          "title": "Choose a dagger for your next fight",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/best-dagger"
+        },
+        {
+          "title": "Goblin King stage guide",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/1-5"
+        },
+        {
+          "title": "Orc Chieftain stage guide",
+          "url": "https://auto-battle-codex.beautifulend535.chatgpt.site/stages/2-5"
+        }
+      ]
+    }
+  ]
+}

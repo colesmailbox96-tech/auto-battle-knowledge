@@ -1,0 +1,1100 @@
+schema_version: 1
+release_version: 0.4.0
+codex_revision: 25
+game_version: iOS v1.0.75
+last_verified: '2026-12-18'
+canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
+entries:
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/ambushers-malice
+  kind: curse
+  name: Ambusher's Malice
+  category: Attack
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ambushers-malice
+  aliases: []
+  variants:
+  - id: curse/3268
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ambushers-malice#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ambushers-malice
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3268
+  description: Each enemy's first attack deals 30% more damage. After you acquire this Curse, the effect
+    applies once to the first attack from each enemy that hits you. It is consumed even if the attack
+    is blocked while you are Invulnerable or by a Barrier, but not if you evade or take damage over time.
+    If cleansed and reacquired, it starts as a new effect.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/arcane-recoil
+  kind: curse
+  name: Arcane Recoil
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/arcane-recoil
+  aliases: []
+  variants:
+  - id: curse/3293
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/arcane-recoil#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/arcane-recoil
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3293
+  description: For 3 turns after attacking multiple enemies with a ring, weapon Attack is reduced by 20%.
+    Applies to a ring activation that attacks 2 or more different enemies. Triggering this again refreshes
+    the duration.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/armor-corrosion
+  kind: curse
+  name: Armor Corrosion
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/armor-corrosion
+  aliases: []
+  variants:
+  - id: curse/3297
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/armor-corrosion#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/armor-corrosion
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3297
+  description: On acquisition, reduces the tier of your equipped Armor by 1, to a minimum of T1. Only
+    affects the item equipped at that time. Cleansing this Curse restores the lost tiers. The original
+    tier of your account's Gear remains unchanged.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/armor-dissonance
+  kind: curse
+  name: Armor Dissonance
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/armor-dissonance
+  aliases: []
+  variants:
+  - id: curse/3296
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/armor-dissonance#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/armor-dissonance
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3296
+  description: Armor Traits have a 50% chance not to trigger. Always-active effects have their values
+    halved. All-or-nothing effects, such as levitation, attacks that cover your full Sight range, and
+    stopping enemies outside your Sight range, have a 50% chance to fail each time they're checked.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/blood-price
+  kind: curse
+  name: Blood Price
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/blood-price
+  aliases: []
+  variants:
+  - id: curse/3278
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/blood-price#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/blood-price
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3278
+  description: Each weapon attack costs 2% of max HP. This cost is paid once per attack action, even when
+    attacking multiple enemies. The cost is paid even on a miss, but always leaves at least 1 HP.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/chorus-of-vengeance
+  kind: curse
+  name: Chorus of Vengeance
+  category: Attack
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/chorus-of-vengeance
+  aliases: []
+  variants:
+  - id: curse/3197
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/chorus-of-vengeance#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/chorus-of-vengeance
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3197
+  description: When an enemy dies, nearby enemies deal 50% more damage with their next attack only. This
+    applies to living enemies within 2 tiles of the slain enemy, including diagonals. Consecutive kills
+    do not stack the bonus or number of uses, and the effect is consumed by the next attack that hits.
+    Ally deaths do not count, and cleansing removes any remaining bonus.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/dark-communion
+  kind: curse
+  name: Dark Communion
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/dark-communion
+  aliases: []
+  variants:
+  - id: curse/3275
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/dark-communion#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/dark-communion
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3275
+  description: The nearest enemy within 6 tiles recovers HP based on the percentage of Max HP the player
+    actually recovered. The base transfer rate is 50%, up to 50% of the enemy's Max HP in total. For Bosses,
+    the amount recovered is reduced to 1/4 and capped at 15% of Max HP. Barriers, Revive effects, and
+    Max HP changes are excluded.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/delayed-remedy
+  kind: curse
+  name: Delayed Remedy
+  category: HP
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/delayed-remedy
+  aliases: []
+  variants:
+  - id: curse/3198
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/delayed-remedy#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/delayed-remedy
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3198
+  description: Half of HP and MP Potion recovery is applied after 3 turns. Each recovery effect is split
+    into an immediate portion and a delayed portion. The delayed portion persists between floors and,
+    after 3 progress turns, is applied using the recovery rules in effect at that time. Cleansing immediately
+    applies all delayed recovery.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/dulled-bloodlust
+  kind: curse
+  name: Dulled Bloodlust
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/dulled-bloodlust
+  aliases: []
+  variants:
+  - id: curse/3276
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/dulled-bloodlust#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/dulled-bloodlust
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3276
+  description: Final Crit Damage decreases by 25%. Applies to the final Critical Hit multiplier, not just
+    the bonus damage from a Critical Hit.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/fading-breath
+  kind: curse
+  name: Fading Breath
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/fading-breath
+  aliases: []
+  variants:
+  - id: curse/3280
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/fading-breath#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/fading-breath
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3280
+  description: At or below 30% HP, incoming damage increases. Multiplier unverified.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/hardened-shell
+  kind: curse
+  name: Hardened Shell
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/hardened-shell
+  aliases: []
+  variants:
+  - id: curse/3195
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/hardened-shell#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/hardened-shell
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3195
+  description: Damage from the first attack an enemy takes is reduced by 50%. This applies to the first
+    direct weapon or ring attack that hits each enemy while you have this Curse. Damage over time and
+    environmental damage do not consume the effect. If cleansed and reacquired, it starts as a new effect.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/heavy-core
+  kind: curse
+  name: Heavy Core
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/heavy-core
+  aliases: []
+  variants:
+  - id: curse/3285
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/heavy-core#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/heavy-core
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3285
+  description: Final STR, DEX and INT decrease by 10% per Keystone Boon you have. The percentage reductions
+    are additive based on the number of Keystone Boons. Removed by cleansing.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/heavy-footsteps
+  kind: curse
+  name: Heavy Footsteps
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/heavy-footsteps
+  aliases: []
+  variants:
+  - id: curse/3291
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/heavy-footsteps#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/heavy-footsteps
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3291
+  description: Final Move Speed is halved. Does not affect attack speed.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/hollow-life
+  kind: curse
+  name: Hollow Life
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/hollow-life
+  aliases: []
+  variants:
+  - id: curse/3286
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/hollow-life#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/hollow-life
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3286
+  description: Final Max HP decreases by 20%. Applies to final Max HP after growth, Gear and Boon bonuses
+    are calculated. Cleansing does not restore any additional HP.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/last-ditch-struggle
+  kind: curse
+  name: Last-Ditch Struggle
+  category: Attack
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/last-ditch-struggle
+  aliases: []
+  variants:
+  - id: curse/3196
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/last-ditch-struggle#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/last-ditch-struggle
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3196
+  description: Attack damage dealt by enemies at 75% HP or less increases by 25%. The enemy's HP is checked
+    when the attack damage is applied. This also applies to bosses, but excludes environmental damage,
+    status damage, and voluntary costs.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/leaky-vial
+  kind: curse
+  name: Leaky Vial
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/leaky-vial
+  aliases: []
+  variants:
+  - id: curse/3279
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/leaky-vial#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/leaky-vial
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3279
+  description: Gain 1/3 of the usual Special Potion charge. Any fractional charge is saved and added the
+    next time you gain charge.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/light-devouring-seal
+  kind: curse
+  name: Light-Devouring Seal
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/light-devouring-seal
+  aliases: []
+  variants:
+  - id: curse/3281
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/light-devouring-seal#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/light-devouring-seal
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3281
+  description: The effects of all enhanced Boons are nullified. This includes Boons enhanced through resonance
+    and Boons with lasting enhancements. The Boons and their enhancements are retained, and cleansing
+    restores their effects.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/lingering-nightmare
+  kind: curse
+  name: Lingering Nightmare
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/lingering-nightmare
+  aliases: []
+  variants:
+  - id: curse/3282
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/lingering-nightmare#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/lingering-nightmare
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3282
+  description: Damage taken increases by 1% each combat turn, up to 40%. Stacks each combat turn while
+    an enemy is visible and resets when combat ends.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/looming-dread
+  kind: curse
+  name: Looming Dread
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/looming-dread
+  aliases: []
+  variants:
+  - id: curse/3289
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/looming-dread#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/looming-dread
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3289
+  description: You can hold 3 fewer Boons without a Curse. This lowers the safe threshold where Curse
+    risk begins, rather than limiting how many Boons you can hold. The Boon count needed to reach maximum
+    risk is also reduced by the same amount.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/predators-mark
+  kind: curse
+  name: Predator's Mark
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/predators-mark
+  aliases: []
+  variants:
+  - id: curse/3271
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/predators-mark#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/predators-mark
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3271
+  description: Damage Taken from Elite and Boss enemies increases by 15%. This applies to attacks from
+    Elite, Super Elite, and Boss enemies, and to status damage originating from those enemies. Mutated
+    enemies and environmental damage with no source are excluded.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/prey-of-the-strong
+  kind: curse
+  name: Prey of the Strong
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/prey-of-the-strong
+  aliases: []
+  variants:
+  - id: curse/3283
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/prey-of-the-strong#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/prey-of-the-strong
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3283
+  description: Take 20% more damage from Elite monsters. Applies to Elites, Super Elites, and minibosses.
+    Excludes regular bosses.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/ring-corrosion
+  kind: curse
+  name: Ring Corrosion
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ring-corrosion
+  aliases: []
+  variants:
+  - id: curse/3299
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ring-corrosion#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ring-corrosion
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3299
+  description: On acquisition, reduces the tier of your equipped Ring by 1, to a minimum of T1. Only affects
+    the item equipped at that time. Cleansing this Curse restores the lost tiers. The original tier of
+    your account's Gear remains unchanged.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/ring-dissonance
+  kind: curse
+  name: Ring Dissonance
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ring-dissonance
+  aliases: []
+  variants:
+  - id: curse/3298
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ring-dissonance#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/ring-dissonance
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3298
+  description: Ring Traits have a 50% chance not to trigger. Always-active effects have their values halved.
+    All-or-nothing effects, such as levitation, attacks that cover your full Sight range, and stopping
+    enemies outside your Sight range, have a 50% chance to fail each time they're checked.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/same-flavor-rejection
+  kind: curse
+  name: Same-Flavor Rejection
+  category: Item
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/same-flavor-rejection
+  aliases: []
+  variants:
+  - id: curse/3243
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/same-flavor-rejection#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/same-flavor-rejection
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3243
+  description: Using the same type of HP or MP Potion consecutively increases its cooldown by 10 turns.
+    The first use has no extra cooldown. Only successfully used standard HP and MP Potions are compared,
+    and the previous use is remembered between floors. Cleansing erases the use history but does not undo
+    a cooldown already in progress.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/scattered-blade-tips
+  kind: curse
+  name: Scattered Blade Tips
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/scattered-blade-tips
+  aliases: []
+  variants:
+  - id: curse/3290
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/scattered-blade-tips#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/scattered-blade-tips
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3290
+  description: Weapon attacks aimed at multiple enemies deal 30% less damage, starting with the first
+    target.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/sluggish-pulse
+  kind: curse
+  name: Sluggish Pulse
+  category: Item
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/sluggish-pulse
+  aliases: []
+  variants:
+  - id: curse/3272
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/sluggish-pulse#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/sluggish-pulse
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3272
+  description: HP and MP Potion cooldowns increase by 5 turns. This applies when a standard HP or MP Potion
+    is used successfully. It is additive with the extra cooldown from Same-Flavor Rejection. Cleansing
+    does not shorten a cooldown already in progress.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/soothing-venom
+  kind: curse
+  name: Soothing Venom
+  category: Attack
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/soothing-venom
+  aliases: []
+  variants:
+  - id: curse/3199
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/soothing-venom#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/soothing-venom
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3199
+  description: After using an HP or MP Potion, for 6 turns you deal 20% less damage. The effect applies
+    when a Potion is used successfully, and using another refreshes its duration. It applies to separate
+    instances of player-dealt damage, but does not reduce additional damage derived from damage this effect
+    has already reduced. Cleansing removes it immediately.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/terror-at-the-brink
+  kind: curse
+  name: Terror at the Brink
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/terror-at-the-brink
+  aliases: []
+  variants:
+  - id: curse/3269
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/terror-at-the-brink#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/terror-at-the-brink
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3269
+  description: Damage Taken increases by 20% while you are at half HP or less. Your HP is checked immediately
+    before taking damage. This applies to attack, environmental, and status damage, but not to voluntary
+    costs or delayed processing of damage already taken.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/the-kings-funeral
+  kind: curse
+  name: The King's Funeral
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/the-kings-funeral
+  aliases: []
+  variants:
+  - id: curse/3273
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/the-kings-funeral#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/the-kings-funeral
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3273
+  description: Once per Boss, an Elite guard based on a standard enemy from the current floor spawns.
+    The guard does not act on the turn it appears or the next turn, and grants no extra rewards or Curse
+    packs. It does not appear if there is no empty space.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/the-price-of-growth
+  kind: curse
+  name: The Price of Growth
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/the-price-of-growth
+  aliases: []
+  variants:
+  - id: curse/3284
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/the-price-of-growth#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/the-price-of-growth
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3284
+  description: Whenever you gain a Boon from now on, STR, DEX, and INT each drop by 3%. Each reduction
+    is applied once, based on your final stats when you gain the Boon. Cleansing won't restore the stats
+    you've lost. The losses last only for the current Run.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/unending-breath
+  kind: curse
+  name: Unending Breath
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unending-breath
+  aliases: []
+  variants:
+  - id: curse/3274
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unending-breath#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unending-breath
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3274
+  description: Standard enemies endure the first fatal blow at 1 HP, then die after 2 progress turns.
+    Further hits, recovery, and cleansing do not change when they die. Bosses, Elites, splitting enemies,
+    and summons are excluded. Kill effects and rewards occur upon actual death.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/unending-thirst
+  kind: curse
+  name: Unending Thirst
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unending-thirst
+  aliases: []
+  variants:
+  - id: curse/3287
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unending-thirst#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unending-thirst
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3287
+  description: Whenever Lifesteal restores HP, gain a stack that reduces Lifesteal healing by 20% for
+    5 turns, up to 80% total. The stack applies after the heal. Stacks expire separately. At 4 stacks,
+    the next Lifesteal heal refreshes the oldest stack.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/unhealing-flesh
+  kind: curse
+  name: Unhealing Flesh
+  category: HP
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unhealing-flesh
+  aliases: []
+  variants:
+  - id: curse/3270
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unhealing-flesh#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/unhealing-flesh
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3270
+  description: HP recovery is reduced by 30% while you are at half HP or more. Your HP is checked immediately
+    before recovery, and this applies to Regen, Lifesteal, Potions, and food. MP recovery, Revive effects,
+    and Max HP changes are excluded. Stored recovery is not reduced again when released.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/wayward-spell
+  kind: curse
+  name: Wayward Spell
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/wayward-spell
+  aliases: []
+  variants:
+  - id: curse/3292
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/wayward-spell#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/wayward-spell
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3292
+  description: Missing a weapon attack reduces your next ring effect by 50%. Consecutive misses queue
+    this penalty only once. It is consumed when your next ring triggers.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/weakened-blow
+  kind: curse
+  name: Weakened Blow
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-blow
+  aliases: []
+  variants:
+  - id: curse/3288
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-blow#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-blow
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3288
+  description: Each instance of damage you deal is capped at 30% of the target's Max HP. The cap applies
+    to damage from Weapons, Rings, and Traits, as well as damage over time and reflected damage. The damage
+    cap is at least 1.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/weakened-dex
+  kind: curse
+  name: Weakened DEX
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-dex
+  aliases: []
+  variants:
+  - id: curse/3301
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-dex#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-dex
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3301
+  description: Reduces final DEX by 30%. Applies while held and ends when cleansed.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/weakened-int
+  kind: curse
+  name: Weakened INT
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-int
+  aliases: []
+  variants:
+  - id: curse/3302
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-int#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-int
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3302
+  description: Reduces final INT by 30%. Applies while held and ends when cleansed.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/weakened-str
+  kind: curse
+  name: Weakened STR
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-str
+  aliases: []
+  variants:
+  - id: curse/3300
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-str#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weakened-str
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3300
+  description: Reduces final STR by 30%. Applies while held and ends when cleansed.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/weapon-corrosion
+  kind: curse
+  name: Weapon Corrosion
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weapon-corrosion
+  aliases: []
+  variants:
+  - id: curse/3295
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weapon-corrosion#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weapon-corrosion
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3295
+  description: On acquisition, lowers your equipped weapon's tier by 1, to a minimum of T1. Applies only
+    to the item equipped at that time. Cleansing this curse restores the lost tiers. The original tier
+    of your account gear remains unchanged.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/weapon-dissonance
+  kind: curse
+  name: Weapon Dissonance
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weapon-dissonance
+  aliases: []
+  variants:
+  - id: curse/3294
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weapon-dissonance#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/weapon-dissonance
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3294
+  description: Weapon Traits have a 50% chance not to trigger. Always-active effects have their values
+    halved. All-or-nothing effects, such as levitation, attacks that cover your full Sight range, and
+    stopping enemies outside your Sight range, have a 50% chance to fail each time they're checked.
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: curse/withered-magic
+  kind: curse
+  name: Withered Magic
+  category: Defense
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/withered-magic
+  aliases: []
+  variants:
+  - id: curse/3277
+    rarity: Common
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/withered-magic#roll-effect-1
+    source: effect index
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/curse/withered-magic
+    scope: Game version 1.0.75. Passive eligibility is specific to Explorer lobby slots.
+    upstream_class: published_reference
+  rarity: Common
+  can_stack: false
+  passive: false
+  resonance: null
+  effect_id: curse/3277
+  description: Mana costs increase by 100%. Applies to mana spent on actions, excluding mana spent to
+    absorb damage.
+  related_entity_ids: []

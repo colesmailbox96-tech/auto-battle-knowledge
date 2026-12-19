@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.4.0 · 2026-12-18
+
+- Final iOS 1.0.75 snapshot with a manifest covering 17 public data files.
+- Integrated equipment tiers, boons, curses and trait records into the graph. Added four missing boss builds and linked the documented trait paths.
+- Synced all 41 campaign plans, the 11 loadouts and the passive eligibility data. Kept the release identifiers of the underlying supplements.
+- Added offline validation against the downloadable ZIP contents. Earlier card and encounter observations retain their stated scope.
+
 ## 0.2.2 · 2026-12-17
 
 - Added permanent individual reference pages and stable graph identities for 47 game monster

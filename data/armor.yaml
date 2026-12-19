@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/autumn-armor
   name: Autumn Armor
   kind: armor
@@ -76,9 +76,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2055
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/azure-conduit
   name: Azure Conduit
   kind: armor
@@ -220,9 +226,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2014
+    rarity: Epic
+    effect_name: Mana Shift
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/berserker-armor
   name: Berserker Armor
   kind: armor
@@ -310,9 +322,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2056
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: armor-item/bloodforged
+  kind: armor
+  name: Bloodforged
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/bloodforged
+  aliases: []
+  variants:
+  - id: equipment/2057
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/bloodforged#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/bloodforged
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2057
+    rarity: Legend
+    effect_name: Ring HP Cost
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: armor-item/bronze-scales
   name: Bronze Scales
   kind: armor
@@ -382,9 +425,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2058
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/chainmail
   name: Chainmail
   kind: armor
@@ -454,9 +503,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2059
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/citadel-heart
   name: Citadel Heart
   kind: armor
@@ -580,9 +635,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2029
+    rarity: Legend
+    effect_name: Barrier Bonus
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/coarse-thread
   name: Coarse Thread
   kind: armor
@@ -628,9 +689,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2151
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/cold-iron-armor
   name: Cold Iron Armor
   kind: armor
@@ -676,9 +743,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2060
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/commoners-tunic
   name: Commoner's Tunic
   kind: armor
@@ -724,9 +797,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2150
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/copper-armor
   name: Copper Armor
   kind: armor
@@ -796,9 +875,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2062
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/crimson-hide
   name: Crimson Hide
   kind: armor
@@ -976,9 +1061,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2002
+    rarity: Epic
+    effect_name: Berserker
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/crimson-plate
   name: Crimson Plate
   kind: armor
@@ -1024,9 +1115,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2063
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/dancers-dress
   name: Dancer's Dress
   kind: armor
@@ -1162,9 +1259,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2006
+    rarity: Epic
+    effect_name: Evasion Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/deferred-wound
   name: Deferred Wound
   kind: armor
@@ -1288,9 +1391,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2009
+    rarity: Legend
+    effect_name: Wound Delay
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/demon-armor
   name: Demon Armor
   kind: armor
@@ -1360,9 +1469,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2064
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: armor-item/dragon-scale
+  kind: armor
+  name: Dragon Scale
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/dragon-scale
+  aliases: []
+  variants:
+  - id: equipment/2342
+    rarity: Unique
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/dragon-scale#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/dragon-scale
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2342
+    rarity: Unique
+    effect_name: Dragon Scale
+    natural_drop_pool: false
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: armor-item/dreamweave
   name: Dreamweave
   kind: armor
@@ -1504,9 +1644,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  templates:
+  - id: equipment/2065
+    rarity: Legend
+    effect_name: Floating Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids:
+  - build-guide/goblin-king
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/edged-iron-plate
   name: Edged Iron Plate
   kind: armor
@@ -1629,12 +1776,68 @@ entries:
     classification: direct_observation
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-charge
     scope: Listed roll and in-game scope apply; see the cited entry.
+  templates:
+  - id: equipment/2088
+    rarity: Legend
+    effect_name: Crit Charge
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/crit-charge
   - synergy/dagger-crit-charge
   - term/critical-hit
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: armor-item/elite-citadel
+  kind: armor
+  name: Elite+ Citadel
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/elite-citadel
+  aliases: []
+  variants:
+  - id: equipment/2123
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/elite-citadel#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/elite-citadel
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2123
+    rarity: Legend
+    effect_name: Elite+ Citadel
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: armor-item/elixir-armor
+  kind: armor
+  name: Elixir Armor
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/elixir-armor
+  aliases: []
+  variants:
+  - id: equipment/2130
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/elixir-armor#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/elixir-armor
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2130
+    rarity: Legend
+    effect_name: Elixir Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: armor-item/emperor-armor
   name: Emperor Armor
   kind: armor
@@ -1721,6 +1924,12 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/#read/6
     scope: Listed roll and in-game scope apply; see the cited entry.
+  templates:
+  - id: equipment/2086
+    rarity: Legend
+    effect_name: Attrition Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - build-guide/golden-hunger-attrition
   - mechanic/golden-hunger
@@ -1728,7 +1937,7 @@ entries:
   - term/attrition
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/final-retreat
   name: Final Retreat
   kind: armor
@@ -1870,9 +2079,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2033
+    rarity: Epic
+    effect_name: Last Retreat
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: armor-item/flashfire-armor
+  kind: armor
+  name: Flashfire Armor
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/flashfire-armor
+  aliases: []
+  variants:
+  - id: equipment/2037
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/flashfire-armor#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/flashfire-armor
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2037
+    rarity: Legend
+    effect_name: Flashfire
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: armor-item/forest-chain
   name: Forest Chain
   kind: armor
@@ -1996,9 +2236,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2031
+    rarity: Legend
+    effect_name: Trap Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/forest-hide
   name: Forest Hide
   kind: armor
@@ -2044,9 +2290,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2042
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/forest-keeper
   name: Forest Keeper
   kind: armor
@@ -2224,9 +2476,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2074
+    rarity: Epic
+    effect_name: Regeneration Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/frost-armor
   name: Frost Armor
   kind: armor
@@ -2272,9 +2530,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2069
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: armor-item/frost-chain
+  kind: armor
+  name: Frost Chain
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/frost-chain
+  aliases: []
+  variants:
+  - id: equipment/2021
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/frost-chain#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/frost-chain
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2021
+    rarity: Legend
+    effect_name: Reflect Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: armor-item/frost-cuirass
   name: Frost Cuirass
   kind: armor
@@ -2350,9 +2639,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2043
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/glacier-armor
   name: Glacier Armor
   kind: armor
@@ -2656,9 +2951,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2071
+    rarity: Epic
+    effect_name: Mana Regen
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/glacier-chain
   name: Glacier Chain
   kind: armor
@@ -2809,9 +3110,18 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  templates:
+  - id: equipment/2023
+    rarity: Legend
+    effect_name: Unseen Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids:
+  - build-guide/cosmic-void
+  - build-guide/ice-fiend
+  - build-guide/red-dragon
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/glacier-cuirass
   name: Glacier Cuirass
   kind: armor
@@ -2887,9 +3197,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2045
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/golden-armor
   name: Golden Armor
   kind: armor
@@ -2977,9 +3293,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2072
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/golden-chain
   name: Golden Chain
   kind: armor
@@ -3049,9 +3371,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2070
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/golden-plate
   name: Golden Plate
   kind: armor
@@ -3139,9 +3467,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2073
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/golden-scales
   name: Golden Scales
   kind: armor
@@ -3217,9 +3551,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2044
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/guardian-plate
   name: Guardian Plate
   kind: armor
@@ -3379,9 +3719,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2010
+    rarity: Epic
+    effect_name: Ward
+    natural_drop_pool: true
+    unlock_clear_count: 15
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/gunpowder-heart
   name: Gunpowder Heart
   kind: armor
@@ -3442,9 +3788,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2001
+    rarity: Epic
+    effect_name: Stored Blast
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/hardship-mantle
   name: Hardship Mantle
   kind: armor
@@ -3550,9 +3902,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2082
+    rarity: Legend
+    effect_name: Woe Mantle
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/hell-scales
   name: Hell Scales
   kind: armor
@@ -3676,9 +4034,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2075
+    rarity: Epic
+    effect_name: Demon Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/infantry-plate
   name: Infantry Plate
   kind: armor
@@ -3754,9 +4118,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2067
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/iron-armor
   name: Iron Armor
   kind: armor
@@ -3886,9 +4256,20 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2078
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  - id: equipment/2015
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 3
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/iron-cuirass
   name: Iron Cuirass
   kind: armor
@@ -3949,9 +4330,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2046
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/knights-plate
   name: Knight's Plate
   kind: armor
@@ -4012,9 +4399,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2079
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/leather-armor
   name: Leather Armor
   kind: armor
@@ -4090,9 +4483,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2018
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/leather-hide
   name: Leather Hide
   kind: armor
@@ -4153,9 +4552,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2047
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/lightwoven-robe
   name: Lightwoven Robe
   kind: armor
@@ -4297,9 +4702,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2076
+    rarity: Epic
+    effect_name: Radiant Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/maidens-dress
   name: Maiden's Dress
   kind: armor
@@ -4351,9 +4762,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2104
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/mirrors-grace
   name: Mirror's Grace
   kind: armor
@@ -4494,6 +4911,12 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/counterattack-armor
     scope: Listed roll and in-game scope apply; see the cited entry.
+  templates:
+  - id: equipment/2105
+    rarity: Legend
+    effect_name: Counterattack Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - build-guide/mirror-counter
   - build/counter-armor
@@ -4501,7 +4924,7 @@ entries:
   - synergy/evade-counter
   - term/evasion
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/mist-cloak
   name: Mist Cloak
   kind: armor
@@ -4535,9 +4958,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2323
+    rarity: Legend
+    effect_name: Mist Cloak
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/monk-robe
   name: Monk Robe
   kind: armor
@@ -4616,9 +5045,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2132
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/multi-hit-guard
   name: Multi-Hit Guard
   kind: armor
@@ -4670,9 +5105,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2080
+    rarity: Epic
+    effect_name: Multi-Hit Guard
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/pilgrim-robe
   name: Pilgrim Robe
   kind: armor
@@ -4718,9 +5159,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2050
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/plain-scales
   name: Plain Scales
   kind: armor
@@ -4781,9 +5228,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2061
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/plank-armor
   name: Plank Armor
   kind: armor
@@ -4853,9 +5306,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2024
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 7
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/ragged-armor
   name: Ragged Armor
   kind: armor
@@ -4946,9 +5405,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2081
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/rampage-chain
   name: Rampage Chain
   kind: armor
@@ -5084,9 +5549,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2030
+    rarity: Epic
+    effect_name: Slow Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/reservoir-mail
   name: Reservoir Mail
   kind: armor
@@ -5192,9 +5663,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2012
+    rarity: Legend
+    effect_name: Recovery Reservoir
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/ringmail-chain
   name: Ringmail Chain
   kind: armor
@@ -5255,9 +5732,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2027
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 3
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/royal-plate
   name: Royal Plate
   kind: armor
@@ -5309,9 +5792,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2083
+    rarity: Epic
+    effect_name: Golden Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/scale-armor
   name: Scale Armor
   kind: armor
@@ -5372,9 +5861,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2028
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 7
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/searing-armor
   name: Searing Armor
   kind: armor
@@ -5462,9 +5957,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2066
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/sentinel-plate
   name: Sentinel Plate
   kind: armor
@@ -5555,9 +6056,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2090
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/shadow-king
   name: Shadow King
   kind: armor
@@ -5645,9 +6152,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2084
+    rarity: Legend
+    effect_name: Stealth Strike
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/silver-plate
   name: Silver Plate
   kind: armor
@@ -5792,9 +6305,20 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2034
+    rarity: Epic
+    effect_name: Teleport Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  - id: equipment/2085
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/siren-robe
   name: Siren Robe
   kind: armor
@@ -5954,9 +6478,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2003
+    rarity: Legend
+    effect_name: Charm Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: armor-item/spellweave-robes
+  kind: armor
+  name: Spellweave Robes
+  category: Armor
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/spellweave-robes
+  aliases: []
+  variants:
+  - id: equipment/2135
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/spellweave-robes#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/armor-item/spellweave-robes
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2135
+    rarity: Legend
+    effect_name: Spellweave Robes
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: armor-item/storm-armor
   name: Storm Armor
   kind: armor
@@ -6026,9 +6581,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2087
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/storm-chainmail
   name: Storm Chainmail
   kind: armor
@@ -6209,9 +6770,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2032
+    rarity: Epic
+    effect_name: Stealth Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/sun-chain
   name: Sun Chain
   kind: armor
@@ -6347,9 +6914,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2049
+    rarity: Epic
+    effect_name: Pursuit Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/sun-priest-robe
   name: Sun Priest Robe
   kind: armor
@@ -6470,9 +7043,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2133
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/thorn-barrier
   name: Thorn Barrier
   kind: armor
@@ -6614,9 +7193,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2025
+    rarity: Legend
+    effect_name: Ring Saver Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/traveler-cloak
   name: Traveler Cloak
   kind: armor
@@ -6707,9 +7292,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2051
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/twilight-robe
   name: Twilight Robe
   kind: armor
@@ -6785,9 +7376,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2052
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/unbreakable-armor
   name: Unbreakable Armor
   kind: armor
@@ -6929,9 +7526,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2019
+    rarity: Legend
+    effect_name: Unbreakable
+    natural_drop_pool: true
+    unlock_clear_count: 30
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/verdant-hide
   name: Verdant Hide
   kind: armor
@@ -6992,9 +7595,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2053
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/wanderer-robe
   name: Wanderer Robe
   kind: armor
@@ -7073,9 +7682,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2134
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/witch-dress
   name: Witch Dress
   kind: armor
@@ -7163,9 +7778,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2106
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/witchs-dress
   name: Witch's Dress
   kind: armor
@@ -7289,9 +7910,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2011
+    rarity: Epic
+    effect_name: Heavy Armor
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/worn-chain
   name: Worn Chain
   kind: armor
@@ -7367,11 +7994,17 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2035
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - build-guide/first-clear
   - stage/1-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/worn-hide
   name: Worn Hide
   kind: armor
@@ -7447,9 +8080,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2054
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: armor-item/wraith-armor
   name: Wraith Armor
   kind: armor
@@ -7495,4 +8134,10 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2091
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []

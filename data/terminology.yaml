@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/accuracy
   name: Accuracy
   kind: terminology
@@ -29,7 +29,7 @@ entries:
   - synergy/dagger-crit-chain
   - term/multi-hit
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/attrition
   name: Attrition
   kind: terminology
@@ -47,7 +47,7 @@ entries:
   - synergy/golden-hunger-emperor
   - term/final-damage
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/break
   name: Break
   kind: terminology
@@ -63,7 +63,7 @@ entries:
   related_entity_ids:
   - mechanic/ice-vortex
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/critical-hit
   name: Critical Hit
   kind: terminology
@@ -87,7 +87,7 @@ entries:
   - term/multi-hit
   - weapon/broken-luck
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/dagger
   name: Dagger
   kind: terminology
@@ -108,7 +108,7 @@ entries:
   - term/multi-hit
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/dexterity
   name: Dexterity
   kind: terminology
@@ -125,7 +125,7 @@ entries:
   - build/early-game-balanced
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/echo
   name: Echo
   kind: terminology
@@ -140,7 +140,7 @@ entries:
   related_entity_ids:
   - mechanic/deep-and-deep-plus
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/elite-plus
   name: Elite+
   kind: terminology
@@ -154,7 +154,7 @@ entries:
     scope: Does not establish a shared stats scaler or Trait eligibility.
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/evasion
   name: Evasion
   kind: terminology
@@ -172,7 +172,7 @@ entries:
   - build/counter-armor
   - synergy/evade-counter
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/final-damage
   name: Final Damage
   kind: terminology
@@ -190,7 +190,7 @@ entries:
   - term/attrition
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/gear-tier
   name: Gear tier
   kind: terminology
@@ -205,7 +205,7 @@ entries:
     scope: Highest listed tier is not necessarily the true maximum.
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/iron-shell
   name: Iron Shell
   kind: terminology
@@ -222,7 +222,7 @@ entries:
   - synergy/broken-luck-crit-chain
   - weapon/broken-luck
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/landed-hit
   name: Landed hit
   kind: terminology
@@ -242,7 +242,7 @@ entries:
   - synergy/hit-ring-feedback
   - synergy/stacks-durable-target
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/luck
   name: Luck
   kind: terminology
@@ -258,7 +258,7 @@ entries:
   - synergy/golden-hunger-emperor
   - weapon/golden-hunger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/measurement-scope
   name: Encounter scope
   kind: terminology
@@ -272,7 +272,7 @@ entries:
     scope: Do not use a Deep+ figure as an ordinary-mode stat.
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/multi-hit
   name: Multi-hit attack
   kind: terminology
@@ -292,7 +292,7 @@ entries:
   - term/critical-hit
   - term/dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/same-target
   name: Same target
   kind: terminology
@@ -307,7 +307,7 @@ entries:
   - boon/relentless-mark
   - synergy/stacks-durable-target
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/stalwart
   name: Stalwart
   kind: terminology
@@ -323,7 +323,7 @@ entries:
   - enemy/sticky-slime
   - formula/matched-stalwart-ratio
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: term/strength
   name: Strength
   kind: terminology

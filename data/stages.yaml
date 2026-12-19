@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-1
   name: '1-1: Plains'
   kind: stage
@@ -33,7 +33,7 @@ entries:
   - stage/1-2
   - weapon/plain-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-2
   name: '1-2: Valley'
   kind: stage
@@ -59,7 +59,7 @@ entries:
   - stage/1-3a
   - stage/1-3b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-3a
   name: '1-3A: Trap Den'
   kind: stage
@@ -83,7 +83,7 @@ entries:
   - stage/1-2
   - stage/1-4a
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-3b
   kind: stage
   name: '1-3B: Dark Cave'
@@ -104,7 +104,7 @@ entries:
   - stage/1-2
   - stage/1-4b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-4a
   kind: stage
   name: '1-4A: Swamp Dark'
@@ -125,7 +125,7 @@ entries:
   - stage/1-3a
   - stage/1-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-4b
   kind: stage
   name: '1-4B: Swamp Trap'
@@ -146,7 +146,7 @@ entries:
   - stage/1-3b
   - stage/1-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/1-5
   name: '1-5: Zone 1 Boss'
   kind: stage
@@ -163,6 +163,7 @@ entries:
     when he's exposed. Bring enough recovery to survive trips around traps. You don't need a specific
     named sword.
   related_entity_ids:
+  - build-guide/goblin-king
   - enemy/goblin-king
   - enemy/imp
   - mechanic/beginner-stats
@@ -172,7 +173,7 @@ entries:
   - stage/1-4b
   - stage/2-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-1
   kind: stage
   name: '2-1: Flood Gate'
@@ -194,7 +195,7 @@ entries:
   - stage/1-5
   - stage/2-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-2
   kind: stage
   name: '2-2: Fog Shore'
@@ -216,7 +217,7 @@ entries:
   - stage/2-3a
   - stage/2-3b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-3a
   name: '2-3A: Misty Flood'
   kind: stage
@@ -241,7 +242,7 @@ entries:
   - stage/2-2
   - stage/2-4a
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-3b
   kind: stage
   name: '2-3B: Fog Dark'
@@ -262,7 +263,7 @@ entries:
   - stage/2-2
   - stage/2-4b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-4a
   kind: stage
   name: '2-4A: Flood Fog'
@@ -283,7 +284,7 @@ entries:
   - stage/2-3a
   - stage/2-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-4b
   kind: stage
   name: '2-4B: Sunken Passage'
@@ -304,7 +305,7 @@ entries:
   - stage/2-3b
   - stage/2-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/2-5
   kind: stage
   name: '2-5: Zone 2 Boss'
@@ -329,7 +330,7 @@ entries:
   - stage/2-4b
   - stage/3-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-1
   name: '3-1: Cursed Floor'
   kind: stage
@@ -352,7 +353,7 @@ entries:
   - stage/2-5
   - stage/3-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-2
   name: '3-2: Trap Ruins'
   kind: stage
@@ -380,7 +381,7 @@ entries:
   - stage/3-3a
   - stage/3-3b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-3a
   kind: stage
   name: '3-3A: Curse Dark'
@@ -401,7 +402,7 @@ entries:
   - stage/3-2
   - stage/3-4a
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-3b
   kind: stage
   name: '3-3B: Curse Trap'
@@ -422,7 +423,7 @@ entries:
   - stage/3-2
   - stage/3-4b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-4a
   name: '3-4A: Cursed Gauntlet'
   kind: stage
@@ -446,7 +447,7 @@ entries:
   - stage/3-3a
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-4b
   kind: stage
   name: '3-4B: Curse Depths'
@@ -467,7 +468,7 @@ entries:
   - stage/3-3b
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/3-5
   name: '3-5: Zone 3 Boss'
   kind: stage
@@ -501,7 +502,7 @@ entries:
   - stage/4-1
   - weapon/frost-fang
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-1
   kind: stage
   name: '4-1: Ice Field'
@@ -521,7 +522,7 @@ entries:
   - stage/3-5
   - stage/4-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-2
   kind: stage
   name: '4-2: Blizzard'
@@ -543,7 +544,7 @@ entries:
   - stage/4-3a
   - stage/4-3b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-3a
   kind: stage
   name: '4-3A: Ice Dark'
@@ -563,7 +564,7 @@ entries:
   - stage/4-2
   - stage/4-4a
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-3b
   kind: stage
   name: '4-3B: Ice Trap'
@@ -584,7 +585,7 @@ entries:
   - stage/4-2
   - stage/4-4b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-4a
   kind: stage
   name: '4-4A: Ice Blizzard'
@@ -605,7 +606,7 @@ entries:
   - stage/4-3a
   - stage/4-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-4b
   kind: stage
   name: '4-4B: Blizzard Fog'
@@ -625,7 +626,7 @@ entries:
   - stage/4-3b
   - stage/4-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/4-5
   kind: stage
   name: '4-5: Zone 4 Boss'
@@ -641,6 +642,7 @@ entries:
   description: Use an Axe you can hit with. Break the Ice Fiend's Barrier, then use the opening to deal
     damage. Build enough sustain to live through its icicles while the Barrier is up.
   related_entity_ids:
+  - build-guide/ice-fiend
   - enemy/ice-fiend
   - mechanic/accuracy-evasion
   - mechanic/weapon-classes
@@ -648,7 +650,7 @@ entries:
   - stage/4-4b
   - stage/5-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-1
   kind: stage
   name: '5-1: Lava Field'
@@ -669,7 +671,7 @@ entries:
   - stage/4-5
   - stage/5-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-2
   kind: stage
   name: '5-2: Heat Wave'
@@ -691,7 +693,7 @@ entries:
   - stage/5-3a
   - stage/5-3b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-3a
   kind: stage
   name: '5-3A: Lava Trap'
@@ -712,7 +714,7 @@ entries:
   - stage/5-2
   - stage/5-4a
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-3b
   kind: stage
   name: '5-3B: Heat Wave'
@@ -733,7 +735,7 @@ entries:
   - stage/5-2
   - stage/5-4b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-4a
   kind: stage
   name: '5-4A: Lava Heat'
@@ -754,7 +756,7 @@ entries:
   - stage/5-3a
   - stage/5-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-4b
   kind: stage
   name: '5-4B: Lava Dark'
@@ -775,7 +777,7 @@ entries:
   - stage/5-3b
   - stage/5-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/5-5
   kind: stage
   name: '5-5: Zone 5 Boss'
@@ -791,6 +793,7 @@ entries:
   description: Bring a Greatsword with enough Accuracy to land hits. Red Dragon's scales resist magic;
     a Greatsword is the compendium's answer. Keep health in reserve for charges and breath.
   related_entity_ids:
+  - build-guide/red-dragon
   - enemy/red-dragon
   - mechanic/accuracy-evasion
   - mechanic/weapon-classes
@@ -798,7 +801,7 @@ entries:
   - stage/5-4b
   - stage/6-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/6-1
   kind: stage
   name: '6-1: Void Gate'
@@ -819,7 +822,7 @@ entries:
   - stage/5-5
   - stage/6-2
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/6-2
   kind: stage
   name: '6-2: Shadow Realm'
@@ -841,7 +844,7 @@ entries:
   - stage/6-3a
   - stage/6-3b
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/6-3a
   kind: stage
   name: '6-3A: Void Abyss'
@@ -862,7 +865,7 @@ entries:
   - stage/6-2
   - stage/6-4
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/6-3b
   kind: stage
   name: '6-3B: Shadow Curse'
@@ -883,7 +886,7 @@ entries:
   - stage/6-2
   - stage/6-4
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/6-4
   kind: stage
   name: '6-4: Dark Void'
@@ -905,7 +908,7 @@ entries:
   - stage/6-3b
   - stage/6-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/6-5
   kind: stage
   name: '6-5: Final Boss'
@@ -923,12 +926,13 @@ entries:
     HP to survive attacks between damage windows.
   related_entity_ids:
   - boon/weak-point-analysis
+  - build-guide/cosmic-void
   - enemy/cosmic-void
   - mechanic/critical-damage
   - mechanic/weapon-damage
   - stage/6-4
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/area-1
   name: Area 1 boss
   kind: stage
@@ -944,7 +948,7 @@ entries:
   related_entity_ids:
   - enemy/goblin-king
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/area-2
   name: Area 2 boss
   kind: stage
@@ -960,7 +964,7 @@ entries:
   related_entity_ids:
   - enemy/orc-chieftain
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/boss-run
   name: Boss Run
   kind: stage
@@ -978,7 +982,7 @@ entries:
   - enemy/orc-chieftain
   - enemy/red-goblin
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/zone-1
   name: Zone 1 · Stone Plains (Compendium)
   kind: stage
@@ -1000,7 +1004,7 @@ entries:
   - enemy/skeleton-archer
   - enemy/sticky-slime
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/zone-2
   name: Zone 2 · Verdant Marsh (Compendium)
   kind: stage
@@ -1022,7 +1026,7 @@ entries:
   - enemy/red-goblin
   - enemy/tree-spirit
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: stage/zone-3
   name: Zone 3 · Desert Tomb (Compendium)
   kind: stage

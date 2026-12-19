@@ -1,12 +1,12 @@
 schema_version: 1
-release_version: 0.2.2
+release_version: 0.4.0
 codex_revision: 25
 game_version: iOS v1.0.75
-last_verified: '2026-12-17'
+last_verified: '2026-12-18'
 canonical_site: https://auto-battle-codex.beautifulend535.chatgpt.site/
 entries:
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/acid-mark
   name: Acid Mark
   kind: weapon
@@ -46,9 +46,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2169
+    rarity: Epic
+    effect_name: Acid Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/azure-longsword
   name: Azure Longsword
   kind: weapon
@@ -199,9 +205,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2109
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/azure-wave
   name: Azure Wave
   kind: weapon
@@ -253,9 +265,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2196
+    rarity: Epic
+    effect_name: MP Slash
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/battering-ram
   name: Battering Ram
   kind: weapon
@@ -310,9 +328,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2190
+    rarity: Legend
+    effect_name: Knockback
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/battle-axe
   name: Battle Axe
   kind: weapon
@@ -493,9 +517,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  templates:
+  - id: equipment/2039
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids:
+  - build-guide/ice-fiend
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/battle-longsword
   name: Battle Longsword
   kind: weapon
@@ -646,9 +677,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2112
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/blood-craving
   name: Blood Craving
   kind: weapon
@@ -703,9 +740,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2187
+    rarity: Legend
+    effect_name: Rampage Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/bloodstain-sword
   name: Bloodstain Sword
   kind: weapon
@@ -757,9 +800,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2048
+    rarity: Legend
+    effect_name: Bloodblade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/broken-luck
   name: Broken Luck
   kind: weapon
@@ -816,6 +865,12 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/broken-luck
     scope: Listed roll and in-game scope apply; see the cited entry.
+  templates:
+  - id: equipment/2198
+    rarity: Epic
+    effect_name: No-Crit Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - build-guide/broken-luck-crit-chain
   - formula/broken-luck-panel-atk
@@ -825,7 +880,7 @@ entries:
   - term/critical-hit
   - term/iron-shell
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/charge-trace
   name: Charge Trace
   kind: weapon
@@ -889,10 +944,41 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2175
+    rarity: Legend
+    effect_name: Dash Strike
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/chieftains-crushing-greatsword
+  kind: weapon
+  name: Chieftain's Crushing Greatsword
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/chieftains-crushing-greatsword
+  aliases: []
+  variants:
+  - id: equipment/2304
+    rarity: Unique
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/chieftains-crushing-greatsword#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/chieftains-crushing-greatsword
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2304
+    rarity: Unique
+    effect_name: Shattering Collision
+    natural_drop_pool: false
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/consecrated-fang
   name: Consecrated Fang
   kind: weapon
@@ -962,9 +1048,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2092
+    rarity: Legend
+    effect_name: Ring Absorption
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/crescent-axe
   name: Crescent Axe
   kind: weapon
@@ -1145,9 +1237,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2040
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/crimson-thirst
   name: Crimson Thirst
   kind: weapon
@@ -1205,9 +1303,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2191
+    rarity: Epic
+    effect_name: Lifesteal
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/crownbreaker-axe
+  kind: weapon
+  name: Crownbreaker Axe
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crownbreaker-axe
+  aliases: []
+  variants:
+  - id: equipment/2077
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crownbreaker-axe#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/crownbreaker-axe
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2077
+    rarity: Legend
+    effect_name: Crownbreak
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/dagger-of-fortune-and-misfortune
   name: Dagger of Fortune and Misfortune
   kind: weapon
@@ -1268,9 +1397,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2172
+    rarity: Legend
+    effect_name: Fortune and Misfortune
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/delayed-echo
   name: Delayed Echo
   kind: weapon
@@ -1319,9 +1454,65 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2007
+    rarity: Epic
+    effect_name: Aftershock
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/dex-longsword
+  kind: weapon
+  name: DEX Longsword
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dex-longsword
+  aliases: []
+  variants:
+  - id: equipment/2102
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dex-longsword#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dex-longsword
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2102
+    rarity: Legend
+    effect_name: DEX Edge
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: weapon/dual-form-blade
+  kind: weapon
+  name: Dual-Form Blade
+  category: Dagger
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dual-form-blade
+  aliases: []
+  variants:
+  - id: equipment/2101
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dual-form-blade#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/dual-form-blade
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2101
+    rarity: Legend
+    effect_name: Transforming Weapon
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/dull-greatsword
   name: Dull Greatsword
   kind: weapon
@@ -1547,9 +1738,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2111
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/elixir-longsword
+  kind: weapon
+  name: Elixir Longsword
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/elixir-longsword
+  aliases: []
+  variants:
+  - id: equipment/2131
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/elixir-longsword#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/elixir-longsword
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2131
+    rarity: Legend
+    effect_name: Elixir Longsword
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/empty-vow
   name: Empty Vow
   kind: weapon
@@ -1604,9 +1826,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2200
+    rarity: Legend
+    effect_name: Boon Absorption
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/eye-of-the-wilds
+  kind: weapon
+  name: Eye of the Wilds
+  category: Greatsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/eye-of-the-wilds
+  aliases: []
+  variants:
+  - id: equipment/2117
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/eye-of-the-wilds#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/eye-of-the-wilds
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2117
+    rarity: Legend
+    effect_name: Sight Strike
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/feast-trace
   name: Feast Trace
   kind: weapon
@@ -1664,9 +1917,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2182
+    rarity: Epic
+    effect_name: Food Drop Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/frost-fang
   name: Frost Fang
   kind: weapon
@@ -1754,11 +2013,17 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2116
+    rarity: Epic
+    effect_name: Freeze
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/best-dagger
   - stage/3-5
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/gamblers-notch
   name: Gambler's Notch
   kind: weapon
@@ -1845,11 +2110,17 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/crit-lotto
     scope: Listed roll and in-game scope apply; see the cited entry.
+  templates:
+  - id: equipment/2173
+    rarity: Epic
+    effect_name: Crit Lotto
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/best-dagger
   - mechanic/crit-lotto
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/gathered-shards
   name: Gathered Shards
   kind: weapon
@@ -1895,9 +2166,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2208
+    rarity: Legend
+    effect_name: Arsenal
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/giants-bloodaxe
   name: Giant's Bloodaxe
   kind: weapon
@@ -1967,9 +2244,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2127
+    rarity: Legend
+    effect_name: Giant's Blood Axe
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/golden-fang
   name: Golden Fang
   kind: weapon
@@ -2039,9 +2322,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2118
+    rarity: Legend
+    effect_name: Boon Amplification
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/golden-hunger
   name: Golden Hunger
   kind: weapon
@@ -2089,6 +2378,12 @@ entries:
     classification: developer_documented
     citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/mechanics/golden-hunger
     scope: Listed roll and in-game scope apply; see the cited entry.
+  templates:
+  - id: equipment/2185
+    rarity: Epic
+    effect_name: Greed Eater
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - armor-item/emperor-armor
   - build-guide/golden-hunger-attrition
@@ -2104,7 +2399,7 @@ entries:
   - term/luck
   - term/strength
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/graveyard-pact
   name: Graveyard Pact
   kind: weapon
@@ -2177,10 +2472,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2197
+    rarity: Legend
+    effect_name: Necromancy
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/greatsword-of-resolve
   name: Greatsword of Resolve
   kind: weapon
@@ -2253,9 +2554,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2170
+    rarity: Epic
+    effect_name: Resolve
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/hand-axe
   name: Hand Axe
   kind: weapon
@@ -2481,9 +2788,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2107
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/heart-cleaver
   name: Heart Cleaver
   kind: weapon
@@ -2538,9 +2851,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2036
+    rarity: Epic
+    effect_name: Summon Enemy
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/heavy-axe
   name: Heavy Axe
   kind: weapon
@@ -2706,9 +3025,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2108
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/heavy-greatsword
   name: Heavy Greatsword
   kind: weapon
@@ -2874,9 +3199,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  templates:
+  - id: equipment/2126
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids:
+  - build-guide/red-dragon
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/heros-oath
   name: Hero's Oath
   kind: weapon
@@ -2940,9 +3272,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2211
+    rarity: Epic
+    effect_name: Onslaught
+    natural_drop_pool: true
+    unlock_clear_count: 15
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/hoarfrost-dagger
+  kind: weapon
+  name: Hoarfrost Dagger
+  category: Dagger
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hoarfrost-dagger
+  aliases: []
+  variants:
+  - id: equipment/2331
+    rarity: Unique
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hoarfrost-dagger#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/hoarfrost-dagger
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2331
+    rarity: Unique
+    effect_name: Hoarfrost Flurry
+    natural_drop_pool: false
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/hook-dagger
   name: Hook Dagger
   kind: weapon
@@ -3138,10 +3501,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2103
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/hooking-axe
   name: Hooking Axe
   kind: weapon
@@ -3202,9 +3571,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2110
+    rarity: Legend
+    effect_name: Hook Pull
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/hourglass
   name: Hourglass
   kind: weapon
@@ -3262,9 +3637,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2176
+    rarity: Epic
+    effect_name: Waning Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/hunger-fang
   name: Hunger Fang
   kind: weapon
@@ -3322,9 +3703,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2181
+    rarity: Epic
+    effect_name: Glutton Weapon
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/ice-dagger
+  kind: weapon
+  name: Ice Dagger
+  category: Dagger
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ice-dagger
+  aliases: []
+  variants:
+  - id: equipment/2094
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ice-dagger#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/ice-dagger
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2094
+    rarity: Legend
+    effect_name: DEX Multi-Hit
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/iron-sword
   name: Iron Sword
   kind: weapon
@@ -3550,9 +3962,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2120
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/last-verdict
+  kind: weapon
+  name: Last Verdict
+  category: Axe
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-verdict
+  aliases: []
+  variants:
+  - id: equipment/2004
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-verdict#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/last-verdict
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2004
+    rarity: Legend
+    effect_name: Mass Verdict
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/last-wick
   name: Last Wick
   kind: weapon
@@ -3649,9 +4092,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2192
+    rarity: Epic
+    effect_name: Low-HP Power
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/legendary-shard
   name: Legendary Shard
   kind: weapon
@@ -3730,9 +4179,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2213
+    rarity: Legend
+    effect_name: Skybreaker
+    natural_drop_pool: true
+    unlock_clear_count: 30
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/life-fang
   name: Life Fang
   kind: weapon
@@ -3802,9 +4257,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2096
+    rarity: Legend
+    effect_name: HP Scaling
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/light-dagger
   name: Light Dagger
   kind: weapon
@@ -3970,10 +4431,41 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2216
+    rarity: Magic
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 3
   related_entity_ids:
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/limitbreaker-blade
+  kind: weapon
+  name: Limitbreaker Blade
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/limitbreaker-blade
+  aliases: []
+  variants:
+  - id: equipment/2128
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/limitbreaker-blade#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/limitbreaker-blade
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2128
+    rarity: Legend
+    effect_name: Limitbreaker Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/long-needle
   name: Long Needle
   kind: weapon
@@ -4061,11 +4553,17 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2202
+    rarity: Epic
+    effect_name: Pierce Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - build-guide/long-needle-farming
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/mana-erosion
   name: Mana Erosion
   kind: weapon
@@ -4162,9 +4660,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2121
+    rarity: Epic
+    effect_name: INT Scaling
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/mind-erosion
   name: Mind Erosion
   kind: weapon
@@ -4213,9 +4717,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2097
+    rarity: Epic
+    effect_name: Mana-Absorbing Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/nerve-cut-dagger
+  kind: weapon
+  name: Nerve-Cut Dagger
+  category: Dagger
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/nerve-cut-dagger
+  aliases: []
+  variants:
+  - id: equipment/2026
+    rarity: Epic
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/nerve-cut-dagger#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/nerve-cut-dagger
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2026
+    rarity: Epic
+    effect_name: Nerve Sever
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/north-warblade
   name: North Warblade
   kind: weapon
@@ -4381,9 +4916,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2122
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/obsessive-blade
   name: Obsessive Blade
   kind: weapon
@@ -4453,9 +4994,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2180
+    rarity: Epic
+    effect_name: Extra Attack on Evade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/payback
+  kind: weapon
+  name: Payback
+  category: Dagger
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/payback
+  aliases: []
+  variants:
+  - id: equipment/2005
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/payback#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/payback
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2005
+    rarity: Legend
+    effect_name: Payback
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/plain-dagger
   name: Plain Dagger
   kind: weapon
@@ -4666,12 +5238,18 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2098
+    rarity: Common
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - build-guide/first-clear
   - mechanic/best-dagger
   - stage/1-1
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/rampart-shard
   name: Rampart Shard
   kind: weapon
@@ -4750,9 +5328,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2177
+    rarity: Epic
+    effect_name: Defense Scaling
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/resurgent-sword
   name: Resurgent Sword
   kind: weapon
@@ -4816,9 +5400,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2068
+    rarity: Epic
+    effect_name: Rallyblade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/returning-loop
   name: Returning Loop
   kind: weapon
@@ -4879,9 +5469,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2171
+    rarity: Legend
+    effect_name: Boomerang
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/returning-mark
   name: Returning Mark
   kind: weapon
@@ -4951,10 +5547,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2205
+    rarity: Legend
+    effect_name: Shuriken
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids:
   - mechanic/best-dagger
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/silver-dagger
   name: Silver Dagger
   kind: weapon
@@ -5120,9 +5722,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2099
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/sleeping-giant
   name: Sleeping Giant
   kind: weapon
@@ -5186,9 +5794,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2203
+    rarity: Legend
+    effect_name: Charged Greatsword
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/song-of-resonance
   name: Song of Resonance
   kind: weapon
@@ -5249,9 +5863,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2115
+    rarity: Legend
+    effect_name: Crit Resonance
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/soulpiercer
   name: Soulpiercer
   kind: weapon
@@ -5312,9 +5932,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2125
+    rarity: Legend
+    effect_name: Mana Seal
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/sprint-trace
   name: Sprint Trace
   kind: weapon
@@ -5402,9 +6028,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2195
+    rarity: Epic
+    effect_name: Move Speed Strike
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/steel-longsword
   name: Steel Longsword
   kind: weapon
@@ -5555,9 +6187,16 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
-  related_entity_ids: []
+  templates:
+  - id: equipment/2215
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids:
+  - build-guide/goblin-king
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/summoning-mark
   name: Summoning Mark
   kind: weapon
@@ -5621,9 +6260,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2168
+    rarity: Legend
+    effect_name: Call of the Spirits
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/sun-fang
   name: Sun Fang
   kind: weapon
@@ -5729,9 +6374,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2137
+    rarity: Epic
+    effect_name: Boon Blade
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/threefold-light
   name: Threefold Light
   kind: weapon
@@ -5798,9 +6449,15 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2129
+    rarity: Legend
+    effect_name: Trinity
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/tidal-tempo
   name: Tidal Tempo
   kind: weapon
@@ -5933,9 +6590,40 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2206
+    rarity: Legend
+    effect_name: Move Speed Multi-hit
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
+  id: weapon/twin-potion-pin
+  kind: weapon
+  name: Twin-Potion Pin
+  category: Dagger
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/twin-potion-pin
+  aliases: []
+  variants:
+  - id: equipment/2038
+    rarity: Legend
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/twin-potion-pin#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/twin-potion-pin
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2038
+    rarity: Legend
+    effect_name: Twin Needles
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids: []
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
   id: weapon/void-splitter
   name: Void Splitter
   kind: weapon
@@ -6068,9 +6756,41 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2041
+    rarity: Legend
+    effect_name: Giant Slayer
+    natural_drop_pool: true
+    unlock_clear_count: 0
+  related_entity_ids:
+  - build-guide/cosmic-void
+- game_version: iOS v1.0.75
+  last_verified: '2026-12-18'
+  id: weapon/void-sword
+  kind: weapon
+  name: Void Sword
+  category: Longsword
+  canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-sword
+  aliases: []
+  variants:
+  - id: equipment/2351
+    rarity: Unique
+    canonical_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-sword#tier-stats
+    source: tier table
+  evidence:
+    classification: null
+    citation_url: https://auto-battle-codex.beautifulend535.chatgpt.site/entries/weapon/void-sword
+    scope: Base tiers and eligibility only. A tier does not guarantee a drop or a roll.
+    upstream_class: published_reference
+  templates:
+  - id: equipment/2351
+    rarity: Unique
+    effect_name: Void Sword Shadow
+    natural_drop_pool: false
+    unlock_clear_count: 0
   related_entity_ids: []
 - game_version: iOS v1.0.75
-  last_verified: '2026-12-17'
+  last_verified: '2026-12-18'
   id: weapon/ward-greatsword
   name: Ward Greatsword
   kind: weapon
@@ -6266,4 +6986,10 @@ entries:
     scope: Catalogued name and listed rolls. Tooltip conditions on the linked Codex card are authoritative;
       no unqualified effect inference is made.
     upstream_class: catalog_snapshot
+  templates:
+  - id: equipment/2124
+    rarity: Rare
+    effect_name: —
+    natural_drop_pool: true
+    unlock_clear_count: 0
   related_entity_ids: []
